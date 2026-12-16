@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Bahasa Indonesia · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Riwayat perubahan</a><a href="UserGuide.html">Kawaii Posing Tool — Panduan Pengguna Bahasa Indonesia</a></nav>
 <main><h1>Kawaii Posing Tool — Panduan Pengguna Bahasa Indonesia</h1>
 <p>Kawaii Posing menyediakan 85 pose untuk desktop dan VR tiga titik: 15 berdiri, 20 jongkok/kursi, 17 duduk di lantai, 17 berbaring telentang, dan 16 berbaring tengkurap.</p>
-<p>Panduan ini mencakup pemasangan, pengaturan avatar, kontrol VRChat, penyuntingan pose, pembaruan, dan pemecahan masalah. ZIP yang dibeli berisi <code dir="ltr">START_HERE.html</code> untuk jalur pemasangan tercepat.</p>
+<p>Panduan ini mencakup pemasangan, pengaturan avatar, kontrol VRChat, penyuntingan pose, pembaruan, dan pemecahan masalah.</p>
 <h2>Sebelum memulai</h2>
 <ul>
 <li>Gunakan proyek <strong>avatar</strong> VRChat Unity 2022.3 yang dibuat atau dikelola dengan VRChat Creator Companion (VCC) atau ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Memasang lisensi dan produk</h2>
 <ol>
 <li>Ekstrak seluruh ZIP ke folder biasa di luar proyek Unity.</li>
-<li>Buka proyek avatar tujuan di Unity. Impor <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> melalui <strong>Assets &gt; Import Package &gt; Custom Package</strong>, atau buka file dengan Unity.</li>
+<li>Buka proyek avatar tujuan di Unity. Impor <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) melalui <strong>Assets &gt; Import Package &gt; Custom Package</strong>, atau buka file dengan Unity.</li>
 <li>Baca petunjuk impor dan pemasangan. Konfirmasi lisensi menjelaskan lisensi produk yang akan dipasang. Gunakan <strong>Bahasa…</strong> (atau <strong>言語...</strong>) dalam dialog konfirmasi untuk mengganti bahasa penginstal.</li>
 <li>Konfirmasikan pemasangan lisensi. Lisensi juga mencakup Unisaki Posing System bersama yang digunakan produk ini. Penginstal dapat menawarkan penghapusan file penyiapannya sendiri setelah selesai; pembersihan ini tidak menghapus lisensi produk yang terpasang.</li>
 <li>Periksa konfirmasi penginstal paket otomatis. Daftar mencakup paket dan repositori yang akan ditambahkan serta file atau folder lama yang diusulkan untuk dihapus. Lanjutkan jika item tersebut sesuai tujuan Anda.</li>
-<li>Tunggu hingga Unity selesai mengimpor dan mengompilasi. Jika pemasangan paket tidak selesai otomatis, buka proyek ini di VCC atau ALCOM lalu tambahkan <strong>Kawaii Posing Tool</strong> dan <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> bersama dan <strong>NDMF</strong> adalah dependensi. <code dir="ltr">Optional-VCC-Links</code> berisi pintasan repositori asli yang disertakan bersama produk untuk pengguna VCC Windows.</li>
+<li>Tunggu hingga Unity selesai mengimpor dan mengompilasi. Jika pemasangan paket tidak selesai otomatis, buka proyek ini di VCC atau ALCOM lalu tambahkan <strong>Kawaii Posing Tool</strong> dan <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> bersama dan <strong>NDMF</strong> adalah dependensi.</li>
 <li>Jika konfirmasi dibatalkan, impor penginstal lagi saat siap. Anda juga dapat memakai perintah pemasangan lisensinya di <strong>Tools &gt; Unisaki Studio</strong> selama aktivator masih ada. Pada build lama, submenu ini bernama <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Yang dipasang oleh unduhan ini</h3>
-<p><strong>Kawaii Posing Tool 3.2.0 dengan Unisaki Posing System 3.2.0.</strong> Versi ini menambahkan dialog pemasangan, Inspector dan menu Unity, nama pose standar, menu dalam permainan, serta dokumentasi luring dalam tiga puluh bahasa. Gunakan pemilih bahasa di bagian atas Inspector untuk mengganti bahasa alat. Penginstal mengunduh versi tersebut beserta dependensi yang kompatibel dari repositori VPM.</p>
+<p><strong>Kawaii Posing Tool 3.2.1 dengan Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing Tool berisi pustaka pose, alat konfigurasi, dan prasetel penyesuaian avatar. Penginstal mengaktifkan lisensi lokal produk yang sudah ada; tidak diperlukan kolom kunci lisensi Gumroad baru. Jangan pernah memposting file penginstal atau data lisensi dalam permintaan dukungan publik.</p>
 <p>Preferensi bahasa disimpan melalui Unity EditorPrefs untuk pengguna OS saat ini dan digunakan bersama antarproyek Unity pada komputer ini. Jika belum ada preferensi tersimpan, penginstal mengikuti bahasa OS; bahasa yang tidak didukung menggunakan bahasa Inggris. Lisensi produk mempertahankan penyimpanan yang ada: kunci registri <code dir="ltr">Software/UnisakiStudio</code> pengguna saat ini di Windows dan file lisensi per pengguna di macOS/Linux. Mengubah bahasa tidak menghapus lisensi. Semua alat pose dan avatar menggunakan bahasa yang sama. Mengubahnya di Inspector alat mana pun memperbarui preferensi bersama; pilihan bahasa per avatar diabaikan. Tombol bahasa hanya muncul pada konfirmasi pemasangan awal jika belum ada bahasa yang disimpan. Perubahan bahasa berikutnya dilakukan di Inspector.</p>
 <h2>2. Menambahkan alat ke avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Pilih objek alat, tentukan pose serta fitur yang diinginkan, lalu unggah avatar seperti biasa melalui VRChat SDK.</li>
 </ol>
 <h3>Pemilihan bahasa dan label yang dikenal</h3>
-<p>Versi ini menyediakan <strong>Language / 言語</strong> di bagian atas Inspector alat. Satu pilihan tersebut mengatur Inspector dan menu dalam permainan yang dihasilkan. Avatar menyimpan bahasa pilihannya, dan pilihan terakhir diingat untuk alat/proyek lain di komputer ini. Unggah ulang avatar untuk mengubah bahasa yang terlihat di VRChat.</p>
+<p>Pilih bahasa melalui “Language / 言語” di bagian atas Inspector. Satu pilihan berlaku untuk Inspector dan menu VRChat yang dibuat. Unggah ulang avatar untuk mengubah bahasa di dalam gim.</p>
 <p>Gunakan tabel label berikut saat mengikuti tutorial Jepang versi lama. Versi ini mencakup pemilih bahasa, Inspector yang dilokalkan, nama pose standar terjemahan, dan menu dalam permainan untuk semua 30 bahasa.</p>
 <div class="table-scroll"><table><thead><tr><th>Label bahasa Indonesia</th><th>Label Jepang pada build lama</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Muat ulang</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector, dialog editor/pemasangan, nama pose standar, dan menu yang dihasilkan memiliki terjemahan untuk semua 30 bahasa yang dapat dipilih. README, riwayat perubahan, dan panduan luring disediakan dalam setiap bahasa tersebut. Nama avatar, nama objek tersimpan, nama pose khusus, nama file aset, dan pengenal parameter internal dapat mempertahankan ejaan aslinya.</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">Referensi singkat 30 bahasa</a> mencakup penjelasan fitur dan tabel nama pose standar. Ini merupakan referensi ringkas; gunakan indeks bahasa untuk dokumentasi lengkap.</p>
 <h2>3. Memilih pose dan fitur</h2>
 <p>Inspector memiliki tiga tab utama:</p>
 <div class="table-scroll"><table><thead><tr><th>Tab</th><th>Kegunaan</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Lisensi dan kredit</h2>
 <p><a href="../../Terms.en.html">Terjemahan referensi bahasa Inggris dari perjanjian produk</a> disertakan bersama perjanjian asli bahasa Jepang.</p>
-<p>Baca perjanjian produk asli dan perjanjian sistem bersama di samping README paket atau dalam folder <code dir="ltr">Licenses</code> pada ZIP yang dibeli. Perjanjian Unisaki Posing System bahasa Inggris yang disediakan merupakan terjemahan referensi sistem tersebut yang sudah ada; perjanjian produk bahasa Jepang tetap disertakan secara terpisah. Panduan ini tidak mengubah perjanjian atau memberikan hak tambahan. Hubungi dukungan untuk pertanyaan tentang penggunaan atau distribusi ulang data produk.</p>
-<p>Penginstal menyertakan <strong>VPMPackageAutoInstaller</strong> yang dimodifikasi karya <strong>anatawa12</strong>, beserta <strong>SimpleJson</strong> dan <strong>semver.net</strong>. Pemberitahuan hak cipta dan teks lisensi MIT-nya terdapat dalam <code dir="ltr">ThirdPartyNotices.txt</code> pada ZIP yang dibeli. Pustaka pose dan sumber daya produk lain memiliki lisensi produknya sendiri.</p></main>
+<p>Baca perjanjian produk asli dan perjanjian sistem bersama di samping README paket atau dalam folder <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) pada ZIP yang dibeli. Perjanjian Unisaki Posing System bahasa Inggris yang disediakan merupakan terjemahan referensi sistem tersebut yang sudah ada; perjanjian produk bahasa Jepang tetap disertakan secara terpisah. Panduan ini tidak mengubah perjanjian atau memberikan hak tambahan. Hubungi dukungan untuk pertanyaan tentang penggunaan atau distribusi ulang data produk.</p>
+<p>Penginstal menyertakan <strong>VPMPackageAutoInstaller</strong> yang dimodifikasi karya <strong>anatawa12</strong>, beserta <strong>SimpleJson</strong> dan <strong>semver.net</strong>. Pemberitahuan hak cipta dan teks lisensi MIT-nya terdapat dalam <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) pada ZIP yang dibeli. Pustaka pose dan sumber daya produk lain memiliki lisensi produknya sendiri.</p></main>
 </body></html>

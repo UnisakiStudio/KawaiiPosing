@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">日本語 · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">変更履歴</a><a href="UserGuide.html">可愛いポーズツール — 使い方</a></nav>
 <main><h1>可愛いポーズツール — 使い方</h1>
 <p>可愛いポーズツールは、デスクトップと3点VR向けに85姿勢を収録しています。内訳は立ち15、中腰・椅子20、床座り17、仰向け寝17、うつ伏せ寝16です。</p>
-<p>このガイドでは、導入、アバター設定、VRChat内の操作、ポーズ編集、更新、トラブルへの対処を説明します。購入したZIPの <code dir="ltr">START_HERE.html</code> から導入手順をすぐに開けます。</p>
+<p>このガイドでは、導入、アバター設定、VRChat内の操作、ポーズ編集、更新、トラブルへの対処を説明します。</p>
 <h2>はじめに</h2>
 <ul>
 <li>VRChat Creator Companion（VCC）またはALCOMで作成・管理した、Unity 2022.3のVRChat <strong>アバター</strong> 用プロジェクトを使用してください。</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. ライセンスと商品の導入</h2>
 <ol>
 <li>ZIP全体を、Unityプロジェクトの外にある通常のフォルダーへ展開します。</li>
-<li>対象のアバタープロジェクトをUnityで開き、<strong>Assets &gt; Import Package &gt; Custom Package</strong> から <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> をインポートするか、ファイルをUnityで開きます。</li>
+<li>対象のアバタープロジェクトをUnityで開き、<strong>Assets &gt; Import Package &gt; Custom Package</strong> から <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) をインポートするか、ファイルをUnityで開きます。</li>
 <li>インポートと導入の案内を読みます。ライセンスの確認画面には、登録する商品のライセンスが表示されます。確認画面の <strong>言語…</strong>（英語表示では <strong>Language...</strong>） でインストーラーの言語を変更できます。</li>
 <li>ライセンス登録を確認します。商品が使う共通のゆにさきポーズシステムも対象です。その後インストーラー自身のファイルの削除を案内する場合がありますが、この整理で登録済みの商品ライセンスは削除されません。</li>
 <li>パッケージ自動追加の確認を読みます。追加するパッケージ・配布元と、削除する旧ファイルやフォルダーが表示されます。目的の内容であれば続行してください。</li>
-<li>Unityのインポートとコンパイルが終わるまで待ちます。自動追加が完了しない場合はVCCまたはALCOMでこのプロジェクトを開き、<strong>可愛いポーズツール</strong> と <strong>Modular Avatar</strong> を追加します。共通の <strong>ゆにさきポーズシステム</strong> と <strong>NDMF</strong> は依存パッケージです。<code dir="ltr">Optional-VCC-Links</code> にはWindowsのVCC利用者向けに商品の元の配布元ショートカットを同梱しています。</li>
+<li>Unityのインポートとコンパイルが終わるまで待ちます。自動追加が完了しない場合はVCCまたはALCOMでこのプロジェクトを開き、<strong>可愛いポーズツール</strong> と <strong>Modular Avatar</strong> を追加します。共通の <strong>ゆにさきポーズシステム</strong> と <strong>NDMF</strong> は依存パッケージです。</li>
 <li>確認を取り消した場合は、準備ができたらインストーラーを再インポートしてください。Activatorが残っている間は、<strong>Tools &gt; Unisaki Studio</strong> のライセンス登録コマンドも使用できます。旧版ではこのサブメニューは <strong>ゆにさきスタジオ</strong> と表示されます。</li>
 </ol>
 <h3>このダウンロードで導入するもの</h3>
-<p><strong>可愛いポーズツール 3.2.0と、ゆにさきポーズシステム 3.2.0です。</strong> このバージョンでは、導入ダイアログ、UnityのInspectorとメニュー、標準姿勢名、ゲーム内メニュー、オフライン文書を30言語に対応させます。ツールの表示言語はInspector最上部で選びます。インストーラーがこれらの版と対応する依存パッケージをVPM配布元から取得します。</p>
+<p><strong>可愛いポーズツール 3.2.1と、ゆにさきポーズシステム 3.3.4です。</strong></p>
 <p>可愛いポーズツールには、姿勢データ、設定ツール、アバター調整用プリセットが含まれます。インストーラーは商品の既存のローカルライセンスを登録し、新しいGumroadライセンスキーの入力は必要ありません。公開の問い合わせに、インストーラーのファイルやライセンスデータを添付しないでください。</p>
 <p>表示言語は現在のOSユーザーのUnity EditorPrefsに保存し、このパソコンの別Unityプロジェクトでも共有します。保存済みの選択がなければOSの言語を使用し、非対応の言語では英語を使います。商品ライセンスの保存方法は従来どおりで、Windowsでは現在のユーザーの <code dir="ltr">Software/UnisakiStudio</code> レジストリキー、macOS／Linuxではユーザー別のライセンスファイルを使用します。言語を変えてもライセンスは削除されません。 すべてのポーズツールとアバターで同じ言語を使用します。どのツールのInspectorで変更しても共通で反映され、アバターごとの言語指定は使用しません。 言語ボタンは言語が未選択の場合の最初の導入確認だけに表示されます。以後の言語変更はInspectorで行います。</p>
 <h2>2. アバターへツールを追加する</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>ツールのオブジェクトを選んで姿勢と機能を設定し、VRChat SDKから通常どおりアップロードします。</li>
 </ol>
 <h3>言語の選択と従来の表示名</h3>
-<p>この版では、Inspector最上部に <strong>Language / 言語</strong> があります。一つの選択がInspectorと生成するゲーム内メニューに適用されます。アバターに選択言語を保存し、最後の選択はこのパソコンの他のツール・プロジェクトでも使用します。VRChat内の表示言語を変えるには、アバターを再アップロードしてください。</p>
+<p>Inspector最上部の「Language / 言語」で表示言語を選びます。一つの選択がInspectorと生成するVRChatメニューの両方に適用されます。ゲーム内の表示を変更するにはアバターを再アップロードしてください。</p>
 <p>以前の日本語解説を見る際には、次の対照表を参照してください。この版には言語の選択、各言語のInspector、標準姿勢名、全30言語のゲーム内メニューを用意しています。</p>
 <div class="table-scroll"><table><thead><tr><th>英語</th><th>旧版の日本語表示</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Reload</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector、編集・導入ダイアログ、標準姿勢名、生成メニューには、選択できる全30言語の翻訳を同梱しています。README・変更履歴・オフラインの使い方も各言語で用意しています。アバター名、保存済みオブジェクト名、独自の姿勢名、アセットのファイル名、内部パラメーター識別子などは元の表記を維持します。</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">30言語の簡易リファレンス</a>には、機能の説明と標準姿勢名の対照表があります。簡潔な参照用の文書です。全文書は言語一覧から開いてください。</p>
 <h2>3. 姿勢と機能を選ぶ</h2>
 <p>Inspectorには主に次の3タブがあります。</p>
 <div class="table-scroll"><table><thead><tr><th>タブ</th><th>主な用途</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>ライセンスとクレジット</h2>
 <p>商品の元の日本語規約とともに、<a href="../../Terms.en.html">商品規約の英語参照訳</a>を用意しています。</p>
-<p>パッケージのREADMEと同じ場所、または購入したZIPの <code dir="ltr">Licenses</code> フォルダーにある商品の元の規約と共通システムの規約をお読みください。同梱のゆにさきポーズシステムの英語規約は、この共通システムの既存の参照訳です。各商品の日本語規約も別に含まれています。このガイドは規約を変更したり、追加の権利を与えたりするものではありません。商品データの利用・再配布について不明な点があればお問い合わせください。</p>
-<p>インストーラーには、<strong>anatawa12</strong> 氏による <strong>VPMPackageAutoInstaller</strong> の改変版と、<strong>SimpleJson</strong>・<strong>semver.net</strong> を使用しています。著作権表示とMITライセンス本文は、購入したZIPの <code dir="ltr">ThirdPartyNotices.txt</code> に記載しています。姿勢データなどの商品リソースには、それぞれの商品ライセンスが適用されます。</p></main>
+<p>パッケージのREADMEと同じ場所、または購入したZIPの <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) フォルダーにある商品の元の規約と共通システムの規約をお読みください。同梱のゆにさきポーズシステムの英語規約は、この共通システムの既存の参照訳です。各商品の日本語規約も別に含まれています。このガイドは規約を変更したり、追加の権利を与えたりするものではありません。商品データの利用・再配布について不明な点があればお問い合わせください。</p>
+<p>インストーラーには、<strong>anatawa12</strong> 氏による <strong>VPMPackageAutoInstaller</strong> の改変版と、<strong>SimpleJson</strong>・<strong>semver.net</strong> を使用しています。著作権表示とMITライセンス本文は、購入したZIPの <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) に記載しています。姿勢データなどの商品リソースには、それぞれの商品ライセンスが適用されます。</p></main>
 </body></html>

@@ -2,7 +2,7 @@
 
 Kawaii Posing har 85 positurer for skrivebord og trepunkts-VR: 15 stående, 20 i huk/på stol, 17 sittende på gulvet, 17 i ryggleie og 16 i mageleie.
 
-Veiledningen dekker installasjon, avataroppsett, VRChat-betjening, positurredigering, oppdatering og feilsøking. Kjøpt ZIP inneholder `START_HERE.html` for raskeste vei til installasjon.
+Veiledningen dekker installasjon, avataroppsett, VRChat-betjening, positurredigering, oppdatering og feilsøking.
 
 ## Før du begynner
 
@@ -15,16 +15,16 @@ Veiledningen dekker installasjon, avataroppsett, VRChat-betjening, positurredige
 ## 1. Installer lisens og produkt
 
 1. Pakk ut hele ZIP-filen i en vanlig mappe utenfor Unity-prosjektet.
-2. Åpne ønsket avatarprosjekt i Unity. Importer `Installer/KawaiiPosing_Installer.unitypackage` med **Assets > Import Package > Custom Package**, eller åpne filen med Unity.
+2. Åpne ønsket avatarprosjekt i Unity. Importer `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) med **Assets > Import Package > Custom Package**, eller åpne filen med Unity.
 3. Les import- og installasjonsmeldinger. Lisensbekreftelsen forklarer hvilke produktlisenser som installeres. Bruk **Språk…** (eller **言語...**) i en bekreftelse for å endre installasjonsspråk.
 4. Bekreft lisensinstallasjon. Lisensen dekker også felles Unisaki Posing System som produktet bruker. Installasjonen kan tilby å slette egne oppsettfiler etterpå; dette fjerner ikke produktlisensen.
 5. Gjennomgå bekreftelsen for automatisk pakkeinstallasjon. Den viser pakker/repositorier som legges til og eldre filer/mapper som foreslås fjernet. Fortsett hvis dette er de ønskede elementene.
-6. La Unity fullføre import og kompilering. Hvis installasjonen ikke fullføres automatisk, åpner du prosjektet i VCC eller ALCOM og legger til **Kawaii Posing Tool** og **Modular Avatar**. Felles **Unisaki Posing System** og **NDMF** er avhengigheter. `Optional-VCC-Links` inneholder produktets opprinnelige repositoriesnarveier for Windows-VCC-brukere.
+6. La Unity fullføre import og kompilering. Hvis installasjonen ikke fullføres automatisk, åpner du prosjektet i VCC eller ALCOM og legger til **Kawaii Posing Tool** og **Modular Avatar**. Felles **Unisaki Posing System** og **NDMF** er avhengigheter.
 7. Ved avbrutt bekreftelse importerer du på nytt når du er klar. Lisenskommandoen i **Tools > Unisaki Studio** kan også brukes mens aktivatoren finnes. I eldre versjoner heter undermenyen **ゆにさきスタジオ**.
 
 ### Hva denne nedlastingen installerer
 
-**Kawaii Posing Tool 3.2.0 med Unisaki Posing System 3.2.0.** Versjonen legger til installasjonsdialoger, Unity Inspector og menyer, standardnavn, spillmenyer og offlinedokumentasjon på tretti språk. Bruk språkvelgeren øverst i Inspector. Installasjonen laster ned disse versjonene og kompatible avhengigheter fra VPM-repositorier.
+**Kawaii Posing Tool 3.2.1 med Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool inkluderer positurbibliotek, oppsettverktøy og avatarjusteringsforhåndsinnstillinger. Installasjonen aktiverer eksisterende lokal produktlisens, uten nytt Gumroad-lisensnøkkelfelt. Del aldri installasjonsfiler eller lisensdata i offentlig støtteforespørsel.
 
@@ -41,7 +41,7 @@ Språkvalg lagres i Unity EditorPrefs for gjeldende OS-bruker og deles mellom pr
 
 ### Språkvalg og kjente etiketter
 
-Versjonen har **Language / 言語** øverst i Inspector. Ett valg styrer Inspector og generert spillmeny. Avataren lagrer språket, og siste valg huskes til andre verktøy/prosjekter på maskinen. Last opp igjen for nytt språk i VRChat.
+Velg språk med «Language / 言語» øverst i Inspector. Ett valg styrer både Inspector og den genererte VRChat-menyen. Last opp avataren på nytt for å endre språket i spillet.
 
 Bruk etiketttabellen når du følger eldre japanske veiledninger. Versjonen har språkvalg, lokalisert Inspector, standardnavn og spillmenyer for alle 30 språk.
 
@@ -59,8 +59,6 @@ Bruk etiketttabellen når du følger eldre japanske veiledninger. Versjonen har 
 | Last inn på nytt | 再読込 |
 
 Inspector, redigerings-/installasjonsdialoger, standardnavn og genererte menyer er oversatt for alle 30 språk. README, endringslogg og offlineveiledning finnes på hvert språk. Avatarnavn, lagrede objektnavn, egne navn, assetfilnavn og interne parameteridentifikatorer kan beholde original stavemåte.
-
-[Hurtigreferanser på 30 språk](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) forklarer funksjoner og standardnavn i tabeller. Dette er korte referanser; bruk språkindeksen til full dokumentasjon.
 
 ## 3. Velg positurer og funksjoner
 
@@ -187,6 +185,6 @@ Oppgi produkt-/systemversjoner, Unity/SDK/Modular Avatar/NDMF-versjoner, avatarn
 
 En [engelsk referanseoversettelse av produktavtalen](../../Terms.en.html) følger med den japanske originalavtalen.
 
-Les original produktavtale og fellessystemavtale ved pakkens README eller i `Licenses` i kjøpt ZIP. Den engelske Unisaki Posing System-avtalen er en eksisterende referanseoversettelse; produktets japanske avtale medfølger separat. Veiledningen endrer ikke avtaler eller gir ekstra rettigheter. Kontakt støtte om bruk eller videredistribusjon av data.
+Les original produktavtale og fellessystemavtale ved pakkens README eller i `利用規約` (BOOTH) / `Legal` (Gumroad) i kjøpt ZIP. Den engelske Unisaki Posing System-avtalen er en eksisterende referanseoversettelse; produktets japanske avtale medfølger separat. Veiledningen endrer ikke avtaler eller gir ekstra rettigheter. Kontakt støtte om bruk eller videredistribusjon av data.
 
-Installasjonen inkluderer endret **VPMPackageAutoInstaller** av **anatawa12**, med **SimpleJson** og **semver.net**. Opphavsrettsmerknader og MIT-lisenstekster finnes i `ThirdPartyNotices.txt` i kjøpt ZIP. Positurbibliotek og andre produktressurser har egne produktlisenser.
+Installasjonen inkluderer endret **VPMPackageAutoInstaller** av **anatawa12**, med **SimpleJson** og **semver.net**. Opphavsrettsmerknader og MIT-lisenstekster finnes i `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) i kjøpt ZIP. Positurbibliotek og andre produktressurser har egne produktlisenser.

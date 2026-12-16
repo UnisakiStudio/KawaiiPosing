@@ -2,7 +2,7 @@
 
 Kawaii Posing har 85 positurer til skrivebord og 3-punkts-VR: 15 stående, 20 i hug/på stol, 17 siddende på gulvet, 17 på ryggen og 16 på maven.
 
-Vejledningen dækker installation, avataropsætning, VRChat-betjening, positurredigering, opdatering og fejlfinding. Den købte ZIP indeholder `START_HERE.html` til hurtig installation.
+Vejledningen dækker installation, avataropsætning, VRChat-betjening, positurredigering, opdatering og fejlfinding.
 
 ## Før du begynder
 
@@ -15,16 +15,16 @@ Vejledningen dækker installation, avataropsætning, VRChat-betjening, positurre
 ## 1. Installér licens og produkt
 
 1. Pak hele ZIP-filen ud i en almindelig mappe uden for Unity-projektet.
-2. Åbn det ønskede avatarprojekt i Unity. Importér `Installer/KawaiiPosing_Installer.unitypackage` via **Assets > Import Package > Custom Package**, eller åbn filen med Unity.
+2. Åbn det ønskede avatarprojekt i Unity. Importér `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) via **Assets > Import Package > Custom Package**, eller åbn filen med Unity.
 3. Læs import- og installationsmeddelelser. Licensbekræftelsen forklarer, hvilke produktlicenser der installeres. Brug **Sprog…** (eller **言語...**) i en bekræftelsesdialog for at skifte installationssprog.
 4. Bekræft licensinstallation. Licensen omfatter også det fælles Unisaki Posing System, som produktet bruger. Installationen kan bagefter tilbyde at fjerne egne installationsfiler; dette fjerner ikke produktlicensen.
 5. Gennemse automatisk pakkeinstallations bekræftelse med pakker/arkiver, der tilføjes, og ældre filer/mapper, der foreslås fjernet. Fortsæt, hvis det er de ønskede elementer.
-6. Lad Unity færdiggøre import og kompilering. Afsluttes installationen ikke automatisk, skal du åbne projektet i VCC eller ALCOM og tilføje **Kawaii Posing Tool** og **Modular Avatar**. Fælles **Unisaki Posing System** og **NDMF** er afhængigheder. `Optional-VCC-Links` indeholder produktets oprindelige arkivgenveje til Windows-VCC-brugere.
+6. Lad Unity færdiggøre import og kompilering. Afsluttes installationen ikke automatisk, skal du åbne projektet i VCC eller ALCOM og tilføje **Kawaii Posing Tool** og **Modular Avatar**. Fælles **Unisaki Posing System** og **NDMF** er afhængigheder.
 7. Blev en bekræftelse annulleret, skal du importere igen, når du er klar. Licensinstallationskommandoen under **Tools > Unisaki Studio** kan også bruges, mens aktivatoren findes. Ældre versioner kalder undermenuen **ゆにさきスタジオ**.
 
 ### Hvad denne download installerer
 
-**Kawaii Posing Tool 3.2.0 med Unisaki Posing System 3.2.0.** Versionen tilføjer installationsdialoger, Unity Inspector og menuer, standardnavne, spilmenuer og offlinedokumentation på tredive sprog. Brug sprogvalget øverst i Inspector til at skifte værktøjssprog. Installationen henter disse versioner og kompatible afhængigheder fra VPM-arkiver.
+**Kawaii Posing Tool 3.2.1 med Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool indeholder positurbibliotek, konfigurationsværktøjer og avatarjusteringsforudindstillinger. Installationen aktiverer produktets eksisterende lokale licens og kræver intet nyt Gumroad-licensnøglefelt. Del aldrig installationsfiler eller licensdata i offentlige supporthenvendelser.
 
@@ -41,7 +41,7 @@ Sprogvalg gemmes i Unity EditorPrefs for den aktuelle OS-bruger og deles mellem 
 
 ### Sprogvalg og kendte etiketter
 
-Versionen har **Language / 言語** øverst i Inspector. Ét valg styrer Inspector og genereret spilmenu. Avataren gemmer sit sprog, og seneste valg huskes til andre værktøjer/projekter på computeren. Upload igen for at skifte VRChat-sprog.
+Vælg visningssprog med ”Language / 言語” øverst i Inspector. Ét valg gælder både Inspector og den genererede VRChat-menu. Upload avataren igen for at ændre sproget i spillet.
 
 Brug etikettabellen ved ældre japanske instruktioner. Versionen indeholder sprogvalg, lokaliseret Inspector, standardnavne og spilmenuer på alle 30 sprog.
 
@@ -59,8 +59,6 @@ Brug etikettabellen ved ældre japanske instruktioner. Versionen indeholder spro
 | Genindlæs | 再読込 |
 
 Medfølgende Inspector, redigerings-/installationsdialoger, standardnavne og genererede menuer er oversat til alle 30 valgbare sprog. README, historik og offlinevejledning findes på hvert sprog. Avatarnavne, gemte objektnavne, egne navne, assetfilnavne og interne parameteridentifikatorer kan beholde original stavning.
-
-[Hurtigreferencer på 30 sprog](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) forklarer funktioner og standardnavne i tabeller. Det er korte referencer; brug sprogindekset til fuld dokumentation.
 
 ## 3. Vælg positurer og funktioner
 
@@ -187,6 +185,6 @@ Oplys produkt-/systemversioner, Unity/SDK/Modular Avatar/NDMF-versioner, avatarn
 
 En [engelsk referenceoversættelse af produktaftalen](../../Terms.en.html) følger med den japanske originalaftale.
 
-Læs original produktaftale og fællessystemaftale ved pakkens README eller i `Licenses` i købt ZIP. Den engelske Unisaki Posing System-aftale er en eksisterende referenceoversættelse; produktets japanske aftale medfølger separat. Vejledningen ændrer ikke aftaler eller giver flere rettigheder. Kontakt support om brug eller videredistribution af data.
+Læs original produktaftale og fællessystemaftale ved pakkens README eller i `利用規約` (BOOTH) / `Legal` (Gumroad) i købt ZIP. Den engelske Unisaki Posing System-aftale er en eksisterende referenceoversættelse; produktets japanske aftale medfølger separat. Vejledningen ændrer ikke aftaler eller giver flere rettigheder. Kontakt support om brug eller videredistribution af data.
 
-Installationen indeholder en ændret **VPMPackageAutoInstaller** af **anatawa12**, med **SimpleJson** og **semver.net**. Ophavsretsnotitser og MIT-licenstekster findes i `ThirdPartyNotices.txt` i købt ZIP. Positurbibliotek og andre produktressourcer har egne produktlicenser.
+Installationen indeholder en ændret **VPMPackageAutoInstaller** af **anatawa12**, med **SimpleJson** og **semver.net**. Ophavsretsnotitser og MIT-licenstekster findes i `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) i købt ZIP. Positurbibliotek og andre produktressourcer har egne produktlicenser.

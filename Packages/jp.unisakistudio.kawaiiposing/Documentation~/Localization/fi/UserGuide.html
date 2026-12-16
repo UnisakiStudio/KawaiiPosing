@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Suomi · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Muutosloki</a><a href="UserGuide.html">Kawaii Posing Tool — suomenkielinen käyttöohje</a></nav>
 <main><h1>Kawaii Posing Tool — suomenkielinen käyttöohje</h1>
 <p>Kawaii Posing sisältää 85 asentoa työpöytätilaan ja kolmen pisteen VR-seurantaan: 15 seisoma-asentoa, 20 kyykky-/tuoli-istuntaa, 17 lattiaistuntaa, 17 selinmakuuasentoa ja 16 vatsamakuuasentoa.</p>
-<p>Tämä ohje kattaa asennuksen, avatarin asetukset, VRChat-ohjaimet, asentojen muokkauksen, päivitykset ja vianmäärityksen. Ostetun ZIP-paketin <code dir="ltr">START_HERE.html</code> opastaa nopeimmin asennukseen.</p>
+<p>Tämä ohje kattaa asennuksen, avatarin asetukset, VRChat-ohjaimet, asentojen muokkauksen, päivitykset ja vianmäärityksen.</p>
 <h2>Ennen aloittamista</h2>
 <ul>
 <li>Käytä Unity 2022.3:n VRChat-<strong>avatar</strong>projektia, joka on luotu tai jota hallitaan VRChat Creator Companionilla (VCC) tai ALCOMilla.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Asenna lisenssi ja tuote</h2>
 <ol>
 <li>Pura koko ZIP tavalliseen kansioon Unity-projektin ulkopuolelle.</li>
-<li>Avaa oikea avatarprojekti Unityssa. Tuo <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> kohdasta <strong>Assets &gt; Import Package &gt; Custom Package</strong> tai avaa tiedosto Unitylla.</li>
+<li>Avaa oikea avatarprojekti Unityssa. Tuo <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) kohdasta <strong>Assets &gt; Import Package &gt; Custom Package</strong> tai avaa tiedosto Unitylla.</li>
 <li>Lue tuonti- ja asennuskehotteet. Lisenssivahvistus kertoo asennettavat tuotelisenssit. Vaihda asennusohjelman kieltä vahvistusikkunan <strong>Kieli…</strong>-painikkeella (tai <strong>言語...</strong>).</li>
 <li>Vahvista lisenssin asennus. Lisenssi kattaa myös tuotteen käyttämän yhteisen Unisaki Posing Systemin. Asennusohjelma voi tarjota omien asennustiedostojensa poistoa tämän jälkeen. Siivous ei poista asennettua tuotelisenssiä.</li>
 <li>Tarkista automaattisen pakettiasennuksen vahvistus. Siinä luetellaan lisättävät paketit ja repositoriot sekä poistettaviksi ehdotetut vanhat tiedostot tai kansiot. Jatka, kun kohteet ovat tarkoittamiasi.</li>
-<li>Odota Unityn tuonnin ja kääntämisen valmistumista. Jos pakettiasennus ei valmistu automaattisesti, avaa projekti VCC:ssä tai ALCOMissa ja lisää <strong>Kawaii Posing Tool</strong> ja <strong>Modular Avatar</strong>. Yhteinen <strong>Unisaki Posing System</strong> ja <strong>NDMF</strong> ovat riippuvuuksia. <code dir="ltr">Optional-VCC-Links</code> sisältää tuotteen alkuperäiset repositoriopikakuvakkeet Windowsin VCC-käyttäjille.</li>
+<li>Odota Unityn tuonnin ja kääntämisen valmistumista. Jos pakettiasennus ei valmistu automaattisesti, avaa projekti VCC:ssä tai ALCOMissa ja lisää <strong>Kawaii Posing Tool</strong> ja <strong>Modular Avatar</strong>. Yhteinen <strong>Unisaki Posing System</strong> ja <strong>NDMF</strong> ovat riippuvuuksia.</li>
 <li>Jos peruit vahvistuksen, tuo asennusohjelma uudelleen sopivana ajankohtana. Voit käyttää myös sen lisenssin asennuskomentoa kohdasta <strong>Tools &gt; Unisaki Studio</strong>, kun aktivointiskripti on yhä mukana. Vanhemmissa koonneissa alivalikon nimi on <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Tämän latauksen asentama sisältö</h3>
-<p><strong>Kawaii Posing Tool 3.2.0 ja Unisaki Posing System 3.2.0.</strong> Tämä versio lisää 30 kielen asennusikkunat, Unityn Inspectorin ja valikot, vakioasentojen nimet, pelivalikot sekä offline-ohjeet. Vaihda työkalun kieltä Inspectorin yläosan kielivalitsimesta. Asennusohjelma lataa nämä versiot ja niiden yhteensopivat riippuvuudet VPM-repositorioista.</p>
+<p><strong>Kawaii Posing Tool 3.2.1 ja Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing Tool sisältää asentokirjaston, asetustyökalut ja avatarin säätöesiasetukset. Asennusohjelma aktivoi tuotteen nykyisen paikallisen lisenssin. Uutta Gumroad-lisenssiavaimen kenttää ei tarvita. Älä koskaan julkaise asennustiedostoja tai lisenssitietoja julkisessa tukipyynnössä.</p>
 <p>Kieliasetukset tallennetaan Unity EditorPrefsiin nykyiselle käyttöjärjestelmäkäyttäjälle, ja ne ovat yhteisiä tämän tietokoneen Unity-projekteille. Ilman tallennettua valintaa asennusohjelma seuraa käyttöjärjestelmän kieltä. Jos kieltä ei tueta, käytetään englantia. Tuotelisenssien nykyinen tallennus säilyy: Windowsissa nykyisen käyttäjän <code dir="ltr">Software/UnisakiStudio</code>-rekisteriavain ja macOS/Linuxissa käyttäjäkohtaiset lisenssitiedostot. Kielen vaihtaminen ei poista lisenssiä. Kaikki poseeraustyökalut ja avatarit käyttävät samaa kieltä. Kielen vaihtaminen minkä tahansa työkalun Inspectorissa päivittää yhteisen asetuksen; avatarikohtaisia kielivalintoja ei käytetä. Kielipainike näkyy vain ensimmäisessä asennusvahvistuksessa, jos kieltä ei ole tallennettu. Myöhemmät kielenvaihdot tehdään Inspectorissa.</p>
 <h2>2. Lisää työkalu avatariin</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Valitse työkalun objekti, haluamasi asennot ja toiminnot ja lataa avatar normaalisti VRChat SDK:lla.</li>
 </ol>
 <h3>Kielivalinta ja tutut nimet</h3>
-<p>Tässä versiossa <strong>Language / 言語</strong> on työkalun Inspectorin yläosassa. Sama valinta koskee Inspectoria ja luotavaa pelivalikkoa. Avatar tallentaa valitun kielensä, ja viimeinen valinta muistetaan tämän tietokoneen muissa työkaluissa ja projekteissa. Lataa avatar uudelleen palveluun vaihtaaksesi VRChatissa näkyvän kielen.</p>
+<p>Valitse näyttökieli Inspectorin yläosasta kohdasta ”Language / 言語”. Sama valinta koskee Inspectoria ja luotavaa VRChat-valikkoa. Lataa avatar uudelleen palveluun, jotta pelissä näkyvä kieli vaihtuu.</p>
 <p>Käytä alla olevaa nimitaulukkoa seuratessasi vanhoja japaninkielisiä ohjeita. Tämä versio sisältää kielivalitsimen, käännetyn Inspectorin, vakioasentojen nimet ja pelivalikot kaikille 30 kielelle.</p>
 <div class="table-scroll"><table><thead><tr><th>Suomenkielinen nimi</th><th>Japaninkielinen nimi vanhoissa koonneissa</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Lataa uudelleen</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Mukana toimitettujen Inspectorin, muokkaus- ja asennusikkunoiden, vakioasentojen nimien sekä luotujen valikoiden käännökset kattavat kaikki 30 valittavaa kieltä. README, muutosloki ja offline-käyttöohje toimitetaan jokaiselle valittavalle kielelle. Avatarien nimet, tallennetut objektinimet, omat asentojen nimet, resurssien tiedostonimet ja sisäiset parametrien tunnisteet voivat säilyttää alkuperäisen kirjoitusasunsa.</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">30 kielen pikaohjeet</a> sisältävät toimintojen kuvaukset ja vakioasentojen nimitaulukot. Ne ovat tiiviitä viitteitä. Avaa täydelliset ohjeet kielihakemistosta.</p>
 <h2>3. Valitse asennot ja toiminnot</h2>
 <p>Inspectorissa on kolme päävälilehteä:</p>
 <div class="table-scroll"><table><thead><tr><th>Välilehti</th><th>Käyttötarkoitus</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Lisenssit ja kiitokset</h2>
 <p><a href="../../Terms.en.html">Tuotesopimuksen englanninkielinen viitteellinen käännös</a> toimitetaan alkuperäisen japaninkielisen sopimuksen rinnalla.</p>
-<p>Lue alkuperäinen tuotesopimus ja yhteisen järjestelmän sopimus paketin READMEn vierestä tai ostetun ZIP-paketin <code dir="ltr">Licenses</code>-kansiosta. Toimitettu englanninkielinen Unisaki Posing Systemin sopimus on järjestelmän olemassa oleva viitteellinen käännös. Tuotteen japaninkielinen sopimus sisältyy edelleen erikseen. Käyttöohje ei muuta sopimuksia eikä myönnä lisäoikeuksia. Ota yhteyttä tukeen tuotetietojen käyttöä tai uudelleenjakelua koskevissa kysymyksissä.</p>
-<p>Asennusohjelma sisältää <strong>anatawa12</strong>:n muokatun <strong>VPMPackageAutoInstallerin</strong> sekä <strong>SimpleJsonin</strong> ja <strong>semver.netin</strong>. Niiden tekijänoikeusilmoitukset ja MIT-lisenssitekstit ovat ostetun ZIP-paketin <code dir="ltr">ThirdPartyNotices.txt</code>-tiedostossa. Asentokirjastolla ja muilla tuoteresursseilla on omat tuotelisenssinsä.</p></main>
+<p>Lue alkuperäinen tuotesopimus ja yhteisen järjestelmän sopimus paketin READMEn vierestä tai ostetun ZIP-paketin <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad)-kansiosta. Toimitettu englanninkielinen Unisaki Posing Systemin sopimus on järjestelmän olemassa oleva viitteellinen käännös. Tuotteen japaninkielinen sopimus sisältyy edelleen erikseen. Käyttöohje ei muuta sopimuksia eikä myönnä lisäoikeuksia. Ota yhteyttä tukeen tuotetietojen käyttöä tai uudelleenjakelua koskevissa kysymyksissä.</p>
+<p>Asennusohjelma sisältää <strong>anatawa12</strong>:n muokatun <strong>VPMPackageAutoInstallerin</strong> sekä <strong>SimpleJsonin</strong> ja <strong>semver.netin</strong>. Niiden tekijänoikeusilmoitukset ja MIT-lisenssitekstit ovat ostetun ZIP-paketin <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad)-tiedostossa. Asentokirjastolla ja muilla tuoteresursseilla on omat tuotelisenssinsä.</p></main>
 </body></html>

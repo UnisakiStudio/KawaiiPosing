@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.2.1] - Unreleased
+
+- Moved the integration prefabs for Kawaii Sitting and Sleep Together into their respective VPM packages.
+
 ## [3.2.0] - 2026-11-22
 
 ### Added

@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Nederlands · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Wijzigingsgeschiedenis</a><a href="UserGuide.html">Kawaii Posing — Nederlandse handleiding</a></nav>
 <main><h1>Kawaii Posing — Nederlandse handleiding</h1>
 <p>Kawaii Posing biedt 85 poses voor desktop en driepunt-VR: 15 staand, 20 hurkend/op stoel, 17 zittend op de grond, 17 op de rug en 16 op de buik.</p>
-<p>Deze gids beschrijft installeren, avatarinstellingen, VRChat-bediening, bewerken, updates en problemen. <code dir="ltr">START_HERE.html</code> in het gekochte ZIP leidt het snelst naar installatie.</p>
+<p>Deze gids beschrijft installeren, avatarinstellingen, VRChat-bediening, bewerken, updates en problemen.</p>
 <h2>Voor je begint</h2>
 <ul>
 <li>Gebruik een Unity 2022.3 VRChat-<strong>avatarproject</strong> via VRChat Creator Companion (VCC) of ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Licentie en product installeren</h2>
 <ol>
 <li>Pak het hele ZIP uit buiten je Unity-project.</li>
-<li>Open het juiste project en importeer <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> via <strong>Assets &gt; Import Package &gt; Custom Package</strong>, of open met Unity.</li>
+<li>Open het juiste project en importeer <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) via <strong>Assets &gt; Import Package &gt; Custom Package</strong>, of open met Unity.</li>
 <li>Lees import-/installatiebevestigingen. De licentiebevestiging noemt welke licenties komen. Gebruik <strong>Taal…</strong> of <strong>言語...</strong> om taal te wijzigen.</li>
 <li>Bevestig de licentie, ook voor Unisaki Posing System. Opruimen van installerbestanden achteraf verwijdert de licentie niet.</li>
 <li>Controleer automatische pakketinstallatie: pakketten/bronnen en voorgestelde oude bestanden/mappen. Ga door als dit klopt.</li>
-<li>Wacht op import/compilatie. Voeg bij mislukte automatische installatie <strong>Kawaii Posing</strong> en <strong>Modular Avatar</strong> via VCC/ALCOM toe. <strong>Unisaki Posing System</strong> en <strong>NDMF</strong> zijn afhankelijkheden. <code dir="ltr">Optional-VCC-Links</code> bevat oorspronkelijke repositorysnelkoppelingen voor VCC op Windows.</li>
+<li>Wacht op import/compilatie. Voeg bij mislukte automatische installatie <strong>Kawaii Posing</strong> en <strong>Modular Avatar</strong> via VCC/ALCOM toe. <strong>Unisaki Posing System</strong> en <strong>NDMF</strong> zijn afhankelijkheden.</li>
 <li>Na annuleren importeer opnieuw wanneer je klaar bent. Met aanwezige activator kan ook de licentieopdracht onder <strong>Tools &gt; Unisaki Studio</strong>; oudere builds noemen dat <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Wat deze download installeert</h3>
-<p><strong>Kawaii Posing 3.2.0 met Unisaki Posing System 3.2.0.</strong> Deze versie voegt dertig talen toe voor installatie, Unity-Inspector/menu’s, standaardnamen, spelmenu’s en offline documenten. Kies boven in de Inspector. De installer downloadt deze versies en passende afhankelijkheden uit VPM.</p>
+<p><strong>Kawaii Posing 3.2.1 met Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing bevat poses, instellingstools en avatarvoorinstellingen. De installer activeert de bestaande lokale licentie, zonder nieuw Gumroad-sleutelveld. Plaats nooit installer- of licentiedata openbaar in hulpvragen.</p>
 <p>Taal staat in Unity EditorPrefs voor de systeemgebruiker, gedeeld tussen projecten op deze computer. Zonder voorkeur systeemtaal/Engels. Licenties blijven in <code dir="ltr">Software/UnisakiStudio</code> voor Windows of gebruikersbestanden op macOS/Linux. Taal wijzigen verwijdert niets. Alle posehulpmiddelen en avatars gebruiken dezelfde taal. Een wijziging in de Inspector van een hulpmiddel werkt de gedeelde voorkeur bij; taalkeuzes per avatar worden genegeerd. De taalknop verschijnt alleen bij de eerste installatiebevestiging als er nog geen taal is opgeslagen. Latere taalwijzigingen gebeuren in de Inspector.</p>
 <h2>2. Toevoegen aan een avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Selecteer tool, poses en functies en upload met VRChat SDK.</li>
 </ol>
 <h3>Taalkeuze en bekende labels</h3>
-<p><strong>Language / 言語</strong> staat bovenaan. Eén keuze stuurt Inspector/menu en wordt in de avatar bewaard, met laatste keuze voor andere tools/projecten op deze computer. Upload opnieuw voor een andere taal in VRChat.</p>
+<p>Kies de taal bij Language / 言語 boven in de Inspector. Eén keuze geldt voor de Inspector en de gegenereerde VRChat-menu’s. Upload de avatar opnieuw om de taal in het spel te veranderen.</p>
 <p>Gebruik de tabel bij oude Japanse tutorials. Deze versie heeft selector, Inspector, standaardnamen en spelmenu’s in alle 30 talen.</p>
 <div class="table-scroll"><table><thead><tr><th>Nederlands</th><th>Japans label in oudere builds</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Opnieuw laden</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector, bewerkings-/installatiedialogen, standaardnamen en menu’s zijn in 30 talen. README, geschiedenis en offline gids in elke taal. Avatarnamen, opgeslagen objecten, eigen poses, bestanden en interne ID’s kunnen origineel blijven.</p>
-<p>De <a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">korte referenties in 30 talen</a> bevatten functies en standaardnamen. Gebruik de talenindex voor volledige documentatie.</p>
 <h2>3. Poses en functies kiezen</h2>
 <p>De Inspector heeft drie hoofdtabbladen:</p>
 <div class="table-scroll"><table><thead><tr><th>Tabblad</th><th>Doel</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Licenties en credits</h2>
 <p>Een <a href="../../Terms.en.html">Engelse referentievertaling van de productvoorwaarden</a> zit bij het Japanse origineel.</p>
-<p>Lees product- en kernvoorwaarden naast README of in <code dir="ltr">Licenses</code> van het ZIP. De Engelse kernvoorwaarden zijn een bestaande referentievertaling; Japanse productvoorwaarden blijven apart. Deze handleiding wijzigt de overeenkomsten niet en verleent geen extra rechten. Vraag ondersteuning bij gebruik/verspreiding van productdata.</p>
-<p>Installer bevat aangepaste <strong>VPMPackageAutoInstaller</strong> van <strong>anatawa12</strong>, met <strong>SimpleJson</strong> en <strong>semver.net</strong>. Copyrightvermeldingen en MIT-licentieteksten staan in <code dir="ltr">ThirdPartyNotices.txt</code> in het gekochte ZIP. Bibliotheek en bronnen hebben eigen productlicenties.</p></main>
+<p>Lees product- en kernvoorwaarden naast README of in <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) van het ZIP. De Engelse kernvoorwaarden zijn een bestaande referentievertaling; Japanse productvoorwaarden blijven apart. Deze handleiding wijzigt de overeenkomsten niet en verleent geen extra rechten. Vraag ondersteuning bij gebruik/verspreiding van productdata.</p>
+<p>Installer bevat aangepaste <strong>VPMPackageAutoInstaller</strong> van <strong>anatawa12</strong>, met <strong>SimpleJson</strong> en <strong>semver.net</strong>. Copyrightvermeldingen en MIT-licentieteksten staan in <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) in het gekochte ZIP. Bibliotheek en bronnen hebben eigen productlicenties.</p></main>
 </body></html>

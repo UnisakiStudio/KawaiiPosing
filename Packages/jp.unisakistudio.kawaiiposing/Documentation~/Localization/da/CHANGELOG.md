@@ -1,5 +1,9 @@
 # Ændringshistorik
 
+## [3.2.1] - Ikke udgivet endnu
+
+- Integrationsprefabs til Kawaii Sitting og Sleep Together er flyttet til de respektive VPM-pakker.
+
 ## [3.2.0] - 2026-11-22
 
 ### Tilføjet

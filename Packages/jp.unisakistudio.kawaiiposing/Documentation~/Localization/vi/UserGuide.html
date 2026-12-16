@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Tiếng Việt · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Lịch sử thay đổi</a><a href="UserGuide.html">Kawaii Posing Tool — Hướng dẫn người dùng tiếng Việt</a></nav>
 <main><h1>Kawaii Posing Tool — Hướng dẫn người dùng tiếng Việt</h1>
 <p>Kawaii Posing cung cấp 85 tư thế cho chế độ máy tính và VR ba điểm: 15 đứng, 20 ngồi xổm/ghế, 17 ngồi sàn, 17 nằm ngửa và 16 nằm sấp.</p>
-<p>Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRChat, sửa tư thế, cập nhật và khắc phục sự cố. ZIP đã mua có <code dir="ltr">START_HERE.html</code> để đến phần cài đặt nhanh nhất.</p>
+<p>Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRChat, sửa tư thế, cập nhật và khắc phục sự cố.</p>
 <h2>Trước khi bắt đầu</h2>
 <ul>
 <li>Dùng dự án <strong>avatar</strong> VRChat Unity 2022.3 được tạo hoặc quản lý bằng VRChat Creator Companion (VCC) hay ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Cài giấy phép và sản phẩm</h2>
 <ol>
 <li>Giải nén toàn bộ ZIP vào thư mục thường bên ngoài dự án Unity.</li>
-<li>Mở dự án avatar đích trong Unity. Nhập <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> bằng <strong>Assets &gt; Import Package &gt; Custom Package</strong>, hoặc mở tệp bằng Unity.</li>
+<li>Mở dự án avatar đích trong Unity. Nhập <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) bằng <strong>Assets &gt; Import Package &gt; Custom Package</strong>, hoặc mở tệp bằng Unity.</li>
 <li>Đọc thông báo nhập và cài đặt. Xác nhận giấy phép giải thích giấy phép sản phẩm nào sẽ được cài. Dùng <strong>Ngôn ngữ…</strong> (hoặc <strong>言語...</strong>) trong hộp thoại xác nhận để đổi ngôn ngữ trình cài.</li>
 <li>Xác nhận cài giấy phép. Giấy phép cũng bao gồm Unisaki Posing System chung dùng bởi sản phẩm. Trình cài có thể đề nghị xóa tệp thiết lập của nó sau đó; dọn dẹp này không xóa giấy phép sản phẩm đã cài.</li>
 <li>Xem xác nhận trình cài gói tự động. Nó liệt kê gói/kho sẽ thêm và tệp/thư mục cũ dự định xóa. Tiếp tục nếu đúng các mục bạn muốn.</li>
-<li>Đợi Unity nhập và biên dịch xong. Nếu cài gói không tự hoàn tất, mở dự án bằng VCC hoặc ALCOM và thêm <strong>Kawaii Posing Tool</strong>, <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> chung và <strong>NDMF</strong> là gói phụ thuộc. <code dir="ltr">Optional-VCC-Links</code> chứa lối tắt kho gốc đi kèm sản phẩm dành cho người dùng VCC Windows.</li>
+<li>Đợi Unity nhập và biên dịch xong. Nếu cài gói không tự hoàn tất, mở dự án bằng VCC hoặc ALCOM và thêm <strong>Kawaii Posing Tool</strong>, <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> chung và <strong>NDMF</strong> là gói phụ thuộc.</li>
 <li>Nếu đã hủy xác nhận, nhập lại trình cài khi sẵn sàng. Bạn cũng có thể dùng lệnh cài giấy phép trong <strong>Tools &gt; Unisaki Studio</strong> khi trình kích hoạt vẫn còn. Ở bản dựng cũ, menu con này tên <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Bản tải này cài những gì</h3>
-<p><strong>Kawaii Posing Tool 3.2.0 với Unisaki Posing System 3.2.0.</strong> Phiên bản này bổ sung hộp thoại cài đặt, Inspector/menu Unity, tên tư thế chuẩn, menu trò chơi và tài liệu ngoại tuyến bằng ba mươi ngôn ngữ. Dùng bộ chọn ngôn ngữ đầu Inspector để đổi ngôn ngữ công cụ. Trình cài tải các phiên bản này và phụ thuộc tương thích từ kho VPM.</p>
+<p><strong>Kawaii Posing Tool 3.2.1 với Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing Tool gồm thư viện tư thế, công cụ cấu hình và thiết lập sẵn hiệu chỉnh avatar. Trình cài kích hoạt giấy phép cục bộ hiện có; không yêu cầu ô khóa giấy phép Gumroad mới. Không bao giờ đăng tệp trình cài hoặc dữ liệu giấy phép trong yêu cầu hỗ trợ công khai.</p>
 <p>Tùy chọn ngôn ngữ lưu qua Unity EditorPrefs cho người dùng hệ điều hành hiện tại và dùng chung giữa dự án Unity trên máy này. Nếu chưa lưu lựa chọn, trình cài theo ngôn ngữ hệ điều hành; ngôn ngữ không hỗ trợ dùng tiếng Anh. Giấy phép sản phẩm giữ nơi lưu hiện có: khóa registry <code dir="ltr">Software/UnisakiStudio</code> của người dùng hiện tại trên Windows và tệp giấy phép riêng người dùng trên macOS/Linux. Đổi ngôn ngữ không xóa giấy phép. Tất cả công cụ tạo dáng và avatar dùng chung một ngôn ngữ. Thay đổi trong Inspector của bất kỳ công cụ nào sẽ cập nhật tùy chọn chung; lựa chọn ngôn ngữ riêng của từng avatar không được sử dụng. Nút ngôn ngữ chỉ xuất hiện ở bước xác nhận cài đặt đầu tiên khi chưa lưu ngôn ngữ. Các lần đổi ngôn ngữ sau được thực hiện trong Inspector.</p>
 <h2>2. Thêm công cụ vào avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Chọn đối tượng công cụ, chọn tư thế/tính năng muốn dùng rồi tải avatar lên như thường qua VRChat SDK.</li>
 </ol>
 <h3>Chọn ngôn ngữ và nhãn quen thuộc</h3>
-<p>Phiên bản này có <strong>Language / 言語</strong> ở đầu Inspector công cụ. Một lựa chọn điều khiển cả Inspector và menu trò chơi được tạo. Avatar lưu ngôn ngữ đã chọn; lựa chọn gần nhất được nhớ cho công cụ/dự án khác trên máy này. Tải avatar lên lại để đổi ngôn ngữ thấy trong VRChat.</p>
+<p>Chọn ngôn ngữ hiển thị bằng “Language / 言語” ở đầu Inspector. Một lựa chọn áp dụng cho cả Inspector và menu VRChat được tạo. Tải avatar lên lại để thay đổi ngôn ngữ trong trò chơi.</p>
 <p>Dùng bảng nhãn dưới đây khi làm theo hướng dẫn tiếng Nhật cũ. Phiên bản có bộ chọn ngôn ngữ, Inspector được bản địa hóa, tên tư thế chuẩn được dịch và menu trò chơi cho cả 30 ngôn ngữ.</p>
 <div class="table-scroll"><table><thead><tr><th>Nhãn tiếng Việt</th><th>Nhãn tiếng Nhật ở bản cũ</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Tải lại</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector, hộp thoại chỉnh sửa/cài đặt, tên tư thế chuẩn và menu được tạo có bản dịch cho cả 30 ngôn ngữ có thể chọn. README, lịch sử thay đổi và hướng dẫn ngoại tuyến được cung cấp cho từng ngôn ngữ. Tên avatar, tên đối tượng đã lưu, tên tư thế tùy chỉnh, tên tệp tài nguyên và mã định danh tham số nội bộ có thể giữ cách viết gốc.</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">Tham khảo nhanh 30 ngôn ngữ</a> gồm giải thích tính năng và bảng tên tư thế chuẩn. Đây là tài liệu ngắn gọn; dùng mục lục ngôn ngữ để đọc tài liệu đầy đủ.</p>
 <h2>3. Chọn tư thế và tính năng</h2>
 <p>Inspector có ba thẻ chính:</p>
 <div class="table-scroll"><table><thead><tr><th>Thẻ</th><th>Dùng cho</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Giấy phép và ghi công</h2>
 <p><a href="../../Terms.en.html">Bản dịch tham khảo tiếng Anh của thỏa thuận sản phẩm</a> được cung cấp cùng thỏa thuận tiếng Nhật gốc.</p>
-<p>Đọc thỏa thuận sản phẩm gốc và thỏa thuận hệ thống chung cạnh README gói hoặc trong thư mục <code dir="ltr">Licenses</code> của ZIP đã mua. Thỏa thuận Unisaki Posing System tiếng Anh đi kèm là bản dịch tham khảo hiện có của hệ thống; thỏa thuận tiếng Nhật sản phẩm vẫn cung cấp riêng. Hướng dẫn không thay đổi thỏa thuận hay cấp thêm quyền. Liên hệ hỗ trợ nếu hỏi về sử dụng/phân phối lại dữ liệu sản phẩm.</p>
-<p>Trình cài gồm <strong>VPMPackageAutoInstaller</strong> đã chỉnh sửa của <strong>anatawa12</strong>, cùng <strong>SimpleJson</strong> và <strong>semver.net</strong>. Thông báo bản quyền và văn bản giấy phép MIT có trong <code dir="ltr">ThirdPartyNotices.txt</code> của ZIP đã mua. Thư viện tư thế và tài nguyên sản phẩm khác có giấy phép sản phẩm riêng.</p></main>
+<p>Đọc thỏa thuận sản phẩm gốc và thỏa thuận hệ thống chung cạnh README gói hoặc trong thư mục <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) của ZIP đã mua. Thỏa thuận Unisaki Posing System tiếng Anh đi kèm là bản dịch tham khảo hiện có của hệ thống; thỏa thuận tiếng Nhật sản phẩm vẫn cung cấp riêng. Hướng dẫn không thay đổi thỏa thuận hay cấp thêm quyền. Liên hệ hỗ trợ nếu hỏi về sử dụng/phân phối lại dữ liệu sản phẩm.</p>
+<p>Trình cài gồm <strong>VPMPackageAutoInstaller</strong> đã chỉnh sửa của <strong>anatawa12</strong>, cùng <strong>SimpleJson</strong> và <strong>semver.net</strong>. Thông báo bản quyền và văn bản giấy phép MIT có trong <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) của ZIP đã mua. Thư viện tư thế và tài nguyên sản phẩm khác có giấy phép sản phẩm riêng.</p></main>
 </body></html>

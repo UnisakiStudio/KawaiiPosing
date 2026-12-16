@@ -2,7 +2,7 @@
 
 Kawaii Posing为桌面和3点VR提供85种姿势：15种站姿、20种半蹲/椅子坐姿、17种地面坐姿、17种仰卧和16种俯卧姿势。
 
-本指南涵盖安装、头像设置、VRChat操作、姿势编辑、更新和故障排查。购买的ZIP内包含`START_HERE.html`，可快速进入安装说明。
+本指南涵盖安装、头像设置、VRChat操作、姿势编辑、更新和故障排查。
 
 ## 开始前
 
@@ -15,16 +15,16 @@ Kawaii Posing为桌面和3点VR提供85种姿势：15种站姿、20种半蹲/椅
 ## 1. 安装许可证与商品
 
 1. 将整个ZIP解压到Unity项目以外的普通文件夹。
-2. 在Unity中打开目标虚拟形象项目。通过**Assets > Import Package > Custom Package**导入`Installer/KawaiiPosing_Installer.unitypackage`，也可使用Unity打开该文件。
+2. 在Unity中打开目标虚拟形象项目。通过**Assets > Import Package > Custom Package**导入`可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad)，也可使用Unity打开该文件。
 3. 阅读导入和安装提示。许可证确认框会说明将安装哪些商品许可证。可通过确认框中的**语言…**（或**言語...**）更改安装程序语言。
 4. 确认安装许可证。许可证也涵盖本商品所用的共用Unisaki Posing System。安装程序之后可能提议删除自身的安装文件；此清理不会移除已安装的商品许可证。
 5. 查看自动软件包安装程序的确认内容，其中会列出拟添加的软件包与仓库，以及拟删除的旧文件或文件夹。确认这些项目正是所需内容后再继续。
-6. 等待Unity完成导入和编译。如果未自动完成软件包安装，请在VCC或ALCOM中打开此项目，添加**Kawaii Posing Tool**和**Modular Avatar**。共用**Unisaki Posing System**和**NDMF**会作为依赖安装。`Optional-VCC-Links`包含商品原附的仓库快捷方式，供Windows VCC用户使用。
+6. 等待Unity完成导入和编译。如果未自动完成软件包安装，请在VCC或ALCOM中打开此项目，添加**Kawaii Posing Tool**和**Modular Avatar**。共用**Unisaki Posing System**和**NDMF**会作为依赖安装。
 7. 若取消了确认，准备好后可重新导入安装程序。激活程序仍在项目中时，也可使用**Tools > Unisaki Studio**中的许可证安装命令。旧版中此子菜单名为**ゆにさきスタジオ**。
 
 ### 此下载会安装什么
 
-**Kawaii Posing Tool 3.2.0与Unisaki Posing System 3.2.0。**此版本为安装对话框、Unity Inspector与菜单、标准姿势名、游戏内菜单和离线文档新增30种语言。可通过Inspector顶部的语言选择器切换工具语言。安装程序会从VPM仓库下载这些版本及其兼容依赖。
+**Kawaii Posing Tool 3.2.1与Unisaki Posing System 3.3.4。**
 
 Kawaii Posing Tool包含姿势库、配置工具和虚拟形象调整预设。安装程序会激活商品现有的本地许可证，不需要新增的Gumroad许可证密钥输入栏。请勿在公开支持请求中上传安装程序文件或许可证数据。
 
@@ -41,7 +41,7 @@ Kawaii Posing Tool包含姿势库、配置工具和虚拟形象调整预设。�
 
 ### 语言选择与常见标签
 
-本版本在工具Inspector顶部提供**Language / 言語**。同一选择控制Inspector和生成的游戏内菜单。所选语言保存在虚拟形象中，最后的选择也会用于此计算机上的其他工具和项目。要更改VRChat中显示的语言，请重新上传虚拟形象。
+在Inspector最上方的“Language / 言語”中选择显示语言。同一项选择会同时应用于Inspector和生成的VRChat菜单。要更改游戏内的显示语言，请重新上传虚拟形象。
 
 参照旧日语教程时，可使用下方标签对照表。本版本包含语言选择器，并为全部30种语言提供本地化的Inspector、标准姿势名和游戏内菜单。
 
@@ -59,8 +59,6 @@ Kawaii Posing Tool包含姿势库、配置工具和虚拟形象调整预设。�
 | Reload | 再読込 |
 
 随附的Inspector、编辑器及安装对话框、标准姿势名和生成菜单，已为全部30种可选语言提供翻译。每种可选语言均提供README、更新记录和离线手册。虚拟形象名称、保存的对象名、自定义姿势名、资源文件名和内部参数标识符可能保留原始拼写。
-
-[30种语言的快速参考](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html)涵盖功能说明和标准姿势名表。这是简明参考；完整文档请从语言列表进入。
 
 ## 3. 选择姿势与功能
 
@@ -187,6 +185,6 @@ Inspector显示的是姿势工具占用的部分，而非整个虚拟形象的�
 
 随附[商品协议的英语参考译文](../../Terms.en.html)，与原始日语协议一同提供。
 
-请阅读软件包README旁或购买ZIP的`Licenses`文件夹中的原始商品协议与共用系统协议。随附的Unisaki Posing System英语协议是该系统现有的参考译文，商品的日语协议仍单独提供。本指南不会更改协议，也不会授予额外权利。使用或再分发商品数据如有疑问，请联系支持。
+请阅读软件包README旁或购买ZIP的`利用規約` (BOOTH) / `Legal` (Gumroad)文件夹中的原始商品协议与共用系统协议。随附的Unisaki Posing System英语协议是该系统现有的参考译文，商品的日语协议仍单独提供。本指南不会更改协议，也不会授予额外权利。使用或再分发商品数据如有疑问，请联系支持。
 
-安装程序包含由**anatawa12**开发并经修改的**VPMPackageAutoInstaller**，以及**SimpleJson**和**semver.net**。其版权声明和MIT许可证正文位于购买ZIP内的`ThirdPartyNotices.txt`。姿势库和其他商品资源适用各自的商品许可证。
+安装程序包含由**anatawa12**开发并经修改的**VPMPackageAutoInstaller**，以及**SimpleJson**和**semver.net**。其版权声明和MIT许可证正文位于购买ZIP内的`利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad)。姿势库和其他商品资源适用各自的商品许可证。

@@ -1,5 +1,9 @@
 # 更新紀錄
 
+## [3.2.1] - 尚未發行
+
+- 已將 Kawaii Sitting 和 Sleep Together 的整合 Prefab 移至各自的 VPM 套件。
+
 ## [3.2.0] - 2026-11-22
 
 ### 新增

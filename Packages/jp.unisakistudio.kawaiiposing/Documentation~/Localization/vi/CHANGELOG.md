@@ -1,5 +1,9 @@
 # Lịch sử thay đổi
 
+## [3.2.1] - Chưa phát hành
+
+- Đã chuyển các prefab tích hợp của Kawaii Sitting và Sleep Together vào gói VPM tương ứng của từng sản phẩm.
+
 ## [3.2.0] - 2026-11-22
 
 ### Đã thêm

@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Português · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Histórico de alterações</a><a href="UserGuide.html">Kawaii Posing — Manual em português</a></nav>
 <main><h1>Kawaii Posing — Manual em português</h1>
 <p>Kawaii Posing oferece 85 poses para desktop e VR de três pontos: 15 em pé, 20 agachadas/em cadeira, 17 sentadas no chão, 17 de costas e 16 de bruços.</p>
-<p>Este manual cobre instalação, configuração do avatar, controlos VRChat, edição de poses, atualizações e resolução de problemas. O ZIP comprado inclui <code dir="ltr">START_HERE.html</code> para chegar mais depressa à instalação.</p>
+<p>Este manual cobre instalação, configuração do avatar, controlos VRChat, edição de poses, atualizações e resolução de problemas.</p>
 <h2>Antes de começar</h2>
 <ul>
 <li>Utilize um projeto de <strong>avatar</strong> VRChat no Unity 2022.3, criado ou gerido com VRChat Creator Companion (VCC) ou ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Instalar licença e produto</h2>
 <ol>
 <li>Extraia todo o ZIP para uma pasta normal fora do projeto Unity.</li>
-<li>Abra o projeto desejado e importe <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> em <strong>Assets &gt; Import Package &gt; Custom Package</strong>, ou abra o ficheiro com Unity.</li>
+<li>Abra o projeto desejado e importe <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) em <strong>Assets &gt; Import Package &gt; Custom Package</strong>, ou abra o ficheiro com Unity.</li>
 <li>Leia pedidos de importação/instalação. A confirmação da licença explica as licenças a instalar. Use <strong>Idioma…</strong> ou <strong>言語...</strong> num diálogo para mudar o idioma.</li>
 <li>Confirme a licença, que também cobre Unisaki Posing System. O instalador pode depois oferecer remover os próprios ficheiros; isto não remove a licença instalada.</li>
 <li>Reveja a confirmação automática: pacotes/repositórios a adicionar e ficheiros/pastas antigos propostos para remoção. Continue se forem os pretendidos.</li>
-<li>Aguarde importação e compilação. Se não terminar automaticamente, abra o projeto em VCC ou ALCOM e adicione <strong>Kawaii Posing</strong> e <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> e <strong>NDMF</strong> são dependências. <code dir="ltr">Optional-VCC-Links</code> contém atalhos originais dos repositórios para VCC no Windows.</li>
+<li>Aguarde importação e compilação. Se não terminar automaticamente, abra o projeto em VCC ou ALCOM e adicione <strong>Kawaii Posing</strong> e <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> e <strong>NDMF</strong> são dependências.</li>
 <li>Se cancelou, importe novamente quando estiver preparado. Enquanto existir o ativador, também pode usar o comando de instalação de licença em <strong>Tools &gt; Unisaki Studio</strong>. Nas versões antigas chama-se <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>O que esta transferência instala</h3>
-<p><strong>Kawaii Posing 3.2.0 com Unisaki Posing System 3.2.0.</strong> Esta versão acrescenta diálogos de instalação, Inspector/menus Unity, nomes padrão, menus no jogo e documentação offline em trinta idiomas. Escolha o idioma no topo do Inspector. O instalador transfere essas versões e dependências compatíveis por VPM.</p>
+<p><strong>Kawaii Posing 3.2.1 com Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing inclui biblioteca de poses, ferramentas de configuração e predefinições do avatar. O instalador ativa a licença local existente; não exige novo campo de chave Gumroad. Não publique ficheiros do instalador ou dados de licença em pedidos públicos de suporte.</p>
 <p>O idioma é guardado em Unity EditorPrefs para o utilizador atual e partilhado entre projetos deste computador. Sem preferência segue o sistema, usando inglês se não suportado. Licenças mantêm registo <code dir="ltr">Software/UnisakiStudio</code> do utilizador no Windows e ficheiros por utilizador no macOS/Linux. Mudar idioma não apaga licença. Todas as ferramentas de poses e todos os avatares usam o mesmo idioma. Alterá-lo no Inspector de qualquer ferramenta atualiza a preferência comum; as escolhas de idioma por avatar são ignoradas. O botão de idioma aparece apenas na confirmação inicial da instalação quando não há um idioma guardado. As alterações posteriores são feitas no Inspector.</p>
 <h2>2. Adicionar ao avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Selecione a ferramenta, escolha poses/funções e envie normalmente pelo VRChat SDK.</li>
 </ol>
 <h3>Idioma e rótulos conhecidos</h3>
-<p>Esta versão oferece <strong>Language / 言語</strong> no topo. A escolha controla Inspector e menu gerado. O avatar guarda o idioma, lembrando a última seleção para ferramentas/projetos do computador. Envie novamente para alterar o idioma visto em VRChat.</p>
+<p>Escolha o idioma em «Language / 言語», no topo do Inspector. Uma única escolha aplica-se ao Inspector e aos menus VRChat gerados. Carregue novamente o avatar para mudar o idioma dentro do jogo.</p>
 <p>Use a tabela ao seguir tutoriais japoneses antigos. Esta versão tem seletor, Inspector, nomes padrão e menus nos 30 idiomas.</p>
 <div class="table-scroll"><table><thead><tr><th>Português</th><th>Rótulo japonês nas versões antigas</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Recarregar</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector, diálogos de edição/instalação, nomes padrão e menus gerados estão traduzidos nos 30 idiomas. README, histórico e manual offline estão disponíveis em cada um. Nomes de avatar, objetos guardados, poses próprias, ficheiros e identificadores internos podem conservar a escrita original.</p>
-<p>As <a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">referências rápidas em 30 idiomas</a> explicam funções e nomes padrão. São referências breves; use o índice de idiomas para documentação completa.</p>
 <h2>3. Escolher poses e funções</h2>
 <p>O Inspector tem três separadores principais:</p>
 <div class="table-scroll"><table><thead><tr><th>Separador</th><th>Finalidade</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Licenças e créditos</h2>
 <p>É fornecida uma <a href="../../Terms.en.html">tradução inglesa de referência do acordo do produto</a> junto ao original japonês.</p>
-<p>Leia os acordos originais de produto/sistema junto ao README ou em <code dir="ltr">Licenses</code> no ZIP comprado. O inglês do sistema comum é uma tradução de referência existente; o acordo japonês do produto fica separado. O manual não altera acordos nem concede direitos adicionais. Consulte assistência sobre utilização/redistribuição.</p>
-<p>O instalador inclui <strong>VPMPackageAutoInstaller</strong> modificado de <strong>anatawa12</strong>, com <strong>SimpleJson</strong> e <strong>semver.net</strong>. Direitos de autor e textos MIT estão em <code dir="ltr">ThirdPartyNotices.txt</code> no ZIP. Biblioteca e recursos têm licenças próprias.</p></main>
+<p>Leia os acordos originais de produto/sistema junto ao README ou em <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) no ZIP comprado. O inglês do sistema comum é uma tradução de referência existente; o acordo japonês do produto fica separado. O manual não altera acordos nem concede direitos adicionais. Consulte assistência sobre utilização/redistribuição.</p>
+<p>O instalador inclui <strong>VPMPackageAutoInstaller</strong> modificado de <strong>anatawa12</strong>, com <strong>SimpleJson</strong> e <strong>semver.net</strong>. Direitos de autor e textos MIT estão em <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) no ZIP. Biblioteca e recursos têm licenças próprias.</p></main>
 </body></html>

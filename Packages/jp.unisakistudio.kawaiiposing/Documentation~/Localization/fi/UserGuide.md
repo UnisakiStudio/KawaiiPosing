@@ -2,7 +2,7 @@
 
 Kawaii Posing sisältää 85 asentoa työpöytätilaan ja kolmen pisteen VR-seurantaan: 15 seisoma-asentoa, 20 kyykky-/tuoli-istuntaa, 17 lattiaistuntaa, 17 selinmakuuasentoa ja 16 vatsamakuuasentoa.
 
-Tämä ohje kattaa asennuksen, avatarin asetukset, VRChat-ohjaimet, asentojen muokkauksen, päivitykset ja vianmäärityksen. Ostetun ZIP-paketin `START_HERE.html` opastaa nopeimmin asennukseen.
+Tämä ohje kattaa asennuksen, avatarin asetukset, VRChat-ohjaimet, asentojen muokkauksen, päivitykset ja vianmäärityksen.
 
 ## Ennen aloittamista
 
@@ -15,16 +15,16 @@ Tämä ohje kattaa asennuksen, avatarin asetukset, VRChat-ohjaimet, asentojen mu
 ## 1. Asenna lisenssi ja tuote
 
 1. Pura koko ZIP tavalliseen kansioon Unity-projektin ulkopuolelle.
-2. Avaa oikea avatarprojekti Unityssa. Tuo `Installer/KawaiiPosing_Installer.unitypackage` kohdasta **Assets > Import Package > Custom Package** tai avaa tiedosto Unitylla.
+2. Avaa oikea avatarprojekti Unityssa. Tuo `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) kohdasta **Assets > Import Package > Custom Package** tai avaa tiedosto Unitylla.
 3. Lue tuonti- ja asennuskehotteet. Lisenssivahvistus kertoo asennettavat tuotelisenssit. Vaihda asennusohjelman kieltä vahvistusikkunan **Kieli…**-painikkeella (tai **言語...**).
 4. Vahvista lisenssin asennus. Lisenssi kattaa myös tuotteen käyttämän yhteisen Unisaki Posing Systemin. Asennusohjelma voi tarjota omien asennustiedostojensa poistoa tämän jälkeen. Siivous ei poista asennettua tuotelisenssiä.
 5. Tarkista automaattisen pakettiasennuksen vahvistus. Siinä luetellaan lisättävät paketit ja repositoriot sekä poistettaviksi ehdotetut vanhat tiedostot tai kansiot. Jatka, kun kohteet ovat tarkoittamiasi.
-6. Odota Unityn tuonnin ja kääntämisen valmistumista. Jos pakettiasennus ei valmistu automaattisesti, avaa projekti VCC:ssä tai ALCOMissa ja lisää **Kawaii Posing Tool** ja **Modular Avatar**. Yhteinen **Unisaki Posing System** ja **NDMF** ovat riippuvuuksia. `Optional-VCC-Links` sisältää tuotteen alkuperäiset repositoriopikakuvakkeet Windowsin VCC-käyttäjille.
+6. Odota Unityn tuonnin ja kääntämisen valmistumista. Jos pakettiasennus ei valmistu automaattisesti, avaa projekti VCC:ssä tai ALCOMissa ja lisää **Kawaii Posing Tool** ja **Modular Avatar**. Yhteinen **Unisaki Posing System** ja **NDMF** ovat riippuvuuksia.
 7. Jos peruit vahvistuksen, tuo asennusohjelma uudelleen sopivana ajankohtana. Voit käyttää myös sen lisenssin asennuskomentoa kohdasta **Tools > Unisaki Studio**, kun aktivointiskripti on yhä mukana. Vanhemmissa koonneissa alivalikon nimi on **ゆにさきスタジオ**.
 
 ### Tämän latauksen asentama sisältö
 
-**Kawaii Posing Tool 3.2.0 ja Unisaki Posing System 3.2.0.** Tämä versio lisää 30 kielen asennusikkunat, Unityn Inspectorin ja valikot, vakioasentojen nimet, pelivalikot sekä offline-ohjeet. Vaihda työkalun kieltä Inspectorin yläosan kielivalitsimesta. Asennusohjelma lataa nämä versiot ja niiden yhteensopivat riippuvuudet VPM-repositorioista.
+**Kawaii Posing Tool 3.2.1 ja Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool sisältää asentokirjaston, asetustyökalut ja avatarin säätöesiasetukset. Asennusohjelma aktivoi tuotteen nykyisen paikallisen lisenssin. Uutta Gumroad-lisenssiavaimen kenttää ei tarvita. Älä koskaan julkaise asennustiedostoja tai lisenssitietoja julkisessa tukipyynnössä.
 
@@ -41,7 +41,7 @@ Kieliasetukset tallennetaan Unity EditorPrefsiin nykyiselle käyttöjärjestelm�
 
 ### Kielivalinta ja tutut nimet
 
-Tässä versiossa **Language / 言語** on työkalun Inspectorin yläosassa. Sama valinta koskee Inspectoria ja luotavaa pelivalikkoa. Avatar tallentaa valitun kielensä, ja viimeinen valinta muistetaan tämän tietokoneen muissa työkaluissa ja projekteissa. Lataa avatar uudelleen palveluun vaihtaaksesi VRChatissa näkyvän kielen.
+Valitse näyttökieli Inspectorin yläosasta kohdasta ”Language / 言語”. Sama valinta koskee Inspectoria ja luotavaa VRChat-valikkoa. Lataa avatar uudelleen palveluun, jotta pelissä näkyvä kieli vaihtuu.
 
 Käytä alla olevaa nimitaulukkoa seuratessasi vanhoja japaninkielisiä ohjeita. Tämä versio sisältää kielivalitsimen, käännetyn Inspectorin, vakioasentojen nimet ja pelivalikot kaikille 30 kielelle.
 
@@ -59,8 +59,6 @@ Käytä alla olevaa nimitaulukkoa seuratessasi vanhoja japaninkielisiä ohjeita.
 | Lataa uudelleen | 再読込 |
 
 Mukana toimitettujen Inspectorin, muokkaus- ja asennusikkunoiden, vakioasentojen nimien sekä luotujen valikoiden käännökset kattavat kaikki 30 valittavaa kieltä. README, muutosloki ja offline-käyttöohje toimitetaan jokaiselle valittavalle kielelle. Avatarien nimet, tallennetut objektinimet, omat asentojen nimet, resurssien tiedostonimet ja sisäiset parametrien tunnisteet voivat säilyttää alkuperäisen kirjoitusasunsa.
-
-[30 kielen pikaohjeet](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) sisältävät toimintojen kuvaukset ja vakioasentojen nimitaulukot. Ne ovat tiiviitä viitteitä. Avaa täydelliset ohjeet kielihakemistosta.
 
 ## 3. Valitse asennot ja toiminnot
 
@@ -187,6 +185,6 @@ Liitä tukipyyntöön tuotteen ja yhteisen järjestelmän versiot, Unityn, SDK:n
 
 [Tuotesopimuksen englanninkielinen viitteellinen käännös](../../Terms.en.html) toimitetaan alkuperäisen japaninkielisen sopimuksen rinnalla.
 
-Lue alkuperäinen tuotesopimus ja yhteisen järjestelmän sopimus paketin READMEn vierestä tai ostetun ZIP-paketin `Licenses`-kansiosta. Toimitettu englanninkielinen Unisaki Posing Systemin sopimus on järjestelmän olemassa oleva viitteellinen käännös. Tuotteen japaninkielinen sopimus sisältyy edelleen erikseen. Käyttöohje ei muuta sopimuksia eikä myönnä lisäoikeuksia. Ota yhteyttä tukeen tuotetietojen käyttöä tai uudelleenjakelua koskevissa kysymyksissä.
+Lue alkuperäinen tuotesopimus ja yhteisen järjestelmän sopimus paketin READMEn vierestä tai ostetun ZIP-paketin `利用規約` (BOOTH) / `Legal` (Gumroad)-kansiosta. Toimitettu englanninkielinen Unisaki Posing Systemin sopimus on järjestelmän olemassa oleva viitteellinen käännös. Tuotteen japaninkielinen sopimus sisältyy edelleen erikseen. Käyttöohje ei muuta sopimuksia eikä myönnä lisäoikeuksia. Ota yhteyttä tukeen tuotetietojen käyttöä tai uudelleenjakelua koskevissa kysymyksissä.
 
-Asennusohjelma sisältää **anatawa12**:n muokatun **VPMPackageAutoInstallerin** sekä **SimpleJsonin** ja **semver.netin**. Niiden tekijänoikeusilmoitukset ja MIT-lisenssitekstit ovat ostetun ZIP-paketin `ThirdPartyNotices.txt`-tiedostossa. Asentokirjastolla ja muilla tuoteresursseilla on omat tuotelisenssinsä.
+Asennusohjelma sisältää **anatawa12**:n muokatun **VPMPackageAutoInstallerin** sekä **SimpleJsonin** ja **semver.netin**. Niiden tekijänoikeusilmoitukset ja MIT-lisenssitekstit ovat ostetun ZIP-paketin `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad)-tiedostossa. Asentokirjastolla ja muilla tuoteresursseilla on omat tuotelisenssinsä.

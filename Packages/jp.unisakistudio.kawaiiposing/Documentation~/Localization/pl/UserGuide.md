@@ -2,7 +2,7 @@
 
 Kawaii Posing zawiera 85 poz dla trybu pulpitu i trzypunktowego VR: 15 stojących, 20 kucających/na krześle, 17 siedzących na podłodze, 17 na plecach i 16 na brzuchu.
 
-Ta instrukcja opisuje instalację, konfigurację awatara, sterowanie VRChat, edycję poz, aktualizacje i rozwiązywanie problemów. `START_HERE.html` w zakupionym ZIP prowadzi najkrótszą drogą do instalacji.
+Ta instrukcja opisuje instalację, konfigurację awatara, sterowanie VRChat, edycję poz, aktualizacje i rozwiązywanie problemów.
 
 ## Zanim zaczniesz
 
@@ -15,16 +15,16 @@ Ta instrukcja opisuje instalację, konfigurację awatara, sterowanie VRChat, edy
 ## 1. Zainstaluj licencję i produkt
 
 1. Rozpakuj cały ZIP do zwykłego folderu poza projektem Unity.
-2. Otwórz właściwy projekt awatara w Unity. Zaimportuj `Installer/KawaiiPosing_Installer.unitypackage` przez **Assets > Import Package > Custom Package** albo otwórz plik w Unity.
+2. Otwórz właściwy projekt awatara w Unity. Zaimportuj `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) przez **Assets > Import Package > Custom Package** albo otwórz plik w Unity.
 3. Przeczytaj komunikaty importu i instalacji. Potwierdzenie licencji wyjaśnia, jakie licencje zostaną zainstalowane. Język instalatora zmienisz przez **Język…** (lub **言語...**) w oknie potwierdzenia.
 4. Potwierdź instalację licencji. Obejmuje ona także wspólny Unisaki Posing System używany przez produkt. Następnie instalator może zaoferować usunięcie własnych plików instalacyjnych. Takie porządkowanie nie usuwa zainstalowanej licencji.
 5. Sprawdź potwierdzenie automatycznego instalatora pakietów. Wymienia dodawane pakiety i repozytoria oraz stare pliki lub foldery proponowane do usunięcia. Kontynuuj, jeśli są to zamierzone elementy.
-6. Poczekaj na zakończenie importu i kompilacji Unity. Jeśli pakiety nie zainstalują się automatycznie, otwórz projekt w VCC lub ALCOM i dodaj **Kawaii Posing Tool** oraz **Modular Avatar**. Wspólny **Unisaki Posing System** i **NDMF** są zależnościami. `Optional-VCC-Links` zawiera oryginalne skróty repozytoriów produktu dla użytkowników VCC w Windows.
+6. Poczekaj na zakończenie importu i kompilacji Unity. Jeśli pakiety nie zainstalują się automatycznie, otwórz projekt w VCC lub ALCOM i dodaj **Kawaii Posing Tool** oraz **Modular Avatar**. Wspólny **Unisaki Posing System** i **NDMF** są zależnościami.
 7. Jeśli anulowano potwierdzenie, zaimportuj instalator ponownie, gdy będziesz gotowy. Dopóki aktywator pozostaje, możesz też użyć polecenia instalacji licencji w **Tools > Unisaki Studio**. W starszych wersjach to podmenu nazywa się **ゆにさきスタジオ**.
 
 ### Co instaluje ten plik do pobrania
 
-**Kawaii Posing Tool 3.2.0 z Unisaki Posing System 3.2.0.** Ta wersja dodaje okna instalacji, Inspector i menu Unity, standardowe nazwy poz, menu gry oraz dokumentację offline w 30 językach. Użyj selektora u góry Inspectora, aby zmienić język narzędzia. Instalator pobiera te wersje i zgodne zależności z repozytoriów VPM.
+**Kawaii Posing Tool 3.2.1 z Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool zawiera bibliotekę poz, narzędzia konfiguracji i presety dopasowania awatarów. Instalator aktywuje dotychczasową lokalną licencję produktu i nie wymaga nowego pola klucza licencyjnego Gumroad. Nigdy nie publikuj plików instalatora ani danych licencji w otwartym zgłoszeniu wsparcia.
 
@@ -41,7 +41,7 @@ Preferencje języka są zapisywane przez Unity EditorPrefs dla bieżącego użyt
 
 ### Wybór języka i znajome etykiety
 
-Ta wersja ma **Language / 言語** u góry Inspectora narzędzia. Jeden wybór obejmuje Inspector i generowane menu gry. Awatar zapisuje swój język, a ostatni wybór jest pamiętany dla innych narzędzi i projektów na tym komputerze. Aby zmienić język w VRChat, prześlij awatara ponownie.
+Wybierz język w polu „Language / 言語” u góry Inspectora. Jeden wybór obejmuje Inspector i generowane menu VRChat. Aby zmienić język w grze, prześlij awatara ponownie.
 
 Korzystaj z poniższej tabeli etykiet, wykonując starsze japońskie poradniki. Ta wersja ma wybór języka, zlokalizowany Inspector, standardowe nazwy poz i menu gry we wszystkich 30 językach.
 
@@ -59,8 +59,6 @@ Korzystaj z poniższej tabeli etykiet, wykonując starsze japońskie poradniki. 
 | Odśwież | 再読込 |
 
 Dołączony Inspector, okna edytora i instalacji, standardowe nazwy poz oraz generowane menu są przetłumaczone na wszystkie 30 wybieranych języków. README, historia zmian i instrukcja offline są dostarczane w każdym wybieranym języku. Nazwy awatarów, zapisane nazwy obiektów, własne nazwy poz, nazwy plików zasobów i wewnętrzne identyfikatory parametrów mogą zachować oryginalną pisownię.
-
-[Skrócone przewodniki w 30 językach](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) zawierają opisy funkcji i tabele standardowych nazw poz. Są to krótkie materiały pomocnicze; pełna dokumentacja jest dostępna z indeksu języków.
 
 ## 3. Wybierz pozy i funkcje
 
@@ -187,6 +185,6 @@ W zgłoszeniu wsparcia podaj wersje produktu i wspólnego systemu, Unity/SDK/Mod
 
 [Angielskie tłumaczenie pomocnicze umowy produktu](../../Terms.en.html) jest dostarczane obok oryginalnej umowy japońskiej.
 
-Przeczytaj oryginalną umowę produktu i umowę wspólnego systemu obok README pakietu lub w folderze `Licenses` zakupionego ZIP. Dołączona angielska umowa Unisaki Posing System jest istniejącym tłumaczeniem pomocniczym systemu; japońska umowa produktu pozostaje dołączona oddzielnie. Instrukcja nie zmienia umów ani nie przyznaje dodatkowych praw. Pytania o używanie lub rozpowszechnianie danych produktu kieruj do wsparcia.
+Przeczytaj oryginalną umowę produktu i umowę wspólnego systemu obok README pakietu lub w folderze `利用規約` (BOOTH) / `Legal` (Gumroad) zakupionego ZIP. Dołączona angielska umowa Unisaki Posing System jest istniejącym tłumaczeniem pomocniczym systemu; japońska umowa produktu pozostaje dołączona oddzielnie. Instrukcja nie zmienia umów ani nie przyznaje dodatkowych praw. Pytania o używanie lub rozpowszechnianie danych produktu kieruj do wsparcia.
 
-Instalator zawiera zmodyfikowany **VPMPackageAutoInstaller** autorstwa **anatawa12** oraz **SimpleJson** i **semver.net**. Ich informacje o prawach autorskich i teksty licencji MIT są w `ThirdPartyNotices.txt` zakupionego ZIP. Biblioteka poz i inne zasoby produktu mają własne licencje.
+Instalator zawiera zmodyfikowany **VPMPackageAutoInstaller** autorstwa **anatawa12** oraz **SimpleJson** i **semver.net**. Ich informacje o prawach autorskich i teksty licencji MIT są w `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) zakupionego ZIP. Biblioteka poz i inne zasoby produktu mają własne licencje.

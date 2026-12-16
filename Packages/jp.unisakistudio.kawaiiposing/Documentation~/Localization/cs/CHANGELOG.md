@@ -1,5 +1,9 @@
 # Historie změn
 
+## [3.2.1] - Dosud nevydáno
+
+- Integrační prefaby pro Kawaii Sitting a Sleep Together byly přesunuty do příslušných balíčků VPM.
+
 ## [3.2.0] - 2026-11-22
 
 ### Přidáno

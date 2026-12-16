@@ -2,7 +2,7 @@
 
 Kawaii Posing, masaüstü ve üç noktalı VR için 85 poz sunar: 15 ayakta, 20 çömelme/sandalye, 17 yerde oturma, 17 sırtüstü ve 16 yüzüstü.
 
-Bu kılavuz kurulum, avatar ayarı, VRChat kontrolleri, poz düzenleme, güncelleme ve sorun gidermeyi kapsar. Satın aldığınız ZIP’te en hızlı kurulum yolu için `START_HERE.html` bulunur.
+Bu kılavuz kurulum, avatar ayarı, VRChat kontrolleri, poz düzenleme, güncelleme ve sorun gidermeyi kapsar.
 
 ## Başlamadan önce
 
@@ -15,16 +15,16 @@ Bu kılavuz kurulum, avatar ayarı, VRChat kontrolleri, poz düzenleme, güncell
 ## 1. Lisansı ve ürünü kurun
 
 1. ZIP’in tamamını Unity projenizin dışındaki normal bir klasöre çıkarın.
-2. Hedef avatar projesini Unity’de açın. `Installer/KawaiiPosing_Installer.unitypackage` dosyasını **Assets > Import Package > Custom Package** ile aktarın veya Unity’de açın.
+2. Hedef avatar projesini Unity’de açın. `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) dosyasını **Assets > Import Package > Custom Package** ile aktarın veya Unity’de açın.
 3. İçe aktarma ve kurulum istemlerini okuyun. Lisans onayı hangi ürün lisanslarının kurulacağını açıklar. Kurulum dilini değiştirmek için onay penceresindeki **Dil…** (veya **言語...**) düğmesini kullanın.
 4. Lisans kurulumunu onaylayın. Lisans bu ürünün kullandığı ortak Unisaki Posing System’i de kapsar. Kurucu daha sonra kendi kurulum dosyalarını kaldırmayı önerebilir; bu temizlik kurulu ürün lisansını silmez.
 5. Otomatik paket kurulumunun onayını inceleyin. Eklenecek paket ve depoları, kaldırılması önerilen eski dosya veya klasörleri listeler. Bunlar istediğiniz öğelerse devam edin.
-6. Unity’nin içe aktarma ve derlemeyi bitirmesini bekleyin. Paket kurulumu otomatik bitmezse projeyi VCC veya ALCOM’da açıp **Kawaii Posing Tool** ve **Modular Avatar** ekleyin. Ortak **Unisaki Posing System** ve **NDMF** bağımlılıklardır. `Optional-VCC-Links`, Windows VCC kullanıcıları için ürünle gelen özgün depo kısayollarını içerir.
+6. Unity’nin içe aktarma ve derlemeyi bitirmesini bekleyin. Paket kurulumu otomatik bitmezse projeyi VCC veya ALCOM’da açıp **Kawaii Posing Tool** ve **Modular Avatar** ekleyin. Ortak **Unisaki Posing System** ve **NDMF** bağımlılıklardır.
 7. Bir onay iptal edildiyse hazır olduğunuzda kurucuyu yeniden içe aktarın. Etkinleştirici hâlâ varsa **Tools > Unisaki Studio** içindeki lisans kurulum komutu da kullanılabilir. Eski sürümlerde bu alt menü **ゆにさきスタジオ** adını taşır.
 
 ### Bu indirme neleri kurar?
 
-**Kawaii Posing Tool 3.2.0 ve Unisaki Posing System 3.2.0.** Bu sürüm otuz dilde kurulum iletişimleri, Unity Inspector ve menüleri, standart poz adları, oyun menüleri ve çevrimdışı belgeler ekler. Aracın dilini Inspector’ın üstündeki seçiciden değiştirin. Kurucu bu sürümleri ve uyumlu bağımlılıklarını VPM depolarından indirir.
+**Kawaii Posing Tool 3.2.1 ve Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool; poz kitaplığı, ayar araçları ve avatar düzeltme ön ayarlarını içerir. Kurucu ürünün mevcut yerel lisansını etkinleştirir; yeni bir Gumroad lisans anahtarı alanı gerektirmez. Kurulum dosyalarını veya lisans verilerini hiçbir zaman herkese açık destek iletilerine koymayın.
 
@@ -41,7 +41,7 @@ Dil tercihleri geçerli işletim sistemi kullanıcısı için Unity EditorPrefs�
 
 ### Dil seçimi ve tanıdık etiketler
 
-Bu sürümde Inspector’ın üstünde **Language / 言語** vardır. Tek seçim Inspector’ı ve oluşturulan oyun menüsünü yönetir. Avatar seçilen dili saklar ve son seçim bu bilgisayardaki diğer araç/projelerde hatırlanır. VRChat’te görülen dili değiştirmek için avatarı yeniden yükleyin.
+Inspector’ın üstündeki “Language / 言語” alanından dili seçin. Tek seçim hem Inspector’ı hem oluşturulan VRChat menüsünü etkiler. Oyundaki dili değiştirmek için avatarı yeniden yükleyin.
 
 Eski Japonca öğreticileri izlerken aşağıdaki etiket tablosunu kullanın. Bu sürümde 30 dilin tümü için dil seçici, çevrilmiş Inspector, standart poz adları ve oyun menüleri bulunur.
 
@@ -59,8 +59,6 @@ Eski Japonca öğreticileri izlerken aşağıdaki etiket tablosunu kullanın. Bu
 | Yenile | 再読込 |
 
 Inspector, düzenleyici/kurulum iletişimleri, standart poz adları ve oluşturulan menüler seçilebilir 30 dilin tümüne çevrilmiştir. README, değişiklik geçmişi ve çevrimdışı kılavuz her seçilebilir dilde sağlanır. Avatar adları, kaydedilmiş nesne adları, özel poz adları, varlık dosya adları ve iç parametre kimlikleri özgün yazımlarını koruyabilir.
-
-[30 dilde hızlı başvuru](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html), özellik açıklamalarını ve standart poz adı tablolarını içerir. Bunlar kısa başvuru metinleridir; tam belgeler için dil dizinini kullanın.
 
 ## 3. Pozları ve özellikleri seçin
 
@@ -187,6 +185,6 @@ Destek için ürün/ortak sistem sürümlerini, Unity/SDK/Modular Avatar/NDMF s�
 
 [Ürün sözleşmesinin İngilizce başvuru çevirisi](../../Terms.en.html), özgün Japonca sözleşmeyle birlikte sağlanır.
 
-Özgün ürün sözleşmesini ve ortak sistem sözleşmesini paket README’sinin yanından veya satın aldığınız ZIP’in `Licenses` klasöründen okuyun. Ekli İngilizce Unisaki Posing System sözleşmesi bu sistemin mevcut başvuru çevirisidir; ürünün Japonca sözleşmesi ayrıca bulunur. Kılavuz sözleşmeleri değiştirmez veya ek hak vermez. Ürün verilerini kullanma ya da yeniden dağıtma soruları için desteğe başvurun.
+Özgün ürün sözleşmesini ve ortak sistem sözleşmesini paket README’sinin yanından veya satın aldığınız ZIP’in `利用規約` (BOOTH) / `Legal` (Gumroad) klasöründen okuyun. Ekli İngilizce Unisaki Posing System sözleşmesi bu sistemin mevcut başvuru çevirisidir; ürünün Japonca sözleşmesi ayrıca bulunur. Kılavuz sözleşmeleri değiştirmez veya ek hak vermez. Ürün verilerini kullanma ya da yeniden dağıtma soruları için desteğe başvurun.
 
-Kurucu, **anatawa12** tarafından yapılan değiştirilmiş **VPMPackageAutoInstaller** ile **SimpleJson** ve **semver.net** içerir. Telif bildirimleri ve MIT lisansları satın aldığınız ZIP’in `ThirdPartyNotices.txt` dosyasındadır. Poz kitaplığı ve diğer ürün kaynakları kendi ürün lisanslarına sahiptir.
+Kurucu, **anatawa12** tarafından yapılan değiştirilmiş **VPMPackageAutoInstaller** ile **SimpleJson** ve **semver.net** içerir. Telif bildirimleri ve MIT lisansları satın aldığınız ZIP’in `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) dosyasındadır. Poz kitaplığı ve diğer ürün kaynakları kendi ürün lisanslarına sahiptir.

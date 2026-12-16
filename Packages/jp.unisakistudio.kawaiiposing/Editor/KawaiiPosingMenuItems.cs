@@ -27,23 +27,6 @@ namespace jp.unisakistudio.kawaiiposingeditor
 
         [MenuItem("GameObject/ゆにさきスタジオ/可愛いポーズツール追加", false, 20)]
         static public void AddPrefab01() { PosingSystemMenuItems.AddPrefab("可愛いポーズ"); }
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/可愛い座り(男)ツール追加", false, 30)]
-        static public void AddPrefab02() { PosingSystemMenuItems.AddPrefab("可愛い座り[男]"); }
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/可愛い座り(女)ツール追加", false, 31)]
-        static public void AddPrefab03() { PosingSystemMenuItems.AddPrefab("可愛い座り[女]"); }
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/添い寝ツール追加", false, 34)]
-        static public void AddPrefab06()
-        {
-            // 連携用Prefabの中に配置される「添い寝ツール」本体。
-            var path = AssetDatabase.GUIDToAssetPath("9b5493684b5c2a349bee03c894c7ac79");
-            if (string.IsNullOrEmpty(path) || AssetDatabase.LoadAssetAtPath<GameObject>(path) == null)
-            {
-                posingsystemeditor.PosingSystemLocalization.Dialog("添い寝ツールが見つかりません",
-                    "連携するには「添い寝ツール」本体を先にインポートしてください。可愛いポーズ単体で使う場合は「可愛いポーズツール追加」を選んでください。", "閉じる");
-                return;
-            }
-            PosingSystemMenuItems.AddPrefab("添い寝");
-        }
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/ごろ寝システムEX追加", false, 35)]
         static public void AddPrefab07() { PosingSystemMenuItems.AddPrefab("ごろ寝システムEX"); }
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/VRC想定移動モーション(無料配布)追加", false, 36)]
@@ -52,11 +35,8 @@ namespace jp.unisakistudio.kawaiiposingeditor
         static public void AddPrefab09() { PosingSystemMenuItems.AddPrefab("少女モーション集"); }
 
         [MenuItem("GameObject/ゆにさきスタジオ/可愛いポーズツール追加", true)]
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/可愛い座り(男)ツール追加", true)]
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/可愛い座り(女)ツール追加", true)]
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/三点だいしゅき(男)ツール追加", true)]
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/三点だいしゅき(女)ツール追加", true)]
-        [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/添い寝ツール追加", true)]
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/ごろ寝システムEX追加", true)]
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/VRC想定移動モーション(無料配布)追加", true)]
         [MenuItem("GameObject/ゆにさきスタジオ/他商品連携用Prefabs/少女モーション集追加", true)]

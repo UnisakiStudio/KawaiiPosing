@@ -2,7 +2,7 @@
 
 Kawaii Posing biedt 85 poses voor desktop en driepunt-VR: 15 staand, 20 hurkend/op stoel, 17 zittend op de grond, 17 op de rug en 16 op de buik.
 
-Deze gids beschrijft installeren, avatarinstellingen, VRChat-bediening, bewerken, updates en problemen. `START_HERE.html` in het gekochte ZIP leidt het snelst naar installatie.
+Deze gids beschrijft installeren, avatarinstellingen, VRChat-bediening, bewerken, updates en problemen.
 
 ## Voor je begint
 
@@ -15,16 +15,16 @@ Deze gids beschrijft installeren, avatarinstellingen, VRChat-bediening, bewerken
 ## 1. Licentie en product installeren
 
 1. Pak het hele ZIP uit buiten je Unity-project.
-2. Open het juiste project en importeer `Installer/KawaiiPosing_Installer.unitypackage` via **Assets > Import Package > Custom Package**, of open met Unity.
+2. Open het juiste project en importeer `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) via **Assets > Import Package > Custom Package**, of open met Unity.
 3. Lees import-/installatiebevestigingen. De licentiebevestiging noemt welke licenties komen. Gebruik **Taal…** of **言語...** om taal te wijzigen.
 4. Bevestig de licentie, ook voor Unisaki Posing System. Opruimen van installerbestanden achteraf verwijdert de licentie niet.
 5. Controleer automatische pakketinstallatie: pakketten/bronnen en voorgestelde oude bestanden/mappen. Ga door als dit klopt.
-6. Wacht op import/compilatie. Voeg bij mislukte automatische installatie **Kawaii Posing** en **Modular Avatar** via VCC/ALCOM toe. **Unisaki Posing System** en **NDMF** zijn afhankelijkheden. `Optional-VCC-Links` bevat oorspronkelijke repositorysnelkoppelingen voor VCC op Windows.
+6. Wacht op import/compilatie. Voeg bij mislukte automatische installatie **Kawaii Posing** en **Modular Avatar** via VCC/ALCOM toe. **Unisaki Posing System** en **NDMF** zijn afhankelijkheden.
 7. Na annuleren importeer opnieuw wanneer je klaar bent. Met aanwezige activator kan ook de licentieopdracht onder **Tools > Unisaki Studio**; oudere builds noemen dat **ゆにさきスタジオ**.
 
 ### Wat deze download installeert
 
-**Kawaii Posing 3.2.0 met Unisaki Posing System 3.2.0.** Deze versie voegt dertig talen toe voor installatie, Unity-Inspector/menu’s, standaardnamen, spelmenu’s en offline documenten. Kies boven in de Inspector. De installer downloadt deze versies en passende afhankelijkheden uit VPM.
+**Kawaii Posing 3.2.1 met Unisaki Posing System 3.3.4.**
 
 Kawaii Posing bevat poses, instellingstools en avatarvoorinstellingen. De installer activeert de bestaande lokale licentie, zonder nieuw Gumroad-sleutelveld. Plaats nooit installer- of licentiedata openbaar in hulpvragen.
 
@@ -41,7 +41,7 @@ Taal staat in Unity EditorPrefs voor de systeemgebruiker, gedeeld tussen project
 
 ### Taalkeuze en bekende labels
 
-**Language / 言語** staat bovenaan. Eén keuze stuurt Inspector/menu en wordt in de avatar bewaard, met laatste keuze voor andere tools/projecten op deze computer. Upload opnieuw voor een andere taal in VRChat.
+Kies de taal bij Language / 言語 boven in de Inspector. Eén keuze geldt voor de Inspector en de gegenereerde VRChat-menu’s. Upload de avatar opnieuw om de taal in het spel te veranderen.
 
 Gebruik de tabel bij oude Japanse tutorials. Deze versie heeft selector, Inspector, standaardnamen en spelmenu’s in alle 30 talen.
 
@@ -59,8 +59,6 @@ Gebruik de tabel bij oude Japanse tutorials. Deze versie heeft selector, Inspect
 | Opnieuw laden | 再読込 |
 
 Inspector, bewerkings-/installatiedialogen, standaardnamen en menu’s zijn in 30 talen. README, geschiedenis en offline gids in elke taal. Avatarnamen, opgeslagen objecten, eigen poses, bestanden en interne ID’s kunnen origineel blijven.
-
-De [korte referenties in 30 talen](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) bevatten functies en standaardnamen. Gebruik de talenindex voor volledige documentatie.
 
 ## 3. Poses en functies kiezen
 
@@ -187,6 +185,6 @@ Geef de product-/systeemversies, Unity/SDK/Modular Avatar/NDMF-versies, avatarna
 
 Een [Engelse referentievertaling van de productvoorwaarden](../../Terms.en.html) zit bij het Japanse origineel.
 
-Lees product- en kernvoorwaarden naast README of in `Licenses` van het ZIP. De Engelse kernvoorwaarden zijn een bestaande referentievertaling; Japanse productvoorwaarden blijven apart. Deze handleiding wijzigt de overeenkomsten niet en verleent geen extra rechten. Vraag ondersteuning bij gebruik/verspreiding van productdata.
+Lees product- en kernvoorwaarden naast README of in `利用規約` (BOOTH) / `Legal` (Gumroad) van het ZIP. De Engelse kernvoorwaarden zijn een bestaande referentievertaling; Japanse productvoorwaarden blijven apart. Deze handleiding wijzigt de overeenkomsten niet en verleent geen extra rechten. Vraag ondersteuning bij gebruik/verspreiding van productdata.
 
-Installer bevat aangepaste **VPMPackageAutoInstaller** van **anatawa12**, met **SimpleJson** en **semver.net**. Copyrightvermeldingen en MIT-licentieteksten staan in `ThirdPartyNotices.txt` in het gekochte ZIP. Bibliotheek en bronnen hebben eigen productlicenties.
+Installer bevat aangepaste **VPMPackageAutoInstaller** van **anatawa12**, met **SimpleJson** en **semver.net**. Copyrightvermeldingen en MIT-licentieteksten staan in `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) in het gekochte ZIP. Bibliotheek en bronnen hebben eigen productlicenties.

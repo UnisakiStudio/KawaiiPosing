@@ -2,7 +2,7 @@
 
 Kawaii Posing menyediakan 85 pose untuk desktop dan VR tiga titik: 15 berdiri, 20 jongkok/kursi, 17 duduk di lantai, 17 berbaring telentang, dan 16 berbaring tengkurap.
 
-Panduan ini mencakup pemasangan, pengaturan avatar, kontrol VRChat, penyuntingan pose, pembaruan, dan pemecahan masalah. ZIP yang dibeli berisi `START_HERE.html` untuk jalur pemasangan tercepat.
+Panduan ini mencakup pemasangan, pengaturan avatar, kontrol VRChat, penyuntingan pose, pembaruan, dan pemecahan masalah.
 
 ## Sebelum memulai
 
@@ -15,16 +15,16 @@ Panduan ini mencakup pemasangan, pengaturan avatar, kontrol VRChat, penyuntingan
 ## 1. Memasang lisensi dan produk
 
 1. Ekstrak seluruh ZIP ke folder biasa di luar proyek Unity.
-2. Buka proyek avatar tujuan di Unity. Impor `Installer/KawaiiPosing_Installer.unitypackage` melalui **Assets > Import Package > Custom Package**, atau buka file dengan Unity.
+2. Buka proyek avatar tujuan di Unity. Impor `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) melalui **Assets > Import Package > Custom Package**, atau buka file dengan Unity.
 3. Baca petunjuk impor dan pemasangan. Konfirmasi lisensi menjelaskan lisensi produk yang akan dipasang. Gunakan **Bahasa…** (atau **言語...**) dalam dialog konfirmasi untuk mengganti bahasa penginstal.
 4. Konfirmasikan pemasangan lisensi. Lisensi juga mencakup Unisaki Posing System bersama yang digunakan produk ini. Penginstal dapat menawarkan penghapusan file penyiapannya sendiri setelah selesai; pembersihan ini tidak menghapus lisensi produk yang terpasang.
 5. Periksa konfirmasi penginstal paket otomatis. Daftar mencakup paket dan repositori yang akan ditambahkan serta file atau folder lama yang diusulkan untuk dihapus. Lanjutkan jika item tersebut sesuai tujuan Anda.
-6. Tunggu hingga Unity selesai mengimpor dan mengompilasi. Jika pemasangan paket tidak selesai otomatis, buka proyek ini di VCC atau ALCOM lalu tambahkan **Kawaii Posing Tool** dan **Modular Avatar**. **Unisaki Posing System** bersama dan **NDMF** adalah dependensi. `Optional-VCC-Links` berisi pintasan repositori asli yang disertakan bersama produk untuk pengguna VCC Windows.
+6. Tunggu hingga Unity selesai mengimpor dan mengompilasi. Jika pemasangan paket tidak selesai otomatis, buka proyek ini di VCC atau ALCOM lalu tambahkan **Kawaii Posing Tool** dan **Modular Avatar**. **Unisaki Posing System** bersama dan **NDMF** adalah dependensi.
 7. Jika konfirmasi dibatalkan, impor penginstal lagi saat siap. Anda juga dapat memakai perintah pemasangan lisensinya di **Tools > Unisaki Studio** selama aktivator masih ada. Pada build lama, submenu ini bernama **ゆにさきスタジオ**.
 
 ### Yang dipasang oleh unduhan ini
 
-**Kawaii Posing Tool 3.2.0 dengan Unisaki Posing System 3.2.0.** Versi ini menambahkan dialog pemasangan, Inspector dan menu Unity, nama pose standar, menu dalam permainan, serta dokumentasi luring dalam tiga puluh bahasa. Gunakan pemilih bahasa di bagian atas Inspector untuk mengganti bahasa alat. Penginstal mengunduh versi tersebut beserta dependensi yang kompatibel dari repositori VPM.
+**Kawaii Posing Tool 3.2.1 dengan Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool berisi pustaka pose, alat konfigurasi, dan prasetel penyesuaian avatar. Penginstal mengaktifkan lisensi lokal produk yang sudah ada; tidak diperlukan kolom kunci lisensi Gumroad baru. Jangan pernah memposting file penginstal atau data lisensi dalam permintaan dukungan publik.
 
@@ -41,7 +41,7 @@ Preferensi bahasa disimpan melalui Unity EditorPrefs untuk pengguna OS saat ini 
 
 ### Pemilihan bahasa dan label yang dikenal
 
-Versi ini menyediakan **Language / 言語** di bagian atas Inspector alat. Satu pilihan tersebut mengatur Inspector dan menu dalam permainan yang dihasilkan. Avatar menyimpan bahasa pilihannya, dan pilihan terakhir diingat untuk alat/proyek lain di komputer ini. Unggah ulang avatar untuk mengubah bahasa yang terlihat di VRChat.
+Pilih bahasa melalui “Language / 言語” di bagian atas Inspector. Satu pilihan berlaku untuk Inspector dan menu VRChat yang dibuat. Unggah ulang avatar untuk mengubah bahasa di dalam gim.
 
 Gunakan tabel label berikut saat mengikuti tutorial Jepang versi lama. Versi ini mencakup pemilih bahasa, Inspector yang dilokalkan, nama pose standar terjemahan, dan menu dalam permainan untuk semua 30 bahasa.
 
@@ -59,8 +59,6 @@ Gunakan tabel label berikut saat mengikuti tutorial Jepang versi lama. Versi ini
 | Muat ulang | 再読込 |
 
 Inspector, dialog editor/pemasangan, nama pose standar, dan menu yang dihasilkan memiliki terjemahan untuk semua 30 bahasa yang dapat dipilih. README, riwayat perubahan, dan panduan luring disediakan dalam setiap bahasa tersebut. Nama avatar, nama objek tersimpan, nama pose khusus, nama file aset, dan pengenal parameter internal dapat mempertahankan ejaan aslinya.
-
-[Referensi singkat 30 bahasa](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) mencakup penjelasan fitur dan tabel nama pose standar. Ini merupakan referensi ringkas; gunakan indeks bahasa untuk dokumentasi lengkap.
 
 ## 3. Memilih pose dan fitur
 
@@ -187,6 +185,6 @@ Untuk dukungan, sertakan versi produk/sistem bersama, versi Unity/SDK/Modular Av
 
 [Terjemahan referensi bahasa Inggris dari perjanjian produk](../../Terms.en.html) disertakan bersama perjanjian asli bahasa Jepang.
 
-Baca perjanjian produk asli dan perjanjian sistem bersama di samping README paket atau dalam folder `Licenses` pada ZIP yang dibeli. Perjanjian Unisaki Posing System bahasa Inggris yang disediakan merupakan terjemahan referensi sistem tersebut yang sudah ada; perjanjian produk bahasa Jepang tetap disertakan secara terpisah. Panduan ini tidak mengubah perjanjian atau memberikan hak tambahan. Hubungi dukungan untuk pertanyaan tentang penggunaan atau distribusi ulang data produk.
+Baca perjanjian produk asli dan perjanjian sistem bersama di samping README paket atau dalam folder `利用規約` (BOOTH) / `Legal` (Gumroad) pada ZIP yang dibeli. Perjanjian Unisaki Posing System bahasa Inggris yang disediakan merupakan terjemahan referensi sistem tersebut yang sudah ada; perjanjian produk bahasa Jepang tetap disertakan secara terpisah. Panduan ini tidak mengubah perjanjian atau memberikan hak tambahan. Hubungi dukungan untuk pertanyaan tentang penggunaan atau distribusi ulang data produk.
 
-Penginstal menyertakan **VPMPackageAutoInstaller** yang dimodifikasi karya **anatawa12**, beserta **SimpleJson** dan **semver.net**. Pemberitahuan hak cipta dan teks lisensi MIT-nya terdapat dalam `ThirdPartyNotices.txt` pada ZIP yang dibeli. Pustaka pose dan sumber daya produk lain memiliki lisensi produknya sendiri.
+Penginstal menyertakan **VPMPackageAutoInstaller** yang dimodifikasi karya **anatawa12**, beserta **SimpleJson** dan **semver.net**. Pemberitahuan hak cipta dan teks lisensi MIT-nya terdapat dalam `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) pada ZIP yang dibeli. Pustaka pose dan sumber daya produk lain memiliki lisensi produknya sendiri.

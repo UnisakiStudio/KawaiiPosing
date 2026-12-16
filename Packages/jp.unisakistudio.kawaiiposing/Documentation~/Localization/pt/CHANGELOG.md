@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## [3.2.1] - Por publicar
+
+- Os prefabs de integração de Kawaii Sitting e Sleep Together foram movidos para os respetivos pacotes VPM.
+
 ## [3.2.0] - 2026-11-22
 
 ### Adicionado

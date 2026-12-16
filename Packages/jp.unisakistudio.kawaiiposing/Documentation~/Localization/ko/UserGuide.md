@@ -2,7 +2,7 @@
 
 Kawaii Posing은 데스크톱과 3점 VR용 포즈 85개를 제공합니다. 서기 15·웅크리기/의자 20·바닥 앉기 17·바로 눕기 17·엎드리기 16개입니다.
 
-이 설명서는 설치, 아바타 설정, VRChat 조작, 포즈 편집, 업데이트, 문제 해결을 다룹니다. 구매한 ZIP의 `START_HERE.html`에서 설치 안내를 빠르게 열 수 있습니다.
+이 설명서는 설치, 아바타 설정, VRChat 조작, 포즈 편집, 업데이트, 문제 해결을 다룹니다.
 
 ## 시작하기 전에
 
@@ -15,16 +15,16 @@ Kawaii Posing은 데스크톱과 3점 VR용 포즈 85개를 제공합니다. 서
 ## 1. 라이선스와 상품 설치
 
 1. ZIP 전체를 Unity 프로젝트 밖의 일반 폴더에 풉니다.
-2. 대상 아바타 프로젝트를 Unity로 열고 **Assets > Import Package > Custom Package**에서 `Installer/KawaiiPosing_Installer.unitypackage`를 가져오거나 파일을 Unity로 엽니다.
+2. 대상 아바타 프로젝트를 Unity로 열고 **Assets > Import Package > Custom Package**에서 `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad)를 가져오거나 파일을 Unity로 엽니다.
 3. 가져오기와 설치 안내를 읽습니다. 라이선스 확인에는 등록될 상품 라이선스가 표시됩니다. 확인 창의 **언어…**(일본어 표시에서는 **言語…**)에서 설치 언어를 바꿀 수 있습니다.
 4. 라이선스 등록을 확인합니다. 이 상품이 사용하는 공통 Unisaki Posing System도 포함됩니다. 이후 설치 파일 자체의 삭제가 제안될 수 있지만 이 정리는 등록한 상품 라이선스를 지우지 않습니다.
 5. 패키지 자동 설치 확인을 읽습니다. 추가할 패키지·배포처와 삭제할 이전 파일·폴더가 표시됩니다. 원하는 항목이 맞으면 계속하세요.
-6. Unity의 가져오기와 컴파일이 끝날 때까지 기다립니다. 자동 설치가 완료되지 않으면 VCC 또는 ALCOM에서 프로젝트를 열고 **Kawaii Posing**과 **Modular Avatar**를 추가합니다. 공통 **Unisaki Posing System**과 **NDMF**는 의존 패키지입니다. `Optional-VCC-Links`에는 Windows VCC 사용자를 위해 상품에 원래 포함된 배포처 바로가기가 들어 있습니다.
+6. Unity의 가져오기와 컴파일이 끝날 때까지 기다립니다. 자동 설치가 완료되지 않으면 VCC 또는 ALCOM에서 프로젝트를 열고 **Kawaii Posing**과 **Modular Avatar**를 추가합니다. 공통 **Unisaki Posing System**과 **NDMF**는 의존 패키지입니다.
 7. 확인을 취소했다면 준비가 된 후 설치 프로그램을 다시 가져오세요. Activator가 남아 있는 동안 **Tools > Unisaki Studio**의 라이선스 설치 명령도 사용할 수 있습니다. 이전 빌드에서는 이 하위 메뉴 이름이 **ゆにさきスタジオ**입니다.
 
 ### 이 다운로드가 설치하는 것
 
-**Kawaii Posing 3.2.0과 Unisaki Posing System 3.2.0입니다.** 이 버전은 설치 대화 상자·Unity Inspector와 메뉴·표준 포즈 이름·게임 내 메뉴·오프라인 문서를 30개 언어로 제공합니다. Inspector 최상단의 언어 선택으로 표시 언어를 바꿉니다. 설치 프로그램은 VPM 배포처에서 이 버전들과 호환 의존 패키지를 내려받습니다.
+**Kawaii Posing 3.2.1과 Unisaki Posing System 3.3.4입니다.**
 
 Kawaii Posing에는 포즈 라이브러리·설정 도구·아바타 조정 프리셋이 포함됩니다. 설치 프로그램은 기존 로컬 상품 라이선스를 활성화하며 새로운 Gumroad 라이선스 키 입력란을 요구하지 않습니다. 공개 문의에 설치 파일이나 라이선스 데이터를 게시하지 마세요.
 
@@ -41,7 +41,7 @@ Kawaii Posing에는 포즈 라이브러리·설정 도구·아바타 조정 프�
 
 ### 언어 선택과 익숙한 표시 이름
 
-이 버전은 도구 Inspector 최상단에 **Language / 言語**를 제공합니다. 하나의 선택이 Inspector와 생성되는 게임 내 메뉴를 제어합니다. 선택 언어는 아바타에 저장되고 마지막 선택은 이 컴퓨터의 다른 도구·프로젝트에서도 기억합니다. VRChat에 보이는 언어를 바꾸려면 아바타를 다시 업로드하세요.
+Inspector 최상단의 Language / 言語에서 표시 언어를 선택합니다. 하나의 선택이 Inspector와 생성되는 VRChat 메뉴에 모두 적용됩니다. 게임 내 표시 언어를 바꾸려면 아바타를 다시 업로드하세요.
 
 이전 일본어 설명을 따라갈 때 아래 대조표를 참고하세요. 이 버전은 언어 선택, 현지화한 Inspector, 번역된 표준 포즈 이름, 30개 언어의 게임 내 메뉴를 제공합니다.
 
@@ -59,8 +59,6 @@ Kawaii Posing에는 포즈 라이브러리·설정 도구·아바타 조정 프�
 | Reload | 再読込 |
 
 Inspector, 편집·설치 대화 상자, 표준 포즈 이름, 생성 메뉴에는 선택 가능한 모든 30개 언어의 번역이 포함됩니다. README·변경 내역·오프라인 설명서도 각 선택 언어로 제공합니다. 아바타 이름·저장된 오브젝트 이름·자체 포즈 이름·에셋 파일명·내부 파라미터 식별자는 원래 표기를 유지할 수 있습니다.
-
-[30개 언어 빠른 참조](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html)는 기능 설명과 표준 포즈 이름 대조표를 제공합니다. 간결한 참조 문서이며 전체 문서는 언어 목록에서 열어 주세요.
 
 ## 3. 포즈와 기능 선택
 
@@ -187,6 +185,6 @@ Inspector는 아바타 전체가 아닌 포즈 도구의 사용량을 표시합�
 
 원본 일본어 약관과 함께 [상품 약관의 영어 참고 번역](../../Terms.en.html)을 제공합니다.
 
-패키지 README 옆이나 구매한 ZIP의 `Licenses` 폴더에서 원본 상품 약관과 공통 시스템 약관을 읽어 주세요. 동봉된 영어 Unisaki Posing System 약관은 해당 시스템의 기존 참고 번역이며 상품의 일본어 약관도 별도로 포함됩니다. 이 설명서는 약관을 변경하거나 추가 권리를 부여하지 않습니다. 상품 데이터의 이용·재배포에 관해 궁금한 점은 문의해 주세요.
+패키지 README 옆이나 구매한 ZIP의 `利用規約` (BOOTH) / `Legal` (Gumroad) 폴더에서 원본 상품 약관과 공통 시스템 약관을 읽어 주세요. 동봉된 영어 Unisaki Posing System 약관은 해당 시스템의 기존 참고 번역이며 상품의 일본어 약관도 별도로 포함됩니다. 이 설명서는 약관을 변경하거나 추가 권리를 부여하지 않습니다. 상품 데이터의 이용·재배포에 관해 궁금한 점은 문의해 주세요.
 
-설치 프로그램에는 **anatawa12** 님의 **VPMPackageAutoInstaller** 수정판과 **SimpleJson**·**semver.net**을 사용했습니다. 저작권 고지와 MIT 라이선스 전문은 구매한 ZIP의 `ThirdPartyNotices.txt`에 있습니다. 포즈 라이브러리 등 다른 상품 리소스에는 각각의 상품 라이선스가 적용됩니다.
+설치 프로그램에는 **anatawa12** 님의 **VPMPackageAutoInstaller** 수정판과 **SimpleJson**·**semver.net**을 사용했습니다. 저작권 고지와 MIT 라이선스 전문은 구매한 ZIP의 `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad)에 있습니다. 포즈 라이브러리 등 다른 상품 리소스에는 각각의 상품 라이선스가 적용됩니다.

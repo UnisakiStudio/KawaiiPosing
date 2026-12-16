@@ -1,5 +1,9 @@
 # Muutosloki
 
+## [3.2.1] - Ei vielä julkaistu
+
+- Kawaii Sittingin ja Sleep Togetherin integraatioprefabit on siirretty kummankin tuotteen omaan VPM-pakettiin.
+
 ## [3.2.0] - 2026-11-22
 
 ### Lisätty

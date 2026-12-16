@@ -2,7 +2,7 @@
 
 Kawaii Posing obsahuje 85 póz pro režim plochy a tříbodové VR: 15 ve stoje, 20 v přikrčení/na židli, 17 vsedě na podlaze, 17 na zádech a 16 na břiše.
 
-Tato příručka popisuje instalaci, nastavení avatara, ovládání VRChat, úpravy póz, aktualizace a řešení problémů. `START_HERE.html` v zakoupeném ZIP nabízí nejrychlejší cestu k instalaci.
+Tato příručka popisuje instalaci, nastavení avatara, ovládání VRChat, úpravy póz, aktualizace a řešení problémů.
 
 ## Než začnete
 
@@ -15,16 +15,16 @@ Tato příručka popisuje instalaci, nastavení avatara, ovládání VRChat, úp
 ## 1. Instalace licence a produktu
 
 1. Rozbalte celý ZIP do běžné složky mimo projekt Unity.
-2. Otevřete cílový projekt avatara v Unity. Importujte `Installer/KawaiiPosing_Installer.unitypackage` přes **Assets > Import Package > Custom Package** nebo soubor otevřete v Unity.
+2. Otevřete cílový projekt avatara v Unity. Importujte `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) přes **Assets > Import Package > Custom Package** nebo soubor otevřete v Unity.
 3. Přečtěte si výzvy importu a instalace. Potvrzení licence uvádí, které licence produktů se nainstalují. Jazyk instalátoru změníte přes **Jazyk…** (nebo **言語...**) v potvrzovacím dialogu.
 4. Potvrďte instalaci licence. Licence zahrnuje i společný Unisaki Posing System používaný produktem. Instalátor pak může nabídnout odstranění vlastních instalačních souborů. Tento úklid neodstraní nainstalovanou licenci.
 5. Zkontrolujte potvrzení automatického instalátoru balíčků. Uvádí přidávané balíčky a repozitáře i staré soubory či složky navržené k odstranění. Pokračujte, pokud jde o zamýšlené položky.
-6. Počkejte na dokončení importu a kompilace Unity. Pokud se balíčky nenainstalují automaticky, otevřete projekt ve VCC nebo ALCOM a přidejte **Kawaii Posing Tool** a **Modular Avatar**. Společný **Unisaki Posing System** a **NDMF** jsou závislosti. `Optional-VCC-Links` obsahuje původní zástupce repozitářů produktu pro uživatele VCC ve Windows.
+6. Počkejte na dokončení importu a kompilace Unity. Pokud se balíčky nenainstalují automaticky, otevřete projekt ve VCC nebo ALCOM a přidejte **Kawaii Posing Tool** a **Modular Avatar**. Společný **Unisaki Posing System** a **NDMF** jsou závislosti.
 7. Pokud jste potvrzení zrušili, importujte instalátor znovu, až budete připraveni. Dokud je aktivátor přítomen, lze použít i jeho příkaz instalace licence v **Tools > Unisaki Studio**. Ve starších sestaveních se toto podmenu jmenuje **ゆにさきスタジオ**.
 
 ### Co tento soubor instaluje
 
-**Kawaii Posing Tool 3.2.0 s Unisaki Posing System 3.2.0.** Tato verze přidává instalační dialogy, Inspector a nabídky Unity, standardní názvy póz, herní nabídky a offline dokumentaci ve 30 jazycích. Jazyk nástroje změníte volbou nahoře v Inspectoru. Instalátor stahuje tyto verze a kompatibilní závislosti z repozitářů VPM.
+**Kawaii Posing Tool 3.2.1 s Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool zahrnuje knihovnu póz, nástroje nastavení a předvolby přizpůsobení avatarů. Instalátor aktivuje dosavadní místní licenci produktu; nevyžaduje nové pole pro licenční klíč Gumroad. Nikdy nezveřejňujte instalační soubory ani licenční data ve veřejném požadavku na podporu.
 
@@ -41,7 +41,7 @@ Jazykové preference se ukládají přes Unity EditorPrefs pro aktuálního uži
 
 ### Výběr jazyka a známé popisky
 
-Tato verze má **Language / 言語** nahoře v Inspectoru nástroje. Jedna volba řídí Inspector i generovanou herní nabídku. Avatar si ukládá vybraný jazyk a poslední volba se pamatuje pro další nástroje a projekty tohoto počítače. Pro změnu jazyka ve VRChat avatara znovu nahrajte.
+Vyberte jazyk v poli „Language / 言語“ nahoře v Inspectoru. Jedna volba řídí Inspector i vytvářenou nabídku VRChat. Pro změnu jazyka ve hře avatara znovu nahrajte.
 
 Při práci podle starších japonských návodů použijte níže uvedenou tabulku popisků. Tato verze obsahuje volbu jazyka, lokalizovaný Inspector, přeložené standardní názvy póz a herní nabídky pro všech 30 jazyků.
 
@@ -59,8 +59,6 @@ Při práci podle starších japonských návodů použijte níže uvedenou tabu
 | Obnovit | 再読込 |
 
 Přiložený Inspector, dialogy úprav a instalace, standardní názvy póz i vytvářené nabídky jsou přeložené do všech 30 volitelných jazyků. README, historie změn a offline návod jsou poskytovány v každém volitelném jazyce. Jména avatarů, uložené názvy objektů, vlastní názvy póz, názvy souborů prostředků a vnitřní identifikátory parametrů mohou zachovat původní zápis.
-
-[Stručné příručky ve 30 jazycích](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) obsahují popisy funkcí a tabulky názvů standardních póz. Jde o krátké referenční materiály; úplnou dokumentaci otevřete přes seznam jazyků.
 
 ## 3. Výběr póz a funkcí
 
@@ -187,6 +185,6 @@ Pro podporu uveďte verze produktu a společného systému, Unity/SDK/Modular Av
 
 [Anglický referenční překlad smlouvy produktu](../../Terms.en.html) je dodáván spolu s původní japonskou smlouvou.
 
-Přečtěte původní smlouvu produktu a smlouvu společného systému vedle README balíčku nebo ve složce `Licenses` zakoupeného ZIP. Dodaná anglická smlouva Unisaki Posing System je existující referenční překlad pro tento systém; japonská smlouva produktu je nadále přiložena zvlášť. Návod smlouvy nemění ani neuděluje další práva. S dotazy na používání nebo další šíření dat produktu kontaktujte podporu.
+Přečtěte původní smlouvu produktu a smlouvu společného systému vedle README balíčku nebo ve složce `利用規約` (BOOTH) / `Legal` (Gumroad) zakoupeného ZIP. Dodaná anglická smlouva Unisaki Posing System je existující referenční překlad pro tento systém; japonská smlouva produktu je nadále přiložena zvlášť. Návod smlouvy nemění ani neuděluje další práva. S dotazy na používání nebo další šíření dat produktu kontaktujte podporu.
 
-Instalátor obsahuje upravený **VPMPackageAutoInstaller** od **anatawa12** spolu se **SimpleJson** a **semver.net**. Jejich copyrightová oznámení a texty licencí MIT jsou v `ThirdPartyNotices.txt` zakoupeného ZIP. Knihovna póz a další prostředky mají vlastní produktové licence.
+Instalátor obsahuje upravený **VPMPackageAutoInstaller** od **anatawa12** spolu se **SimpleJson** a **semver.net**. Jejich copyrightová oznámení a texty licencí MIT jsou v `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) zakoupeného ZIP. Knihovna póz a další prostředky mají vlastní produktové licence.

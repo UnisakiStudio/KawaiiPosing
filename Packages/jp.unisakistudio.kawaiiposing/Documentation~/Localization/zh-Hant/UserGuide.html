@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">繁體中文 · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">更新紀錄</a><a href="UserGuide.html">Kawaii Posing Tool — 繁體中文使用者指南</a></nav>
 <main><h1>Kawaii Posing Tool — 繁體中文使用者指南</h1>
 <p>Kawaii Posing為桌面和3點VR提供85種姿勢：15種站姿、20種半蹲/椅子坐姿、17種地面坐姿、17種仰臥和16種俯臥姿勢。</p>
-<p>本指南涵蓋安裝、虛擬化身設定、VRChat操作、姿勢編輯、更新和疑難排解。購買的ZIP內包含<code dir="ltr">START_HERE.html</code>，可快速進入安裝說明。</p>
+<p>本指南涵蓋安裝、虛擬化身設定、VRChat操作、姿勢編輯、更新和疑難排解。</p>
 <h2>開始前</h2>
 <ul>
 <li>使用通過VRChat Creator Companion（VCC）或ALCOM建立、管理的Unity 2022.3 VRChat<strong>虛擬化身</strong>專案。</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. 安裝授權與商品</h2>
 <ol>
 <li>將整個ZIP解壓到Unity專案以外的一般資料夾。</li>
-<li>在Unity中開啟目標虛擬化身專案。通過<strong>Assets &gt; Import Package &gt; Custom Package</strong>匯入<code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code>，也可使用Unity開啟該檔案。</li>
+<li>在Unity中開啟目標虛擬化身專案。通過<strong>Assets &gt; Import Package &gt; Custom Package</strong>匯入<code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad)，也可使用Unity開啟該檔案。</li>
 <li>閱讀匯入和安裝提示。授權確認框會說明將安裝哪些商品授權。可通過確認框中的<strong>語言…</strong>（或<strong>言語...</strong>）更改安裝程式語言。</li>
 <li>確認安裝授權。授權也涵蓋本商品所用的共用Unisaki Posing System。安裝程式之後可能提議刪除自身的安裝檔案；此清理不會移除已安裝的商品授權。</li>
 <li>查看自動套件安裝程式的確認內容，其中會列出擬新增的套件與儲存庫，以及擬刪除的舊檔案或資料夾。確認這些項目正是所需內容後再繼續。</li>
-<li>等待Unity完成匯入和編譯。如果未自動完成套件安裝，請在VCC或ALCOM中開啟此專案，新增<strong>Kawaii Posing Tool</strong>和<strong>Modular Avatar</strong>。共用<strong>Unisaki Posing System</strong>和<strong>NDMF</strong>會作為相依套件安裝。<code dir="ltr">Optional-VCC-Links</code>包含商品原附的儲存庫捷徑，供Windows VCC使用者使用。</li>
+<li>等待Unity完成匯入和編譯。如果未自動完成套件安裝，請在VCC或ALCOM中開啟此專案，新增<strong>Kawaii Posing Tool</strong>和<strong>Modular Avatar</strong>。共用<strong>Unisaki Posing System</strong>和<strong>NDMF</strong>會作為相依套件安裝。</li>
 <li>若取消了確認，準備好後可重新匯入安裝程式。啟用程式仍在專案中時，也可使用<strong>Tools &gt; Unisaki Studio</strong>中的授權安裝命令。舊版中此子選單名為<strong>ゆにさきスタジオ</strong>。</li>
 </ol>
 <h3>此下載會安裝什麼</h3>
-<p><strong>Kawaii Posing Tool 3.2.0與Unisaki Posing System 3.2.0。</strong>此版本為安裝對話框、Unity Inspector與選單、標準姿勢名、遊戲內選單和離線文件新增30種語言。可通過Inspector頂部的語言選擇器切換工具語言。安裝程式會從VPM儲存庫下載這些版本及其相容的相依套件。</p>
+<p><strong>Kawaii Posing Tool 3.2.1與Unisaki Posing System 3.3.4。</strong></p>
 <p>Kawaii Posing Tool包含姿勢庫、設定工具和虛擬化身調整預設。安裝程式會啟用商品現有的本機授權，不需要新增的Gumroad授權金鑰輸入欄。請勿在公開支援請求中上傳安裝程式檔案或授權資料。</p>
 <p>語言偏好通過Unity EditorPrefs按當前OS使用者儲存，同一臺電腦上的Unity專案共用。未儲存偏好時，安裝程式遵循OS語言；不支援時使用英語。商品授權保留原有儲存方式：Windows使用當前使用者的<code dir="ltr">Software/UnisakiStudio</code>登錄機碼，macOS/Linux使用按使用者儲存的授權檔案。更改語言不會刪除授權。 所有姿勢工具和虛擬化身都使用同一種語言。在任意工具的Inspector中變更語言，都會更新共用設定；不採用個別虛擬化身的語言選擇。 僅在尚未儲存語言時的首次安裝確認中顯示語言按鈕。之後請在Inspector中變更語言。</p>
 <h2>2. 向虛擬化身新增工具</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>選取工具物件，選擇所需姿勢與功能，然後按一般流程通過VRChat SDK上傳虛擬化身。</li>
 </ol>
 <h3>語言選擇與常見標籤</h3>
-<p>本版本在工具Inspector頂部提供<strong>Language / 言語</strong>。同一選擇控制Inspector和產生的遊戲內選單。所選語言儲存在虛擬化身中，最後的選擇也會用於此電腦上的其他工具和專案。要更改VRChat中顯示的語言，請重新上傳虛擬化身。</p>
+<p>在Inspector最上方的“Language / 言語”中選擇顯示語言。同一項選擇會同時套用於Inspector和產生的VRChat選單。要更改遊戲內的顯示語言，請重新上傳虛擬化身。</p>
 <p>參照舊日語教程時，可使用下方標籤對照表。本版本包含語言選擇器，並為全部30種語言提供本機化的Inspector、標準姿勢名和遊戲內選單。</p>
 <div class="table-scroll"><table><thead><tr><th>英語</th><th>舊版中的日語標籤</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Reload</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>隨附的Inspector、編輯器及安裝對話框、標準姿勢名和產生選單，已為全部30種可選語言提供翻譯。每種可選語言均提供README、更新紀錄和離線手冊。虛擬化身名稱、儲存的物件名、自訂姿勢名、資源檔案名和內部參數識別碼可能保留原始拼寫。</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">30種語言的快速參考</a>涵蓋功能說明和標準姿勢名表。這是簡明參考；完整文件請從語言清單進入。</p>
 <h2>3. 選擇姿勢與功能</h2>
 <p>Inspector有3個主要頁籤：</p>
 <div class="table-scroll"><table><thead><tr><th>頁籤</th><th>用途</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>授權與致謝</h2>
 <p>隨附<a href="../../Terms.en.html">商品協議的英語參考譯文</a>，與原始日語協議一同提供。</p>
-<p>請閱讀套件README旁或購買ZIP的<code dir="ltr">Licenses</code>資料夾中的原始商品協議與共用系統協議。隨附的Unisaki Posing System英語協議是該系統現有的參考譯文，商品的日語協議仍單獨提供。本指南不會更改協議，也不會授予額外權利。使用或再分發商品資料如有疑問，請聯絡支援。</p>
-<p>安裝程式包含由<strong>anatawa12</strong>開發並經修改的<strong>VPMPackageAutoInstaller</strong>，以及<strong>SimpleJson</strong>和<strong>semver.net</strong>。其版權聲明和MIT授權正文位於購買ZIP內的<code dir="ltr">ThirdPartyNotices.txt</code>。姿勢庫和其他商品資源適用各自的商品授權。</p></main>
+<p>請閱讀套件README旁或購買ZIP的<code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad)資料夾中的原始商品協議與共用系統協議。隨附的Unisaki Posing System英語協議是該系統現有的參考譯文，商品的日語協議仍單獨提供。本指南不會更改協議，也不會授予額外權利。使用或再分發商品資料如有疑問，請聯絡支援。</p>
+<p>安裝程式包含由<strong>anatawa12</strong>開發並經修改的<strong>VPMPackageAutoInstaller</strong>，以及<strong>SimpleJson</strong>和<strong>semver.net</strong>。其版權聲明和MIT授權正文位於購買ZIP內的<code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad)。姿勢庫和其他商品資源適用各自的商品授權。</p></main>
 </body></html>

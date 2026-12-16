@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Norsk · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Endringslogg</a><a href="UserGuide.html">Kawaii Posing Tool — Norsk brukerveiledning</a></nav>
 <main><h1>Kawaii Posing Tool — Norsk brukerveiledning</h1>
 <p>Kawaii Posing har 85 positurer for skrivebord og trepunkts-VR: 15 stående, 20 i huk/på stol, 17 sittende på gulvet, 17 i ryggleie og 16 i mageleie.</p>
-<p>Veiledningen dekker installasjon, avataroppsett, VRChat-betjening, positurredigering, oppdatering og feilsøking. Kjøpt ZIP inneholder <code dir="ltr">START_HERE.html</code> for raskeste vei til installasjon.</p>
+<p>Veiledningen dekker installasjon, avataroppsett, VRChat-betjening, positurredigering, oppdatering og feilsøking.</p>
 <h2>Før du begynner</h2>
 <ul>
 <li>Bruk et Unity 2022.3-prosjekt for VRChat-<strong>avatarer</strong>, opprettet eller administrert med VRChat Creator Companion (VCC) eller ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Installer lisens og produkt</h2>
 <ol>
 <li>Pakk ut hele ZIP-filen i en vanlig mappe utenfor Unity-prosjektet.</li>
-<li>Åpne ønsket avatarprosjekt i Unity. Importer <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> med <strong>Assets &gt; Import Package &gt; Custom Package</strong>, eller åpne filen med Unity.</li>
+<li>Åpne ønsket avatarprosjekt i Unity. Importer <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) med <strong>Assets &gt; Import Package &gt; Custom Package</strong>, eller åpne filen med Unity.</li>
 <li>Les import- og installasjonsmeldinger. Lisensbekreftelsen forklarer hvilke produktlisenser som installeres. Bruk <strong>Språk…</strong> (eller <strong>言語...</strong>) i en bekreftelse for å endre installasjonsspråk.</li>
 <li>Bekreft lisensinstallasjon. Lisensen dekker også felles Unisaki Posing System som produktet bruker. Installasjonen kan tilby å slette egne oppsettfiler etterpå; dette fjerner ikke produktlisensen.</li>
 <li>Gjennomgå bekreftelsen for automatisk pakkeinstallasjon. Den viser pakker/repositorier som legges til og eldre filer/mapper som foreslås fjernet. Fortsett hvis dette er de ønskede elementene.</li>
-<li>La Unity fullføre import og kompilering. Hvis installasjonen ikke fullføres automatisk, åpner du prosjektet i VCC eller ALCOM og legger til <strong>Kawaii Posing Tool</strong> og <strong>Modular Avatar</strong>. Felles <strong>Unisaki Posing System</strong> og <strong>NDMF</strong> er avhengigheter. <code dir="ltr">Optional-VCC-Links</code> inneholder produktets opprinnelige repositoriesnarveier for Windows-VCC-brukere.</li>
+<li>La Unity fullføre import og kompilering. Hvis installasjonen ikke fullføres automatisk, åpner du prosjektet i VCC eller ALCOM og legger til <strong>Kawaii Posing Tool</strong> og <strong>Modular Avatar</strong>. Felles <strong>Unisaki Posing System</strong> og <strong>NDMF</strong> er avhengigheter.</li>
 <li>Ved avbrutt bekreftelse importerer du på nytt når du er klar. Lisenskommandoen i <strong>Tools &gt; Unisaki Studio</strong> kan også brukes mens aktivatoren finnes. I eldre versjoner heter undermenyen <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Hva denne nedlastingen installerer</h3>
-<p><strong>Kawaii Posing Tool 3.2.0 med Unisaki Posing System 3.2.0.</strong> Versjonen legger til installasjonsdialoger, Unity Inspector og menyer, standardnavn, spillmenyer og offlinedokumentasjon på tretti språk. Bruk språkvelgeren øverst i Inspector. Installasjonen laster ned disse versjonene og kompatible avhengigheter fra VPM-repositorier.</p>
+<p><strong>Kawaii Posing Tool 3.2.1 med Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing Tool inkluderer positurbibliotek, oppsettverktøy og avatarjusteringsforhåndsinnstillinger. Installasjonen aktiverer eksisterende lokal produktlisens, uten nytt Gumroad-lisensnøkkelfelt. Del aldri installasjonsfiler eller lisensdata i offentlig støtteforespørsel.</p>
 <p>Språkvalg lagres i Unity EditorPrefs for gjeldende OS-bruker og deles mellom prosjekter på maskinen. Uten lagret valg følger installasjonen OS-språket, med engelsk for språk uten støtte. Lisenser beholder lagringen: brukerens registernøkkel <code dir="ltr">Software/UnisakiStudio</code> i Windows og lisensfiler per bruker på macOS/Linux. Språkbytte fjerner ikke lisensen. Alle positurverktøy og avatarer bruker samme språk. En endring i Inspector for et hvilket som helst verktøy oppdaterer den felles innstillingen; språkvalg for enkeltavatarer ignoreres. Språkknappen vises bare ved den første installasjonsbekreftelsen hvis ingen språk er lagret. Senere språkendringer gjøres i Inspector.</p>
 <h2>2. Legg til verktøyet i en avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Velg verktøyobjektet, angi positurer/funksjoner og last opp normalt med VRChat SDK.</li>
 </ol>
 <h3>Språkvalg og kjente etiketter</h3>
-<p>Versjonen har <strong>Language / 言語</strong> øverst i Inspector. Ett valg styrer Inspector og generert spillmeny. Avataren lagrer språket, og siste valg huskes til andre verktøy/prosjekter på maskinen. Last opp igjen for nytt språk i VRChat.</p>
+<p>Velg språk med «Language / 言語» øverst i Inspector. Ett valg styrer både Inspector og den genererte VRChat-menyen. Last opp avataren på nytt for å endre språket i spillet.</p>
 <p>Bruk etiketttabellen når du følger eldre japanske veiledninger. Versjonen har språkvalg, lokalisert Inspector, standardnavn og spillmenyer for alle 30 språk.</p>
 <div class="table-scroll"><table><thead><tr><th>Norsk</th><th>Japansk etikett i eldre versjoner</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Last inn på nytt</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector, redigerings-/installasjonsdialoger, standardnavn og genererte menyer er oversatt for alle 30 språk. README, endringslogg og offlineveiledning finnes på hvert språk. Avatarnavn, lagrede objektnavn, egne navn, assetfilnavn og interne parameteridentifikatorer kan beholde original stavemåte.</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">Hurtigreferanser på 30 språk</a> forklarer funksjoner og standardnavn i tabeller. Dette er korte referanser; bruk språkindeksen til full dokumentasjon.</p>
 <h2>3. Velg positurer og funksjoner</h2>
 <p>Inspector har tre hovedfaner:</p>
 <div class="table-scroll"><table><thead><tr><th>Fane</th><th>Bruk</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Lisenser og kreditering</h2>
 <p>En <a href="../../Terms.en.html">engelsk referanseoversettelse av produktavtalen</a> følger med den japanske originalavtalen.</p>
-<p>Les original produktavtale og fellessystemavtale ved pakkens README eller i <code dir="ltr">Licenses</code> i kjøpt ZIP. Den engelske Unisaki Posing System-avtalen er en eksisterende referanseoversettelse; produktets japanske avtale medfølger separat. Veiledningen endrer ikke avtaler eller gir ekstra rettigheter. Kontakt støtte om bruk eller videredistribusjon av data.</p>
-<p>Installasjonen inkluderer endret <strong>VPMPackageAutoInstaller</strong> av <strong>anatawa12</strong>, med <strong>SimpleJson</strong> og <strong>semver.net</strong>. Opphavsrettsmerknader og MIT-lisenstekster finnes i <code dir="ltr">ThirdPartyNotices.txt</code> i kjøpt ZIP. Positurbibliotek og andre produktressurser har egne produktlisenser.</p></main>
+<p>Les original produktavtale og fellessystemavtale ved pakkens README eller i <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) i kjøpt ZIP. Den engelske Unisaki Posing System-avtalen er en eksisterende referanseoversettelse; produktets japanske avtale medfølger separat. Veiledningen endrer ikke avtaler eller gir ekstra rettigheter. Kontakt støtte om bruk eller videredistribusjon av data.</p>
+<p>Installasjonen inkluderer endret <strong>VPMPackageAutoInstaller</strong> av <strong>anatawa12</strong>, med <strong>SimpleJson</strong> og <strong>semver.net</strong>. Opphavsrettsmerknader og MIT-lisenstekster finnes i <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) i kjøpt ZIP. Positurbibliotek og andre produktressurser har egne produktlisenser.</p></main>
 </body></html>

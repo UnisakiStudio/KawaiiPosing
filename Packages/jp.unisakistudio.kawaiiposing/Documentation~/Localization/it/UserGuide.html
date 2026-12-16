@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Italiano · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Cronologia delle modifiche</a><a href="UserGuide.html">Kawaii Posing — Guida utente in italiano</a></nav>
 <main><h1>Kawaii Posing — Guida utente in italiano</h1>
 <p>Kawaii Posing offre 85 pose per desktop e VR a tre punti: 15 in piedi, 20 accovacciate o su sedia, 17 sedute a terra, 17 supine e 16 prone.</p>
-<p>Questa guida descrive installazione, configurazione avatar, comandi VRChat, modifica delle pose, aggiornamenti e risoluzione dei problemi. Il ZIP acquistato contiene <code dir="ltr">START_HERE.html</code> per arrivare più rapidamente all’installazione.</p>
+<p>Questa guida descrive installazione, configurazione avatar, comandi VRChat, modifica delle pose, aggiornamenti e risoluzione dei problemi.</p>
 <h2>Prima di iniziare</h2>
 <ul>
 <li>Usa un progetto <strong>avatar</strong> VRChat con Unity 2022.3, creato o gestito con VRChat Creator Companion (VCC) o ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Installare licenza e prodotto</h2>
 <ol>
 <li>Estrai l’intero ZIP in una cartella normale fuori dal progetto Unity.</li>
-<li>Apri il progetto avatar desiderato in Unity. Importa <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> con <strong>Assets &gt; Import Package &gt; Custom Package</strong>, oppure apri il file con Unity.</li>
+<li>Apri il progetto avatar desiderato in Unity. Importa <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) con <strong>Assets &gt; Import Package &gt; Custom Package</strong>, oppure apri il file con Unity.</li>
 <li>Leggi le richieste d’importazione e installazione. La conferma della licenza spiega quali licenze verranno installate. Usa <strong>Lingua…</strong> (o <strong>言語...</strong>) in una conferma per cambiare lingua all’installatore.</li>
 <li>Conferma l’installazione della licenza. Copre anche Unisaki Posing System usato da questo prodotto. L’installatore può poi proporre di rimuovere i propri file: la pulizia non rimuove la licenza installata.</li>
 <li>Controlla la conferma dell’installatore automatico dei pacchetti. Elenca pacchetti e repository da aggiungere ed eventuali vecchi file o cartelle da eliminare. Continua se corrispondono alle operazioni volute.</li>
-<li>Attendi la fine dell’importazione e compilazione. Se i pacchetti non vengono installati automaticamente, apri il progetto in VCC o ALCOM e aggiungi <strong>Kawaii Posing</strong> e <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> e <strong>NDMF</strong> sono dipendenze. <code dir="ltr">Optional-VCC-Links</code> contiene i collegamenti originali dei repository per VCC su Windows.</li>
+<li>Attendi la fine dell’importazione e compilazione. Se i pacchetti non vengono installati automaticamente, apri il progetto in VCC o ALCOM e aggiungi <strong>Kawaii Posing</strong> e <strong>Modular Avatar</strong>. <strong>Unisaki Posing System</strong> e <strong>NDMF</strong> sono dipendenze.</li>
 <li>Se hai annullato una conferma, importa di nuovo l’installatore quando sei pronto. Finché l’attivatore è presente, puoi usare anche il comando d’installazione licenza in <strong>Tools &gt; Unisaki Studio</strong>. Nelle vecchie build il sottomenu si chiama <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Cosa installa questo download</h3>
-<p><strong>Kawaii Posing 3.2.0 con Unisaki Posing System 3.2.0.</strong> Questa versione aggiunge dialoghi d’installazione, Inspector e menu Unity, nomi standard delle pose, menu nel gioco e documentazione offline in trenta lingue. Cambia lingua con il selettore in alto nell’Inspector. L’installatore scarica queste versioni e le dipendenze compatibili dai repository VPM.</p>
+<p><strong>Kawaii Posing 3.2.1 con Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing include libreria delle pose, strumenti di configurazione e preset di regolazione avatar. L’installatore attiva la licenza locale esistente del prodotto e non richiede un nuovo campo per la chiave Gumroad. Non pubblicare mai file dell’installatore o dati di licenza in richieste d’assistenza pubbliche.</p>
 <p>Le preferenze di lingua sono salvate in Unity EditorPrefs per l’utente attuale del sistema e condivise tra i progetti Unity di questo computer. Senza una preferenza salvata, l’installatore segue il sistema e usa l’inglese per lingue non supportate. Le licenze mantengono l’archiviazione esistente: chiave <code dir="ltr">Software/UnisakiStudio</code> dell’utente su Windows e file per utente su macOS/Linux. Cambiare lingua non rimuove licenze. Tutti gli strumenti di posa e gli avatar usano la stessa lingua. Cambiarla nell’Inspector di qualsiasi strumento aggiorna la preferenza comune; le scelte di lingua dei singoli avatar vengono ignorate. Il pulsante della lingua appare solo nella conferma iniziale di installazione se non è stata salvata una lingua. Le modifiche successive si effettuano nell’Inspector.</p>
 <h2>2. Aggiungere lo strumento a un avatar</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Seleziona l’oggetto dello strumento, scegli pose e funzioni, quindi carica l’avatar normalmente con VRChat SDK.</li>
 </ol>
 <h3>Scelta della lingua e corrispondenza delle etichette</h3>
-<p>Questa versione offre <strong>Language / 言語</strong> in cima all’Inspector. La scelta unica controlla Inspector e menu generato nel gioco. L’avatar salva la lingua e l’ultima scelta è ricordata per gli altri strumenti e progetti su questo computer. Ricarica l’avatar per cambiare la lingua vista in VRChat.</p>
+<p>Scegli la lingua in «Language / 言語», in cima all’Inspector. Una sola scelta si applica sia all’Inspector sia ai menu VRChat generati. Carica nuovamente l’avatar per cambiare la lingua nel gioco.</p>
 <p>Usa la tabella seguente per seguire i vecchi tutorial giapponesi. Questa versione include selettore di lingua, Inspector localizzato, nomi standard tradotti e menu nel gioco per tutte le 30 lingue.</p>
 <div class="table-scroll"><table><thead><tr><th>Italiano</th><th>Etichetta giapponese nelle vecchie build</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Ricarica</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Inspector incluso, finestre d’editing e installazione, nomi standard e menu generati sono tradotti in tutte le 30 lingue selezionabili. README, cronologia e manuale offline sono forniti in ogni lingua. Nomi degli avatar, oggetti salvati, pose personalizzate, file degli asset e identificatori interni dei parametri possono mantenere la grafia originale.</p>
-<p>I <a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">riferimenti rapidi in 30 lingue</a> spiegano le funzioni e riportano le tabelle dei nomi standard. Sono riferimenti sintetici: usa l’indice delle lingue per la documentazione completa.</p>
 <h2>3. Scegliere pose e funzioni</h2>
 <p>L’Inspector ha tre schede principali:</p>
 <div class="table-scroll"><table><thead><tr><th>Scheda</th><th>Uso</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Licenze e crediti</h2>
 <p>Una <a href="../../Terms.en.html">traduzione inglese di riferimento dell’accordo del prodotto</a> è fornita insieme all’originale giapponese.</p>
-<p>Leggi gli accordi originali del prodotto e del sistema comune accanto al README, oppure nella cartella <code dir="ltr">Licenses</code> del ZIP acquistato. L’accordo inglese di Unisaki Posing System è una traduzione di riferimento esistente per quel sistema; quello giapponese del prodotto resta incluso separatamente. La guida non modifica gli accordi né concede diritti aggiuntivi. Per domande sull’uso o la ridistribuzione dei dati contatta l’assistenza.</p>
-<p>L’installatore include una versione modificata di <strong>VPMPackageAutoInstaller</strong> di <strong>anatawa12</strong>, con <strong>SimpleJson</strong> e <strong>semver.net</strong>. Avvisi di copyright e licenze MIT sono in <code dir="ltr">ThirdPartyNotices.txt</code> nel ZIP acquistato. Libreria delle pose e altre risorse hanno le proprie licenze prodotto.</p></main>
+<p>Leggi gli accordi originali del prodotto e del sistema comune accanto al README, oppure nella cartella <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) del ZIP acquistato. L’accordo inglese di Unisaki Posing System è una traduzione di riferimento esistente per quel sistema; quello giapponese del prodotto resta incluso separatamente. La guida non modifica gli accordi né concede diritti aggiuntivi. Per domande sull’uso o la ridistribuzione dei dati contatta l’assistenza.</p>
+<p>L’installatore include una versione modificata di <strong>VPMPackageAutoInstaller</strong> di <strong>anatawa12</strong>, con <strong>SimpleJson</strong> e <strong>semver.net</strong>. Avvisi di copyright e licenze MIT sono in <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) nel ZIP acquistato. Libreria delle pose e altre risorse hanno le proprie licenze prodotto.</p></main>
 </body></html>

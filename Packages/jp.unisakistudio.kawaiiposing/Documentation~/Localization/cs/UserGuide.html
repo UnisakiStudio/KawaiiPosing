@@ -12,7 +12,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <nav aria-label="Documentation"><a href="../index.html">Čeština · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Historie změn</a><a href="UserGuide.html">Kawaii Posing Tool — česká uživatelská příručka</a></nav>
 <main><h1>Kawaii Posing Tool — česká uživatelská příručka</h1>
 <p>Kawaii Posing obsahuje 85 póz pro režim plochy a tříbodové VR: 15 ve stoje, 20 v přikrčení/na židli, 17 vsedě na podlaze, 17 na zádech a 16 na břiše.</p>
-<p>Tato příručka popisuje instalaci, nastavení avatara, ovládání VRChat, úpravy póz, aktualizace a řešení problémů. <code dir="ltr">START_HERE.html</code> v zakoupeném ZIP nabízí nejrychlejší cestu k instalaci.</p>
+<p>Tato příručka popisuje instalaci, nastavení avatara, ovládání VRChat, úpravy póz, aktualizace a řešení problémů.</p>
 <h2>Než začnete</h2>
 <ul>
 <li>Použijte projekt <strong>avatara</strong> VRChat v Unity 2022.3 vytvořený nebo spravovaný přes VRChat Creator Companion (VCC) či ALCOM.</li>
@@ -24,15 +24,15 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <h2>1. Instalace licence a produktu</h2>
 <ol>
 <li>Rozbalte celý ZIP do běžné složky mimo projekt Unity.</li>
-<li>Otevřete cílový projekt avatara v Unity. Importujte <code dir="ltr">Installer/KawaiiPosing_Installer.unitypackage</code> přes <strong>Assets &gt; Import Package &gt; Custom Package</strong> nebo soubor otevřete v Unity.</li>
+<li>Otevřete cílový projekt avatara v Unity. Importujte <code dir="ltr">可愛いポーズツール.unitypackage</code> (BOOTH) / <code dir="ltr">KawaiiPosing_Installer.unitypackage</code> (Gumroad) přes <strong>Assets &gt; Import Package &gt; Custom Package</strong> nebo soubor otevřete v Unity.</li>
 <li>Přečtěte si výzvy importu a instalace. Potvrzení licence uvádí, které licence produktů se nainstalují. Jazyk instalátoru změníte přes <strong>Jazyk…</strong> (nebo <strong>言語...</strong>) v potvrzovacím dialogu.</li>
 <li>Potvrďte instalaci licence. Licence zahrnuje i společný Unisaki Posing System používaný produktem. Instalátor pak může nabídnout odstranění vlastních instalačních souborů. Tento úklid neodstraní nainstalovanou licenci.</li>
 <li>Zkontrolujte potvrzení automatického instalátoru balíčků. Uvádí přidávané balíčky a repozitáře i staré soubory či složky navržené k odstranění. Pokračujte, pokud jde o zamýšlené položky.</li>
-<li>Počkejte na dokončení importu a kompilace Unity. Pokud se balíčky nenainstalují automaticky, otevřete projekt ve VCC nebo ALCOM a přidejte <strong>Kawaii Posing Tool</strong> a <strong>Modular Avatar</strong>. Společný <strong>Unisaki Posing System</strong> a <strong>NDMF</strong> jsou závislosti. <code dir="ltr">Optional-VCC-Links</code> obsahuje původní zástupce repozitářů produktu pro uživatele VCC ve Windows.</li>
+<li>Počkejte na dokončení importu a kompilace Unity. Pokud se balíčky nenainstalují automaticky, otevřete projekt ve VCC nebo ALCOM a přidejte <strong>Kawaii Posing Tool</strong> a <strong>Modular Avatar</strong>. Společný <strong>Unisaki Posing System</strong> a <strong>NDMF</strong> jsou závislosti.</li>
 <li>Pokud jste potvrzení zrušili, importujte instalátor znovu, až budete připraveni. Dokud je aktivátor přítomen, lze použít i jeho příkaz instalace licence v <strong>Tools &gt; Unisaki Studio</strong>. Ve starších sestaveních se toto podmenu jmenuje <strong>ゆにさきスタジオ</strong>.</li>
 </ol>
 <h3>Co tento soubor instaluje</h3>
-<p><strong>Kawaii Posing Tool 3.2.0 s Unisaki Posing System 3.2.0.</strong> Tato verze přidává instalační dialogy, Inspector a nabídky Unity, standardní názvy póz, herní nabídky a offline dokumentaci ve 30 jazycích. Jazyk nástroje změníte volbou nahoře v Inspectoru. Instalátor stahuje tyto verze a kompatibilní závislosti z repozitářů VPM.</p>
+<p><strong>Kawaii Posing Tool 3.2.1 s Unisaki Posing System 3.3.4.</strong></p>
 <p>Kawaii Posing Tool zahrnuje knihovnu póz, nástroje nastavení a předvolby přizpůsobení avatarů. Instalátor aktivuje dosavadní místní licenci produktu; nevyžaduje nové pole pro licenční klíč Gumroad. Nikdy nezveřejňujte instalační soubory ani licenční data ve veřejném požadavku na podporu.</p>
 <p>Jazykové preference se ukládají přes Unity EditorPrefs pro aktuálního uživatele OS a sdílejí se mezi projekty Unity na tomto počítači. Bez uložené preference instalátor následuje jazyk OS, nepodporované jazyky používají angličtinu. Licence si zachovávají dosavadní ukládání: klíč registru aktuálního uživatele <code dir="ltr">Software/UnisakiStudio</code> ve Windows a uživatelské licenční soubory v macOS/Linux. Změna jazyka licenci neodstraní. Všechny nástroje pro pózování a avataři používají stejný jazyk. Změna v Inspectoru kteréhokoli nástroje aktualizuje společné nastavení; volby jazyka jednotlivých avatarů se ignorují. Tlačítko jazyka se zobrazí pouze při prvním potvrzení instalace, pokud ještě není uložen žádný jazyk. Pozdější změny jazyka se provádějí v Inspectoru.</p>
 <h2>2. Přidání nástroje k avatarovi</h2>
@@ -45,7 +45,7 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li>Vyberte objekt nástroje, požadované pózy a funkce a nahrajte avatara běžně přes VRChat SDK.</li>
 </ol>
 <h3>Výběr jazyka a známé popisky</h3>
-<p>Tato verze má <strong>Language / 言語</strong> nahoře v Inspectoru nástroje. Jedna volba řídí Inspector i generovanou herní nabídku. Avatar si ukládá vybraný jazyk a poslední volba se pamatuje pro další nástroje a projekty tohoto počítače. Pro změnu jazyka ve VRChat avatara znovu nahrajte.</p>
+<p>Vyberte jazyk v poli „Language / 言語“ nahoře v Inspectoru. Jedna volba řídí Inspector i vytvářenou nabídku VRChat. Pro změnu jazyka ve hře avatara znovu nahrajte.</p>
 <p>Při práci podle starších japonských návodů použijte níže uvedenou tabulku popisků. Tato verze obsahuje volbu jazyka, lokalizovaný Inspector, přeložené standardní názvy póz a herní nabídky pro všech 30 jazyků.</p>
 <div class="table-scroll"><table><thead><tr><th>Český popisek</th><th>Japonský popisek ve starších verzích</th></tr></thead><tbody>
 <tr><td>Unisaki Studio</td><td>ゆにさきスタジオ</td></tr>
@@ -60,7 +60,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <tr><td>Obnovit</td><td>再読込</td></tr>
 </tbody></table></div>
 <p>Přiložený Inspector, dialogy úprav a instalace, standardní názvy póz i vytvářené nabídky jsou přeložené do všech 30 volitelných jazyků. README, historie změn a offline návod jsou poskytovány v každém volitelném jazyce. Jména avatarů, uložené názvy objektů, vlastní názvy póz, názvy souborů prostředků a vnitřní identifikátory parametrů mohou zachovat původní zápis.</p>
-<p><a href="../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html">Stručné příručky ve 30 jazycích</a> obsahují popisy funkcí a tabulky názvů standardních póz. Jde o krátké referenční materiály; úplnou dokumentaci otevřete přes seznam jazyků.</p>
 <h2>3. Výběr póz a funkcí</h2>
 <p>Inspector má tři hlavní karty:</p>
 <div class="table-scroll"><table><thead><tr><th>Karta</th><th>Použití</th></tr></thead><tbody>
@@ -148,6 +147,6 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Licence a autoři</h2>
 <p><a href="../../Terms.en.html">Anglický referenční překlad smlouvy produktu</a> je dodáván spolu s původní japonskou smlouvou.</p>
-<p>Přečtěte původní smlouvu produktu a smlouvu společného systému vedle README balíčku nebo ve složce <code dir="ltr">Licenses</code> zakoupeného ZIP. Dodaná anglická smlouva Unisaki Posing System je existující referenční překlad pro tento systém; japonská smlouva produktu je nadále přiložena zvlášť. Návod smlouvy nemění ani neuděluje další práva. S dotazy na používání nebo další šíření dat produktu kontaktujte podporu.</p>
-<p>Instalátor obsahuje upravený <strong>VPMPackageAutoInstaller</strong> od <strong>anatawa12</strong> spolu se <strong>SimpleJson</strong> a <strong>semver.net</strong>. Jejich copyrightová oznámení a texty licencí MIT jsou v <code dir="ltr">ThirdPartyNotices.txt</code> zakoupeného ZIP. Knihovna póz a další prostředky mají vlastní produktové licence.</p></main>
+<p>Přečtěte původní smlouvu produktu a smlouvu společného systému vedle README balíčku nebo ve složce <code dir="ltr">利用規約</code> (BOOTH) / <code dir="ltr">Legal</code> (Gumroad) zakoupeného ZIP. Dodaná anglická smlouva Unisaki Posing System je existující referenční překlad pro tento systém; japonská smlouva produktu je nadále přiložena zvlášť. Návod smlouvy nemění ani neuděluje další práva. S dotazy na používání nebo další šíření dat produktu kontaktujte podporu.</p>
+<p>Instalátor obsahuje upravený <strong>VPMPackageAutoInstaller</strong> od <strong>anatawa12</strong> spolu se <strong>SimpleJson</strong> a <strong>semver.net</strong>. Jejich copyrightová oznámení a texty licencí MIT jsou v <code dir="ltr">利用規約/第三者ライセンス.txt</code> (BOOTH) / <code dir="ltr">Legal/Third_Party_Notices.txt</code> (Gumroad) zakoupeného ZIP. Knihovna póz a další prostředky mají vlastní produktové licence.</p></main>
 </body></html>

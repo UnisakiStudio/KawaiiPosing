@@ -2,7 +2,7 @@
 
 Kawaii Posing cung cấp 85 tư thế cho chế độ máy tính và VR ba điểm: 15 đứng, 20 ngồi xổm/ghế, 17 ngồi sàn, 17 nằm ngửa và 16 nằm sấp.
 
-Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRChat, sửa tư thế, cập nhật và khắc phục sự cố. ZIP đã mua có `START_HERE.html` để đến phần cài đặt nhanh nhất.
+Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRChat, sửa tư thế, cập nhật và khắc phục sự cố.
 
 ## Trước khi bắt đầu
 
@@ -15,16 +15,16 @@ Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRC
 ## 1. Cài giấy phép và sản phẩm
 
 1. Giải nén toàn bộ ZIP vào thư mục thường bên ngoài dự án Unity.
-2. Mở dự án avatar đích trong Unity. Nhập `Installer/KawaiiPosing_Installer.unitypackage` bằng **Assets > Import Package > Custom Package**, hoặc mở tệp bằng Unity.
+2. Mở dự án avatar đích trong Unity. Nhập `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) bằng **Assets > Import Package > Custom Package**, hoặc mở tệp bằng Unity.
 3. Đọc thông báo nhập và cài đặt. Xác nhận giấy phép giải thích giấy phép sản phẩm nào sẽ được cài. Dùng **Ngôn ngữ…** (hoặc **言語...**) trong hộp thoại xác nhận để đổi ngôn ngữ trình cài.
 4. Xác nhận cài giấy phép. Giấy phép cũng bao gồm Unisaki Posing System chung dùng bởi sản phẩm. Trình cài có thể đề nghị xóa tệp thiết lập của nó sau đó; dọn dẹp này không xóa giấy phép sản phẩm đã cài.
 5. Xem xác nhận trình cài gói tự động. Nó liệt kê gói/kho sẽ thêm và tệp/thư mục cũ dự định xóa. Tiếp tục nếu đúng các mục bạn muốn.
-6. Đợi Unity nhập và biên dịch xong. Nếu cài gói không tự hoàn tất, mở dự án bằng VCC hoặc ALCOM và thêm **Kawaii Posing Tool**, **Modular Avatar**. **Unisaki Posing System** chung và **NDMF** là gói phụ thuộc. `Optional-VCC-Links` chứa lối tắt kho gốc đi kèm sản phẩm dành cho người dùng VCC Windows.
+6. Đợi Unity nhập và biên dịch xong. Nếu cài gói không tự hoàn tất, mở dự án bằng VCC hoặc ALCOM và thêm **Kawaii Posing Tool**, **Modular Avatar**. **Unisaki Posing System** chung và **NDMF** là gói phụ thuộc.
 7. Nếu đã hủy xác nhận, nhập lại trình cài khi sẵn sàng. Bạn cũng có thể dùng lệnh cài giấy phép trong **Tools > Unisaki Studio** khi trình kích hoạt vẫn còn. Ở bản dựng cũ, menu con này tên **ゆにさきスタジオ**.
 
 ### Bản tải này cài những gì
 
-**Kawaii Posing Tool 3.2.0 với Unisaki Posing System 3.2.0.** Phiên bản này bổ sung hộp thoại cài đặt, Inspector/menu Unity, tên tư thế chuẩn, menu trò chơi và tài liệu ngoại tuyến bằng ba mươi ngôn ngữ. Dùng bộ chọn ngôn ngữ đầu Inspector để đổi ngôn ngữ công cụ. Trình cài tải các phiên bản này và phụ thuộc tương thích từ kho VPM.
+**Kawaii Posing Tool 3.2.1 với Unisaki Posing System 3.3.4.**
 
 Kawaii Posing Tool gồm thư viện tư thế, công cụ cấu hình và thiết lập sẵn hiệu chỉnh avatar. Trình cài kích hoạt giấy phép cục bộ hiện có; không yêu cầu ô khóa giấy phép Gumroad mới. Không bao giờ đăng tệp trình cài hoặc dữ liệu giấy phép trong yêu cầu hỗ trợ công khai.
 
@@ -41,7 +41,7 @@ Tùy chọn ngôn ngữ lưu qua Unity EditorPrefs cho người dùng hệ đi�
 
 ### Chọn ngôn ngữ và nhãn quen thuộc
 
-Phiên bản này có **Language / 言語** ở đầu Inspector công cụ. Một lựa chọn điều khiển cả Inspector và menu trò chơi được tạo. Avatar lưu ngôn ngữ đã chọn; lựa chọn gần nhất được nhớ cho công cụ/dự án khác trên máy này. Tải avatar lên lại để đổi ngôn ngữ thấy trong VRChat.
+Chọn ngôn ngữ hiển thị bằng “Language / 言語” ở đầu Inspector. Một lựa chọn áp dụng cho cả Inspector và menu VRChat được tạo. Tải avatar lên lại để thay đổi ngôn ngữ trong trò chơi.
 
 Dùng bảng nhãn dưới đây khi làm theo hướng dẫn tiếng Nhật cũ. Phiên bản có bộ chọn ngôn ngữ, Inspector được bản địa hóa, tên tư thế chuẩn được dịch và menu trò chơi cho cả 30 ngôn ngữ.
 
@@ -59,8 +59,6 @@ Dùng bảng nhãn dưới đây khi làm theo hướng dẫn tiếng Nhật cũ
 | Tải lại | 再読込 |
 
 Inspector, hộp thoại chỉnh sửa/cài đặt, tên tư thế chuẩn và menu được tạo có bản dịch cho cả 30 ngôn ngữ có thể chọn. README, lịch sử thay đổi và hướng dẫn ngoại tuyến được cung cấp cho từng ngôn ngữ. Tên avatar, tên đối tượng đã lưu, tên tư thế tùy chỉnh, tên tệp tài nguyên và mã định danh tham số nội bộ có thể giữ cách viết gốc.
-
-[Tham khảo nhanh 30 ngôn ngữ](../../../../jp.unisakistudio.posingsystem/Documentation~/QuickReference/index.html) gồm giải thích tính năng và bảng tên tư thế chuẩn. Đây là tài liệu ngắn gọn; dùng mục lục ngôn ngữ để đọc tài liệu đầy đủ.
 
 ## 3. Chọn tư thế và tính năng
 
@@ -187,6 +185,6 @@ Khi liên hệ hỗ trợ, cung cấp phiên bản sản phẩm/hệ thống chu
 
 [Bản dịch tham khảo tiếng Anh của thỏa thuận sản phẩm](../../Terms.en.html) được cung cấp cùng thỏa thuận tiếng Nhật gốc.
 
-Đọc thỏa thuận sản phẩm gốc và thỏa thuận hệ thống chung cạnh README gói hoặc trong thư mục `Licenses` của ZIP đã mua. Thỏa thuận Unisaki Posing System tiếng Anh đi kèm là bản dịch tham khảo hiện có của hệ thống; thỏa thuận tiếng Nhật sản phẩm vẫn cung cấp riêng. Hướng dẫn không thay đổi thỏa thuận hay cấp thêm quyền. Liên hệ hỗ trợ nếu hỏi về sử dụng/phân phối lại dữ liệu sản phẩm.
+Đọc thỏa thuận sản phẩm gốc và thỏa thuận hệ thống chung cạnh README gói hoặc trong thư mục `利用規約` (BOOTH) / `Legal` (Gumroad) của ZIP đã mua. Thỏa thuận Unisaki Posing System tiếng Anh đi kèm là bản dịch tham khảo hiện có của hệ thống; thỏa thuận tiếng Nhật sản phẩm vẫn cung cấp riêng. Hướng dẫn không thay đổi thỏa thuận hay cấp thêm quyền. Liên hệ hỗ trợ nếu hỏi về sử dụng/phân phối lại dữ liệu sản phẩm.
 
-Trình cài gồm **VPMPackageAutoInstaller** đã chỉnh sửa của **anatawa12**, cùng **SimpleJson** và **semver.net**. Thông báo bản quyền và văn bản giấy phép MIT có trong `ThirdPartyNotices.txt` của ZIP đã mua. Thư viện tư thế và tài nguyên sản phẩm khác có giấy phép sản phẩm riêng.
+Trình cài gồm **VPMPackageAutoInstaller** đã chỉnh sửa của **anatawa12**, cùng **SimpleJson** và **semver.net**. Thông báo bản quyền và văn bản giấy phép MIT có trong `利用規約/第三者ライセンス.txt` (BOOTH) / `Legal/Third_Party_Notices.txt` (Gumroad) của ZIP đã mua. Thư viện tư thế và tài nguyên sản phẩm khác có giấy phép sản phẩm riêng.
