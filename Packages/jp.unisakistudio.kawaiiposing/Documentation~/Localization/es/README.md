@@ -140,28 +140,6 @@ Puedes distribuir y vender libremente los archivos de animación de ajuste cread
 y los preajustes configurados con ellos, sin solicitar permiso a Unisaki Studio.
 Compártelos, por ejemplo, con tus avatares o como preajustes de avatares no incluidos.
 
-## Productos con integración incluida
-
-Nuestro negocio creó unilateralmente los ajustes de integración. No solicitamos permiso a los autores porque consideramos que no era necesario.
-Solicita su distribución o retirada mediante mensajes a la tienda.
-La integración requiere comprar y descargar el producto correspondiente.
-Si hay problemas con estos ajustes, contacta con nuestra tienda y no con los autores de los otros productos.
-
-«可愛い座りツール»
-https://yunisaki.booth.pm/items/3611536
-
-«添い寝ツール»
-https://yunisaki.booth.pm/items/3670993
-
-«少女モーション集vol.1», de ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-«VRC想定移動モーション（無料配布）», de カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-«ごろ寝システムEX», de minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Condiciones de uso
 
 Esta herramienta solo puede usarse aceptando las siguientes condiciones, elaboradas con la licencia VN3.

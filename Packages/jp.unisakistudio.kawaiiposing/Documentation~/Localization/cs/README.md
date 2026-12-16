@@ -138,25 +138,6 @@ Následující informace se týkají dat vytvořených funkcí úpravy animace.
 
 Korekční animační soubory vytvořené touto funkcí a předvolby nastavené s nimi můžete volně šířit a prodávat bez povolení Unisaki Studio. Sdílejte je například s vlastními avatary nebo jako předvolby avatarů, které nejsou přiložené k nástroji.
 
-## Produkty s přiloženým nastavením propojení
-
-Poznámka: nastavení propojení vytváří náš obchod z vlastní iniciativy. Povolení autorů příslušných produktů nepovažujeme za potřebné a nevyžádali jsme je. Žádosti o distribuci nebo ukončení distribuce těchto nastavení posílejte zprávami obchodu. Použití propojení vyžaduje zakoupení nebo stažení příslušného produktu. Při problému s nastavením kontaktujte náš obchod, nikoli autory těchto produktů.
-
-„可愛い座りツール“
-https://yunisaki.booth.pm/items/3611536
-
-„添い寝ツール“
-https://yunisaki.booth.pm/items/3670993
-
-„少女モーション集vol.1“, autor ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-„VRC想定移動モーション（無料配布）“, autor カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-„ごろ寝システムEX“, autor minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Podmínky použití
 
 Nástroj mohou používat pouze osoby, které souhlasí s následujícími podmínkami vytvořenými podle licence VN3.

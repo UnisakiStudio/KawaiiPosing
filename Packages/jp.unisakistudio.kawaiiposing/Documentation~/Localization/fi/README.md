@@ -138,25 +138,6 @@ Seuraava koskee animaatiosäätötoiminnolla luotua dataa.
 
 Tällä toiminnolla luotuja säätöanimaatiotiedostoja sekä niitä käyttäviä esiasetuksia voi jakaa ja myydä vapaasti pyytämättä lupaa Unisaki Studiolta. Voit esimerkiksi jakaa niitä omien avatariesi mukana tai tehdä esiasetuksia avatareille, joita ei toimiteta työkalun mukana.
 
-## Tuotteet, joiden yhteensopivuusasetukset sisältyvät
-
-Huomaa: kauppamme on tehnyt yhteensopivuusasetukset omasta aloitteestaan. Emme ole pyytäneet tuotteiden tekijöiden lupaa, koska katsomme, ettei sitä tarvita. Jos haluat asetuksia jaettavaksi tai niiden jakelun lopetettavaksi, ota yhteyttä kaupan viesteillä. Yhteensopivuusasetusten käyttö edellyttää kyseisten tuotteiden ostamista tai lataamista. Asetusten ongelmista tulee ottaa yhteyttä kauppaamme, ei kyseisten tuotteiden tekijöihin.
-
-”可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-”添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-”少女モーション集vol.1”, tekijä ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-”VRC想定移動モーション（無料配布）”, tekijä カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-”ごろ寝システムEX”, tekijä minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Käyttöehdot
 
 Työkalua voivat käyttää vain seuraavat VN3-lisenssillä laaditut käyttöehdot hyväksyvät henkilöt.

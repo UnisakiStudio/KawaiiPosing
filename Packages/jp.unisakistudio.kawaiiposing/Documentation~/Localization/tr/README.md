@@ -138,25 +138,6 @@ Aşağıdaki bilgiler Animasyon Düzeltmesi ile oluşturulan verilere ilişkindi
 
 Bu özellikle oluşturulan düzeltme animasyonu dosyalarını ve bunlar atanmışken oluşturulan ön ayarları Unisaki Studio’dan izin almadan özgürce dağıtabilir ve satabilirsiniz. Kendi avatarınızı dağıtırken veya araçta bulunmayan avatarlar için ön ayarlar hazırlarken paylaşabilirsiniz.
 
-## Bütünleştirme ayarları bulunan ürünler
-
-Not: bütünleştirme ayarlarını mağazamız tek taraflı hazırlamaktadır. İlgili ürün yazarlarının izninin gerekmediğini düşündüğümüz için izin istemedik. Bu ayarların dağıtılması veya dağıtımının durdurulması taleplerini mağaza mesajlarıyla iletin. Bütünleştirme için ilgili ürünün satın alınması veya indirilmesi gerekir. Ayarlarla ilgili sorunlarda ürün yazarları yerine mağazamızla iletişime geçin.
-
-“可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-“添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-“少女モーション集vol.1”, hazırlayan: ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-“VRC想定移動モーション（無料配布）”, hazırlayan: カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-“ごろ寝システムEX”, hazırlayan: minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Kullanım koşulları
 
 Bu aracı yalnızca VN3 lisansı temel alınarak hazırlanan aşağıdaki kullanım koşullarını kabul edenler kullanabilir.

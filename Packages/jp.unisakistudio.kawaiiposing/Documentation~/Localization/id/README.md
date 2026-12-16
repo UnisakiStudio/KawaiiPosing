@@ -140,28 +140,6 @@ File animasi penyesuaian yang dibuat dengan fitur ini dan prasetel yang dibuat d
 boleh didistribusikan dan dijual secara bebas tanpa meminta izin Unisaki Studio.
 Silakan bagikan, misalnya bersama avatar buatan sendiri atau sebagai prasetel untuk avatar yang tidak disertakan dalam alat ini.
 
-## Produk dengan pengaturan integrasi bawaan
-
-※ Pengaturan integrasi dibuat atas inisiatif toko kami. Kami menganggap izin pembuat produk terkait tidak diperlukan dan tidak memintanya.
-Untuk meminta distribusi pengaturan integrasi atau penghentian distribusinya, kirim pesan melalui toko.
-Penggunaan pengaturan integrasi memerlukan pembelian atau pengunduhan produk yang diintegrasikan.
-Jika terjadi masalah pengaturan, hubungi toko kami, bukan pembuat masing-masing produk.
-
-“可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-“添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-“少女モーション集vol.1” oleh ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-“VRC想定移動モーション（無料配布）” oleh カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-“ごろ寝システムEX” oleh minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Ketentuan penggunaan
 
 Alat ini hanya dapat digunakan oleh mereka yang menyetujui ketentuan penggunaan berikut, yang dibuat dengan lisensi VN3.

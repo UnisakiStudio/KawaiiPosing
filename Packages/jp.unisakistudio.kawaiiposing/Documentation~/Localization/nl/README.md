@@ -140,28 +140,6 @@ Je mag gemaakte aanpassingsanimatiebestanden en daarmee ingestelde voorinstellin
 vrij verspreiden en verkopen zonder toestemming van Unisaki Studio.
 Deel ze bijvoorbeeld bij eigen avatars of voor avatars buiten het pakket.
 
-## Producten met integratie-instellingen
-
-Onze winkel maakte deze instellingen zelfstandig. We vroegen geen toestemming, omdat we die niet nodig achtten.
-Vraag verspreiding of stopzetting via winkelberichten.
-De integratie vereist aankoop/download van het betreffende product.
-Neem bij problemen contact op met onze winkel, niet de andere auteurs.
-
-“可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-“添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-“少女モーション集vol.1” van ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-“VRC想定移動モーション（無料配布）” van カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-“ごろ寝システムEX” van minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Gebruiksvoorwaarden
 
 Alleen wie de volgende met VN3 opgestelde voorwaarden accepteert mag dit gebruiken.

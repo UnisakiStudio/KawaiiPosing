@@ -140,28 +140,6 @@ Bạn được tự do phân phối hoặc bán tệp hoạt ảnh hiệu chỉn
 và thiết lập sẵn được tạo khi đã gán các tệp đó, không cần xin phép Unisaki Studio.
 Rất hoan nghênh chia sẻ cùng avatar tự làm hoặc thiết lập sẵn cho avatar chưa đi kèm công cụ.
 
-## Sản phẩm có thiết lập tích hợp đi kèm
-
-※ Cửa hàng chúng tôi tự tạo thiết lập tích hợp. Chúng tôi cho rằng không cần phép từ tác giả sản phẩm liên quan nên không xin phép.
-Vui lòng gửi tin nhắn qua cửa hàng nếu muốn phân phối hoặc yêu cầu dừng phân phối thiết lập tích hợp.
-Thiết lập tích hợp yêu cầu mua/tải sản phẩm được tích hợp.
-Nếu gặp vấn đề thiết lập, hãy liên hệ cửa hàng chúng tôi thay vì tác giả từng sản phẩm.
-
-“可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-“添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-“少女モーション集vol.1” của ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-“VRC想定移動モーション（無料配布）” của カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-“ごろ寝システムEX” của minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Điều khoản sử dụng
 
 Chỉ người đồng ý điều khoản sử dụng dưới đây, được tạo bằng giấy phép VN3, mới được sử dụng công cụ.

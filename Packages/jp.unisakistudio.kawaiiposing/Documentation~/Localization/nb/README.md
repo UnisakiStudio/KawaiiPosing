@@ -138,25 +138,6 @@ Dette gjelder data opprettet med animasjonsjustering.
 
 Justeringsanimasjoner opprettet med funksjonen og forhåndsinnstillinger opprettet med disse tilordnet kan distribueres og selges fritt uten tillatelse fra Unisaki Studio. Del gjerne med egne avatarer eller som forhåndsinnstillinger for avatarer som ikke følger med verktøyet.
 
-## Produkter med medfølgende samordning
-
-※ Butikken har laget samordningsinnstillingene selvstendig. Vi har ikke innhentet tillatelse fra produktforfatterne siden vi vurderer at det ikke kreves. Kontakt butikken via melding om ønsket distribusjon eller stans av samordningsinnstillinger. Kjøp/nedlasting av samordnet produkt kreves. Ved innstillingsproblemer kontaktes vår butikk, ikke andre produkters forfattere.
-
-«可愛い座りツール»
-https://yunisaki.booth.pm/items/3611536
-
-«添い寝ツール»
-https://yunisaki.booth.pm/items/3670993
-
-«少女モーション集vol.1» av ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-«VRC想定移動モーション（無料配布）» av カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-«ごろ寝システムEX» av minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Bruksvilkår
 
 Verktøyet kan bare brukes av dem som godkjenner følgende vilkår laget med VN3-lisensen.

@@ -138,25 +138,6 @@ The following applies to data created with Animation adjustment.
 
 You may freely distribute or sell adjustment animation files created with this feature, and presets created with those files assigned, without obtaining permission from Unisaki Studio. Please share them, for example with your own avatar distributions or as presets for avatars not bundled with the tool.
 
-## Products with included integration settings
-
-Our shop independently creates these integration settings. We consider the corresponding authors' permission unnecessary and have not requested it. Contact the shop by message to request distribution or removal of integration settings. You must purchase/download the integrated product separately. For problems with these settings, contact our shop rather than the other product's author.
-
-可愛い座りツール
-https://yunisaki.booth.pm/items/3611536
-
-添い寝ツール
-https://yunisaki.booth.pm/items/3670993
-
-少女モーション集vol.1 by ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-VRC想定移動モーション（無料配布） by カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-ごろ寝システムEX by minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Terms of use
 
 This tool may be used only by users who agree to the following terms, created using the VN3 license.

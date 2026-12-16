@@ -138,25 +138,6 @@ Poniższe informacje dotyczą danych utworzonych za pomocą dostosowywania anima
 
 Pliki animacji korekcji utworzone tą funkcją oraz presety skonfigurowane z nimi można swobodnie rozpowszechniać i sprzedawać bez uzyskania zgody Unisaki Studio. Zachęcamy do udostępniania, np. razem z własnymi awatarami lub jako presetów awatarów niedołączonych do narzędzia.
 
-## Produkty z dołączonymi ustawieniami integracji
-
-Uwaga: nasz sklep samodzielnie tworzy ustawienia integracji. Uważamy, że zgoda autorów odpowiednich produktów nie jest potrzebna, i o nią nie prosiliśmy. Prośby o udostępnienie lub zakończenie udostępniania tych ustawień prosimy kierować przez wiadomości sklepu. Użycie integracji wymaga zakupu lub pobrania odpowiednich produktów. Problemy z ustawieniami należy zgłaszać naszemu sklepowi, a nie autorom tych produktów.
-
-„可愛い座りツール”
-https://yunisaki.booth.pm/items/3611536
-
-„添い寝ツール”
-https://yunisaki.booth.pm/items/3670993
-
-„少女モーション集vol.1”, autor: ゆにみのアトリエ
-https://unimirai.booth.pm/items/3512020
-
-„VRC想定移動モーション（無料配布）”, autor: カトのVRC道具屋
-https://booth.pm/ja/items/1285101
-
-„ごろ寝システムEX”, autor: minminmart
-https://minminmart.booth.pm/items/4233545
-
 ## Warunki użytkowania
 
 Z narzędzia mogą korzystać wyłącznie osoby, które zaakceptowały poniższe warunki użytkowania przygotowane na podstawie licencji VN3.
