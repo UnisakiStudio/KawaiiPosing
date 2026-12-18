@@ -1,6 +1,6 @@
 # Muutosloki
 
-## [3.2.1] - Ei vielä julkaistu
+## [3.2.1] - 2026-12-18
 
 - Kawaii Sittingin ja Sleep Togetherin integraatioprefabit on siirretty kummankin tuotteen omaan VPM-pakettiin.
 
@@ -69,7 +69,7 @@ Päivitä Kawaii Posing Tool ja Unisaki Posing System molemmat versioon 3.1.1 AL
 - Myös oletus- ja omat liikkeet ilman valittua asentoa huomioidaan kuvaus- ja lattian korkeuden korjauksissa.
 - Korjattu manuaaliseen korjaukseen, samannimisiin asentoihin, alkuasentoon ja vanhojen esiasetusten kääntymisasetuksiin liittyviä ongelmia.
 
-## [3.1.0-alpha.1] - Ennen julkaisua
+## [3.1.0-alpha.1] - Suljettu testiversio
 
 ### Lisätty
 

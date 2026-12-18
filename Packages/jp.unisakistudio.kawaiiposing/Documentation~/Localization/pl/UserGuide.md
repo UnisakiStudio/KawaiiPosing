@@ -24,7 +24,7 @@ Ta instrukcja opisuje instalację, konfigurację awatara, sterowanie VRChat, edy
 
 ### Co instaluje ten plik do pobrania
 
-**Kawaii Posing Tool 3.2.1 z Unisaki Posing System 3.3.4.**
+**Kawaii Posing Tool 3.2.1 z Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing Tool zawiera bibliotekę poz, narzędzia konfiguracji i presety dopasowania awatarów. Instalator aktywuje dotychczasową lokalną licencję produktu i nie wymaga nowego pola klucza licencyjnego Gumroad. Nigdy nie publikuj plików instalatora ani danych licencji w otwartym zgłoszeniu wsparcia.
 

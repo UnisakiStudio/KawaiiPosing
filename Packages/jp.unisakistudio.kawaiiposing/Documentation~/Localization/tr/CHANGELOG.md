@@ -1,6 +1,6 @@
 # Değişiklik geçmişi
 
-## [3.2.1] - Henüz yayımlanmadı
+## [3.2.1] - 2026-12-18
 
 - Kawaii Sitting ve Sleep Together entegrasyon prefabları ilgili ürünlerin VPM paketlerine taşındı.
 
@@ -69,7 +69,7 @@ ALCOM / VCC’de Kawaii Posing Tool ve Unisaki Posing System’i birlikte 3.1.1�
 - Seçilmemiş varsayılan/özel hareketler de fotoğraf ve zemin yüksekliği düzeltmesine dâhil edildi.
 - Elle düzeltme, aynı adlı pozlar, başlangıç pozu ve eski ön ayar dönüş ayarları gibi sorunlar düzeltildi.
 
-## [3.1.0-alpha.1] - Yayın öncesi
+## [3.1.0-alpha.1] - Kapalı test sürümü
 
 ### Eklenenler
 

@@ -24,7 +24,7 @@ Bu kılavuz kurulum, avatar ayarı, VRChat kontrolleri, poz düzenleme, güncell
 
 ### Bu indirme neleri kurar?
 
-**Kawaii Posing Tool 3.2.1 ve Unisaki Posing System 3.3.4.**
+**Kawaii Posing Tool 3.2.1 ve Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing Tool; poz kitaplığı, ayar araçları ve avatar düzeltme ön ayarlarını içerir. Kurucu ürünün mevcut yerel lisansını etkinleştirir; yeni bir Gumroad lisans anahtarı alanı gerektirmez. Kurulum dosyalarını veya lisans verilerini hiçbir zaman herkese açık destek iletilerine koymayın.
 

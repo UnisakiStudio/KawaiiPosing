@@ -1,6 +1,6 @@
 # Changelog
 
-## [3.2.1] - Unreleased
+## [3.2.1] - 2026-12-18
 
 - Moved the integration prefabs for Kawaii Sitting and Sleep Together into their respective VPM packages.
 
@@ -69,7 +69,7 @@ Update both Kawaii Posing Tool and Unisaki Posing System to 3.1.1 in ALCOM / VCC
 - Photo/Floor Height correction now also covers default/custom motions when no tool pose is selected.
 - Fixed manual correction, identically named poses, initial poses, old presets' roll-over settings and related issues.
 
-## [3.1.0-alpha.1] - Before publication
+## [3.1.0-alpha.1] - Closed test
 
 ### Added
 

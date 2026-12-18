@@ -1,6 +1,6 @@
 # Ändringshistorik
 
-## [3.2.1] - Ännu inte utgiven
+## [3.2.1] - 2026-12-18
 
 - Integrationsprefabarna för Kawaii Sitting och Sleep Together har flyttats till respektive VPM-paket.
 
@@ -69,7 +69,7 @@ Uppdatera både Kawaii Posing och Unisaki Posing System till 3.1.1 i ALCOM / VCC
 - Fotoläge och golvhöjd korrigerar även vanliga och egna poser när ingen verktygspose är vald.
 - Åtgärdat problem med manuell korrigering, likadana posnamn, startposer och äldre förinställningars vändningsinställningar.
 
-## [3.1.0-alpha.1] - Före offentlig utgivning
+## [3.1.0-alpha.1] - Slutet test
 
 ### Tillagt
 

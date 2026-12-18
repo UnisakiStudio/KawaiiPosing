@@ -1,6 +1,6 @@
 # Wijzigingsgeschiedenis
 
-## [3.2.1] - Nog niet uitgebracht
+## [3.2.1] - 2026-12-18
 
 - De integratieprefabs voor Kawaii Sitting en Sleep Together zijn naar de bijbehorende VPM-pakketten verplaatst.
 
@@ -69,7 +69,7 @@ Werk beide producten in ALCOM / VCC bij naar 3.1.1. Vernieuw gebruikte voorberek
 - Fotomodus/vloer ook voor gewone/eigen beweging zonder keuze.
 - Problemen met handmatige correctie, gelijke posenamen, startposes en Omdraaien in oude voorinstellingen hersteld.
 
-## [3.1.0-alpha.1] - Voor publicatie
+## [3.1.0-alpha.1] - Gesloten test
 
 ### Toegevoegd
 

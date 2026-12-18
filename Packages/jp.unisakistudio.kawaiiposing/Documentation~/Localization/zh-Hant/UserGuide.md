@@ -24,7 +24,7 @@ Kawaii Posing為桌面和3點VR提供85種姿勢：15種站姿、20種半蹲/椅
 
 ### 此下載會安裝什麼
 
-**Kawaii Posing Tool 3.2.1與Unisaki Posing System 3.3.4。**
+**Kawaii Posing Tool 3.2.1與Unisaki Posing System ^3.3.4。**
 
 Kawaii Posing Tool包含姿勢庫、設定工具和虛擬化身調整預設。安裝程式會啟用商品現有的本機授權，不需要新增的Gumroad授權金鑰輸入欄。請勿在公開支援請求中上傳安裝程式檔案或授權資料。
 

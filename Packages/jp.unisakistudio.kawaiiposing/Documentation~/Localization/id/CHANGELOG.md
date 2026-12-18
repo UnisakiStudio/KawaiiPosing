@@ -1,6 +1,6 @@
 # Riwayat perubahan
 
-## [3.2.1] - Belum dirilis
+## [3.2.1] - 2026-12-18
 
 - Prefab integrasi Kawaii Sitting dan Sleep Together telah dipindahkan ke paket VPM masing-masing.
 
@@ -69,7 +69,7 @@ Perbarui Kawaii Posing Tool dan Unisaki Posing System ke 3.1.1 melalui ALCOM / V
 - Menambahkan pose bawaan dan khusus saat tidak ada pilihan sebagai target koreksi Mode foto dan Tinggi lantai.
 - Memperbaiki masalah koreksi manual, pose bernama sama, pose awal, dan pengaturan berguling prasetel lama.
 
-## [3.1.0-alpha.1] - Sebelum publikasi
+## [3.1.0-alpha.1] - Uji tertutup
 
 ### Ditambahkan
 

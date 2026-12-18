@@ -24,7 +24,7 @@ Vejledningen dækker installation, avataropsætning, VRChat-betjening, positurre
 
 ### Hvad denne download installerer
 
-**Kawaii Posing Tool 3.2.1 med Unisaki Posing System 3.3.4.**
+**Kawaii Posing Tool 3.2.1 med Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing Tool indeholder positurbibliotek, konfigurationsværktøjer og avatarjusteringsforudindstillinger. Installationen aktiverer produktets eksisterende lokale licens og kræver intet nyt Gumroad-licensnøglefelt. Del aldrig installationsfiler eller licensdata i offentlige supporthenvendelser.
 

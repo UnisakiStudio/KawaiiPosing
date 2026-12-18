@@ -24,7 +24,7 @@ Este manual cobre instalação, configuração do avatar, controles VRChat, edi�
 
 ### O que este download instala
 
-**Kawaii Posing 3.2.1 com Unisaki Posing System 3.3.4.**
+**Kawaii Posing 3.2.1 com Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing inclui biblioteca de poses, ferramentas de configuração e predefinições do avatar. O instalador ativa a licença local existente; não exige novo campo de chave Gumroad. Não publique arquivos do instalador ou dados de licença em pedidos públicos de suporte.
 

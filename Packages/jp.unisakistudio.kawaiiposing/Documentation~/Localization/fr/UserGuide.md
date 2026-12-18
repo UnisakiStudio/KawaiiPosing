@@ -24,7 +24,7 @@ Ce guide décrit l’installation, la configuration de l’avatar, les commandes
 
 ### Contenu installé par ce téléchargement
 
-**Kawaii Posing 3.2.1 avec Unisaki Posing System 3.3.4.**
+**Kawaii Posing 3.2.1 avec Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing comprend la bibliothèque de poses, les outils de configuration et les préréglages d’ajustement d’avatar. L’installateur active la licence locale existante du produit, sans nouveau champ de clé de licence Gumroad. Ne publiez jamais les fichiers de l’installateur ou les données de licence dans une demande d’assistance publique.
 

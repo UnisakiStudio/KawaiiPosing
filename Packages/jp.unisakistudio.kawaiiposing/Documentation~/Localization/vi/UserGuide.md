@@ -24,7 +24,7 @@ Hướng dẫn này gồm cài đặt, thiết lập avatar, điều khiển VRC
 
 ### Bản tải này cài những gì
 
-**Kawaii Posing Tool 3.2.1 với Unisaki Posing System 3.3.4.**
+**Kawaii Posing Tool 3.2.1 với Unisaki Posing System ^3.3.4.**
 
 Kawaii Posing Tool gồm thư viện tư thế, công cụ cấu hình và thiết lập sẵn hiệu chỉnh avatar. Trình cài kích hoạt giấy phép cục bộ hiện có; không yêu cầu ô khóa giấy phép Gumroad mới. Không bao giờ đăng tệp trình cài hoặc dữ liệu giấy phép trong yêu cầu hỗ trợ công khai.
 

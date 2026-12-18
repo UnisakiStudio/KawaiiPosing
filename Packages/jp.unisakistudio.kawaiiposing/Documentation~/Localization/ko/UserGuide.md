@@ -24,7 +24,7 @@ Kawaii Posing은 데스크톱과 3점 VR용 포즈 85개를 제공합니다. 서
 
 ### 이 다운로드가 설치하는 것
 
-**Kawaii Posing 3.2.1과 Unisaki Posing System 3.3.4입니다.**
+**Kawaii Posing 3.2.1과 Unisaki Posing System ^3.3.4입니다.**
 
 Kawaii Posing에는 포즈 라이브러리·설정 도구·아바타 조정 프리셋이 포함됩니다. 설치 프로그램은 기존 로컬 상품 라이선스를 활성화하며 새로운 Gumroad 라이선스 키 입력란을 요구하지 않습니다. 공개 문의에 설치 파일이나 라이선스 데이터를 게시하지 마세요.
 

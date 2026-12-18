@@ -1,6 +1,6 @@
 # Lịch sử thay đổi
 
-## [3.2.1] - Chưa phát hành
+## [3.2.1] - 2026-12-18
 
 - Đã chuyển các prefab tích hợp của Kawaii Sitting và Sleep Together vào gói VPM tương ứng của từng sản phẩm.
 
@@ -69,7 +69,7 @@ Cập nhật cả Kawaii Posing Tool và Unisaki Posing System lên 3.1.1 bằng
 - Thêm tư thế mặc định/tùy chỉnh khi chưa chọn vào hiệu chỉnh chụp và Độ cao sàn.
 - Sửa các vấn đề hiệu chỉnh thủ công, tư thế trùng tên, tư thế ban đầu và Lật người của thiết lập sẵn cũ.
 
-## [3.1.0-alpha.1] - Trước công bố
+## [3.1.0-alpha.1] - Bản thử kín
 
 ### Đã thêm
 

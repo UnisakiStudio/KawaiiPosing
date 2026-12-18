@@ -1,6 +1,6 @@
 # Historia zmian
 
-## [3.2.1] - Przed wydaniem
+## [3.2.1] - 2026-12-18
 
 - Prefaby integracji Kawaii Sitting i Sleep Together przeniesiono do odpowiednich pakietów VPM.
 
@@ -69,7 +69,7 @@ Zaktualizuj Kawaii Posing Tool i Unisaki Posing System do 3.1.1 w ALCOM / VCC. J
 - Standardowe i własne ruchy bez wybranej pozy również objęto korekcją zdjęć i wysokości ziemi.
 - Naprawiono problemy korekcji ręcznej, poz o tej samej nazwie, pozy początkowej, ustawień obracania starych presetów i inne.
 
-## [3.1.0-alpha.1] - Przed publikacją
+## [3.1.0-alpha.1] - Zamknięta wersja testowa
 
 ### Dodano
 
