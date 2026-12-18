@@ -49,8 +49,8 @@ IK 결과를 조정에 저장은 현재 자동 조정 결과를 새 조정 애�
 ## 설치 방법
 
 1. 구매한 스토어의 상품 페이지에서 파일을 받습니다.
-2. 동봉된 可愛いポーズツール.unitypackage를 Unity로 가져와 라이선스와 패키지 배포처를 등록합니다.
-3. VCC 또는 ALCOM에서 사용할 Unity 프로젝트에 Kawaii Posing과 Modular Avatar를 추가합니다. 공통 Unisaki Posing System과 NDMF도 의존 패키지로 설치됩니다.
+2. 구매한 ZIP 파일을 풀고 `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) 파일을 Unity로 가져옵니다. 안내에 따라 라이선스와 패키지를 설정합니다.
+3. Unity의 가져오기와 컴파일이 끝날 때까지 기다립니다. 자동 설치가 완료되지 않으면 VCC 또는 ALCOM에서 프로젝트를 열고 **Kawaii Posing**과 **Modular Avatar**를 추가합니다. 공통 **Unisaki Posing System**과 **NDMF**는 의존 패키지입니다.
 4. Hierarchy에서 대상 아바타를 우클릭하고 Unisaki Studio > Kawaii Posing 추가를 선택합니다.
 5. 아바타 내부에 추가된 可愛いポーズ를 선택하고 Inspector에서 사용할 기능과 포즈를 설정합니다.
 6. 일반적인 방법으로 아바타를 업로드합니다.

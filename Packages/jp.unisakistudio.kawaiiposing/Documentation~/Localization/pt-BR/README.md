@@ -49,8 +49,8 @@ Configuração do avatar também tem Impedir flexão inversa dos joelhos e o det
 ## Instalação
 
 1. Baixe os arquivos da página do produto na loja de compra.
-2. Importe «可愛いポーズツール.unitypackage» no Unity e registre licença e origem dos pacotes.
-3. Em VCC ou ALCOM adicione Kawaii Posing e Modular Avatar ao projeto. Unisaki Posing System e NDMF são dependências.
+2. Extraia o ZIP adquirido e importe `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) no Unity. Siga as instruções para configurar a licença e os pacotes.
+3. Aguarde importação e compilação. Se não terminar automaticamente, abra o projeto em VCC ou ALCOM e adicione **Kawaii Posing** e **Modular Avatar**. **Unisaki Posing System** e **NDMF** são dependências.
 4. Clique com o botão direito no avatar da Hierarchy e escolha Unisaki Studio > Adicionar Kawaii Posing.
 5. Selecione Kawaii Posing no avatar e configure funções e poses no Inspector.
 6. Envie normalmente.

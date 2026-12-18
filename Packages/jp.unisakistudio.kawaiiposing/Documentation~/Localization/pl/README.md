@@ -49,8 +49,8 @@ W Konfiguracji awatara są również Zapobiegaj wyginaniu kolan do tyłu oraz Mi
 ## Instalacja
 
 1. Pobierz pliki ze strony produktu w sklepie, w którym go kupiono.
-2. Zaimportuj dołączony „可愛いポーズツール.unitypackage” do Unity i zarejestruj licencję oraz źródło pakietów.
-3. Przez VCC lub ALCOM dodaj Kawaii Posing Tool i Modular Avatar do używanego projektu Unity. Wspólny Unisaki Posing System i NDMF instalują się jako zależności.
+2. Rozpakuj zakupiony plik ZIP i zaimportuj `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) do Unity. Skonfiguruj licencję i pakiety zgodnie z instrukcjami.
+3. Poczekaj na zakończenie importu i kompilacji Unity. Jeśli pakiety nie zainstalują się automatycznie, otwórz projekt w VCC lub ALCOM i dodaj **Kawaii Posing Tool** oraz **Modular Avatar**. Wspólny **Unisaki Posing System** i **NDMF** są zależnościami.
 4. Kliknij docelowego awatara prawym przyciskiem w Hierarchy i wybierz „Unisaki Studio > Dodaj Kawaii Posing”.
 5. Wybierz 可愛いポーズ (Kawaii Posing) dodane do awatara i ustaw potrzebne funkcje i pozy w Inspectorze.
 6. Prześlij awatara w zwykły sposób.

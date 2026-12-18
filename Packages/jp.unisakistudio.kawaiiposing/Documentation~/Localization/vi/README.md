@@ -49,8 +49,8 @@ Bạn có thể dùng hiệu chỉnh chi tự động đi kèm, nhưng không ph
 ## Cách cài đặt
 
 1. Tải tệp từ trang sản phẩm của cửa hàng đã mua.
-2. Nhập “可愛いポーズツール.unitypackage” đi kèm vào Unity, đăng ký giấy phép và nguồn phân phối gói.
-3. Qua VCC hoặc ALCOM, thêm Kawaii Posing Tool và Modular Avatar vào dự án Unity sẽ dùng. Unisaki Posing System chung và NDMF cũng được cài như gói phụ thuộc.
+2. Giải nén tệp ZIP đã mua và nhập `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) vào Unity. Làm theo hướng dẫn để thiết lập giấy phép và các gói.
+3. Đợi Unity nhập và biên dịch xong. Nếu cài gói không tự hoàn tất, mở dự án bằng VCC hoặc ALCOM và thêm **Kawaii Posing Tool**, **Modular Avatar**. **Unisaki Posing System** chung và **NDMF** là gói phụ thuộc.
 4. Nhấp phải avatar đích trong Hierarchy, chọn “Unisaki Studio > Thêm Kawaii Posing”.
 5. Chọn “可愛いポーズ” (Kawaii Posing) được thêm trong avatar và thiết lập tính năng/tư thế muốn dùng ở Inspector.
 6. Tải avatar lên như thường.

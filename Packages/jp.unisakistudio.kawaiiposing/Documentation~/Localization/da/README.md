@@ -49,8 +49,8 @@ Den medfølgende automatiske lemjustering kan bruges, men alle positurer behøve
 ## Installation
 
 1. Hent filer fra produktsiden i butikken, hvor du købte varen.
-2. Importér ”可愛いポーズツール.unitypackage” i Unity og registrér licens og pakkekilde.
-3. Tilføj Kawaii Posing og Modular Avatar til Unity-projektet i VCC eller ALCOM. Fælles Unisaki Posing System og NDMF installeres som afhængigheder.
+2. Pak den købte ZIP-fil ud, og importér `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) i Unity. Følg vejledningen for at konfigurere licens og pakker.
+3. Lad Unity færdiggøre import og kompilering. Afsluttes installationen ikke automatisk, skal du åbne projektet i VCC eller ALCOM og tilføje **Kawaii Posing Tool** og **Modular Avatar**. Fælles **Unisaki Posing System** og **NDMF** er afhængigheder.
 4. Højreklik på avataren i Hierarchy og vælg ”Unisaki Studio > Tilføj Kawaii Posing”.
 5. Vælg tilføjede ”可愛いポーズ” i avataren og konfigurér funktioner og positurer i Inspector.
 6. Upload avataren normalt.

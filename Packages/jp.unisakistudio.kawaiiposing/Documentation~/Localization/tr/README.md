@@ -49,8 +49,8 @@ Avatar Kurulumu’nda Dizin ters bükülmesini önle ve ayrıntılarda En küç�
 ## Kurulum
 
 1. Satın aldığınız mağazanın ürün sayfasından dosyaları indirin.
-2. Ekli “可愛いポーズツール.unitypackage” dosyasını Unity’ye aktarın, lisansı ve paket kaynağını kaydedin.
-3. VCC veya ALCOM’da hedef Unity projesine Kawaii Posing Tool ve Modular Avatar ekleyin. Ortak Unisaki Posing System ve NDMF bağımlılık olarak kurulur.
+2. Satın aldığınız ZIP dosyasını açın ve `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) dosyasını Unity’ye aktarın. Yönergeleri izleyerek lisansı ve paketleri ayarlayın.
+3. Unity’nin içe aktarma ve derlemeyi bitirmesini bekleyin. Paket kurulumu otomatik bitmezse projeyi VCC veya ALCOM’da açıp **Kawaii Posing Tool** ve **Modular Avatar** ekleyin. Ortak **Unisaki Posing System** ve **NDMF** bağımlılıklardır.
 4. Hierarchy’de hedef avatara sağ tıklayıp “Unisaki Studio > Kawaii Posing Ekle”yi seçin.
 5. Avatarın içine eklenen 可愛いポーズ (Kawaii Posing)’i seçip Inspector’da kullanacağınız özellik ve pozları ayarlayın.
 6. Avatarı normal biçimde yükleyin.

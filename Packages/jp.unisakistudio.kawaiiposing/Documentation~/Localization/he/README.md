@@ -49,8 +49,8 @@ README זה מיועד לגרסה v3.2.1. הגרסה המותקנת מוצגת �
 ## התקנה
 
 1. הורידו את הקבצים מעמוד המוצר בחנות שבה רכשתם.
-2. ייבאו ל-Unity את הקובץ הכלול 可愛いポーズツール.unitypackage לרישום הרישיון ומקורות החבילות.
-3. ב-VCC או ב-ALCOM הוסיפו לפרויקט את Kawaii Posing ואת Modular Avatar. גם Unisaki Posing System ו-NDMF יותקנו כתלויות.
+2. חלצו את קובץ ה־ZIP שרכשתם וייבאו את `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) ל־Unity. פעלו לפי ההוראות להגדרת הרישיון והחבילות.
+3. המתינו לסיום הייבוא והקומפילציה ב-Unity. אם התקנת החבילות אינה מסתיימת אוטומטית, פתחו את הפרויקט ב-VCC או ב-ALCOM והוסיפו **Kawaii Posing Tool** ו-**Modular Avatar**. המערכת המשותפת **Unisaki Posing System** ו-**NDMF** הן תלויות.
 4. לחצו לחיצה ימנית על האווטאר ב-Hierarchy ובחרו Unisaki Studio > הוספת Kawaii Posing.
 5. בחרו את האובייקט 可愛いポーズ שנוסף לאווטאר והגדירו ב-Inspector את התכונות והתנוחות הרצויות.
 6. העלו את האווטאר כרגיל.

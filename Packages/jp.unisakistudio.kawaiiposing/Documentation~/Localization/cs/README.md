@@ -49,8 +49,8 @@ V Nastavení avatara jsou také Zabránit ohybu kolen dozadu a Minimální ohyb 
 ## Instalace
 
 1. Stáhněte soubory ze stránky produktu v obchodě, kde jste nakoupili.
-2. Importujte přiložený „可愛いポーズツール.unitypackage“ do Unity a zaregistrujte licenci i zdroj balíčků.
-3. Přes VCC nebo ALCOM přidejte Kawaii Posing Tool a Modular Avatar do požadovaného projektu Unity. Společný Unisaki Posing System a NDMF se nainstalují jako závislosti.
+2. Rozbalte zakoupený soubor ZIP a importujte `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) do Unity. Podle pokynů nastavte licenci a balíčky.
+3. Počkejte na dokončení importu a kompilace Unity. Pokud se balíčky nenainstalují automaticky, otevřete projekt ve VCC nebo ALCOM a přidejte **Kawaii Posing Tool** a **Modular Avatar**. Společný **Unisaki Posing System** a **NDMF** jsou závislosti.
 4. Klikněte pravým tlačítkem na cílového avatara v Hierarchy a zvolte „Unisaki Studio > Přidat Kawaii Posing“.
 5. Vyberte 可愛いポーズ (Kawaii Posing) přidaný do avatara a nastavte v Inspectoru požadované funkce a pózy.
 6. Nahrajte avatara běžným způsobem.

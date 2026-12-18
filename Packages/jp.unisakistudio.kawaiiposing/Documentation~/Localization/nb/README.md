@@ -49,8 +49,8 @@ Avataroppsett har også «Hindre bakoverbøyning av knær» og detaljen «Minste
 ## Installasjon
 
 1. Last ned filene fra produktsiden i butikken der du kjøpte.
-2. Importer «可愛いポーズツール.unitypackage» i Unity og registrer lisens og pakkekilde.
-3. Legg til Kawaii Posing og Modular Avatar i prosjektet med VCC eller ALCOM. Felles Unisaki Posing System og NDMF installeres som avhengigheter.
+2. Pakk ut ZIP-filen du kjøpte, og importer `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) i Unity. Følg veiledningen for å sette opp lisensen og pakkene.
+3. La Unity fullføre import og kompilering. Hvis installasjonen ikke fullføres automatisk, åpner du prosjektet i VCC eller ALCOM og legger til **Kawaii Posing Tool** og **Modular Avatar**. Felles **Unisaki Posing System** og **NDMF** er avhengigheter.
 4. Høyreklikk avataren i Hierarchy og velg «Unisaki Studio > Legg til Kawaii Posing».
 5. Velg tilføyd «可愛いポーズ» i avataren og angi funksjoner/positurer i Inspector.
 6. Last opp normalt.

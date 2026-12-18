@@ -49,8 +49,8 @@
 ## طريقة التثبيت
 
 1. نزّل الملفات من صفحة المنتج في متجر الشراء.
-2. استورد «可愛いポーズツール.unitypackage» المرفق إلى Unity لتسجيل الترخيص ومصدر الحزم.
-3. أضف Kawaii Posing Tool وModular Avatar إلى مشروع Unity عبر VCC أو ALCOM. يُثبت Unisaki Posing System وNDMF المشترك كاعتمادين أيضًا.
+2. فك ضغط ملف ZIP الذي اشتريته واستورد `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) إلى Unity. اتبع التعليمات لإعداد الترخيص والحزم.
+3. انتظر اكتمال الاستيراد والتجميع في Unity. إذا لم يكتمل تثبيت الحزم تلقائيًا، فافتح المشروع في VCC أو ALCOM وأضف **Kawaii Posing Tool** و**Modular Avatar**. النظام المشترك **Unisaki Posing System** و**NDMF** تبعيتان.
 4. انقر بزر الفأرة الأيمن على الأفاتار في Hierarchy واختر «Unisaki Studio > إضافة Kawaii Posing».
 5. حدد «可愛いポーズ» المُضاف داخل الأفاتار واضبط الميزات والوضعيات في Inspector.
 6. ارفع الأفاتار بالطريقة العادية.

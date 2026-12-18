@@ -49,8 +49,8 @@
 ## 安装方法
 
 1. 从购买商品的商店页面下载文件。
-2. 将随附的“可愛いポーズツール.unitypackage”导入Unity，注册许可证和软件包来源。
-3. 在VCC或ALCOM中，向所用Unity项目添加Kawaii Posing Tool和Modular Avatar。共用的Unisaki Posing System和NDMF也会作为依赖软件包安装。
+2. 解压购买的 ZIP 文件，将 `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) 导入 Unity。按照提示设置许可证并安装软件包。
+3. 等待Unity完成导入和编译。如果未自动完成软件包安装，请在VCC或ALCOM中打开此项目，添加**Kawaii Posing Tool**和**Modular Avatar**。共用**Unisaki Posing System**和**NDMF**会作为依赖安装。
 4. 在Hierarchy中右键点击目标虚拟形象，选择“Unisaki Studio > 添加Kawaii Posing”。
 5. 选中添加到虚拟形象内的“可愛いポーズ”，在Inspector中设置所需功能和姿势。
 6. 按普通流程上传虚拟形象。

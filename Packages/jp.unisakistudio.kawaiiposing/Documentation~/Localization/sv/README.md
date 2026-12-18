@@ -49,8 +49,8 @@ Under ”Avatarinställningar” finns även ”Förhindra bakåtböjda knän”
 ## Installation
 
 1. Hämta filerna från produktsidan i butiken där du köpte verktyget.
-2. Importera medföljande ”可愛いポーズツール.unitypackage” i Unity och registrera licensen och paketkällan.
-3. Lägg till Kawaii Posing och Modular Avatar i Unity-projektet med VCC eller ALCOM. Gemensamma Unisaki Posing System och NDMF installeras också som beroenden.
+2. Packa upp ZIP-filen du köpt och importera `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) i Unity. Följ anvisningarna för att konfigurera licens och paket.
+3. Låt Unity slutföra import och kompilering. Om installationen inte avslutas automatiskt öppnar du projektet i VCC eller ALCOM och lägger till **Kawaii Posing Tool** och **Modular Avatar**. Gemensamma **Unisaki Posing System** och **NDMF** är beroenden.
 4. Högerklicka på avataren i Hierarchy och välj ”Unisaki Studio > Lägg till Kawaii Posing”.
 5. Välj tillagda ”可愛いポーズ” i avataren och ange önskade funktioner och poser i Inspector.
 6. Ladda upp avataren som vanligt.

@@ -49,8 +49,8 @@ Avatarin asetuksissa ovat myös ”Estä polvien taittuminen taakse” ja sen li
 ## Asennus
 
 1. Lataa tiedostot ostamasi kaupan tuotesivulta.
-2. Tuo mukana oleva ”可愛いポーズツール.unitypackage” Unityyn ja rekisteröi lisenssi sekä pakettien jakelulähde.
-3. Lisää Kawaii Posing Tool ja Modular Avatar Unity-projektiin VCC:llä tai ALCOMilla. Yhteinen Unisaki Posing System ja NDMF asennetaan riippuvuuksina.
+2. Pura ostamasi ZIP-tiedosto ja tuo `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) Unityyn. Määritä lisenssi ja paketit ohjeiden mukaan.
+3. Odota Unityn tuonnin ja kääntämisen valmistumista. Jos pakettiasennus ei valmistu automaattisesti, avaa projekti VCC:ssä tai ALCOMissa ja lisää **Kawaii Posing Tool** ja **Modular Avatar**. Yhteinen **Unisaki Posing System** ja **NDMF** ovat riippuvuuksia.
 4. Napsauta kohdeavataria Hierarchyssa hiiren oikealla painikkeella ja valitse ”Unisaki Studio > Lisää Kawaii Posing”.
 5. Valitse avatariin lisätty ”可愛いポーズ (Kawaii Posing)” ja määritä haluamasi toiminnot ja asennot Inspectorissa.
 6. Lataa avatar palveluun tavalliseen tapaan.

@@ -49,8 +49,8 @@ Avatarinstellingen bevat ook Achterwaartse kniebuiging voorkomen en de details M
 ## Installatie
 
 1. Download de bestanden uit je winkel.
-2. Importeer 可愛いポーズツール.unitypackage en registreer licentie/pakketbron.
-3. Voeg Kawaii Posing en Modular Avatar toe met VCC/ALCOM; Unisaki Posing System en NDMF zijn afhankelijkheden.
+2. Pak het gekochte ZIP-bestand uit en importeer `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) in Unity. Volg de instructies om de licentie en pakketten in te stellen.
+3. Wacht op import/compilatie. Voeg bij mislukte automatische installatie **Kawaii Posing** en **Modular Avatar** via VCC/ALCOM toe. **Unisaki Posing System** en **NDMF** zijn afhankelijkheden.
 4. Rechtsklik de avatar in Hierarchy: Unisaki Studio > Kawaii Posing toevoegen.
 5. Selecteer Kawaii Posing in de avatar en stel functies/poses in.
 6. Upload normaal.

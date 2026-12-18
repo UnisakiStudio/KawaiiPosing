@@ -49,8 +49,8 @@ Avatar Setup also provides Prevent reverse knee bending and its detailed Minimum
 ## Installation
 
 1. Download the files from the product page at the store where you purchased it.
-2. Import the bundled 可愛いポーズツール.unitypackage into Unity to register the license and package repositories.
-3. In VCC or ALCOM, add Kawaii Posing Tool and Modular Avatar to your Unity project. The shared Unisaki Posing System and NDMF are also installed as dependencies.
+2. Extract your purchase ZIP and import `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) into Unity. Follow the prompts to set up the license and packages.
+3. Allow Unity to finish importing and compiling. If package installation does not finish automatically, open this project in VCC or ALCOM and add **Kawaii Posing Tool** and **Modular Avatar**. The shared **Unisaki Posing System** and **NDMF** are dependencies.
 4. Right-click the target avatar in the Hierarchy and choose Unisaki Studio > Add Kawaii Posing.
 5. Select the added 可愛いポーズ object inside the avatar and configure the desired features and poses in the Inspector.
 6. Upload the avatar normally.

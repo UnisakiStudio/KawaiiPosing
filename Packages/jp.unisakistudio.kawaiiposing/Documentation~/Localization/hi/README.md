@@ -49,8 +49,8 @@ Inspector के सबसे ऊपर “Language / 言語” में प्
 ## इंस्टॉल करने का तरीका
 
 1. खरीदे गए स्टोर के उत्पाद पेज से फ़ाइलें डाउनलोड करें।
-2. साथ दी “可愛いポーズツール.unitypackage” Unity में आयात करें और लाइसेंस तथा पैकेज स्रोत पंजीकृत करें।
-3. VCC या ALCOM में इस्तेमाल होने वाले Unity प्रोजेक्ट में Kawaii Posing Tool और Modular Avatar जोड़ें। साझा Unisaki Posing System और NDMF भी निर्भरता के रूप में इंस्टॉल होते हैं।
+2. खरीदी गई ZIP फ़ाइल को अनज़िप करें और `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) को Unity में इंपोर्ट करें। निर्देशों के अनुसार लाइसेंस और पैकेज सेट करें।
+3. Unity का आयात और कंपाइल पूरा होने दें। पैकेज अपने आप इंस्टॉल न हों तो इस प्रोजेक्ट को VCC या ALCOM में खोलकर **Kawaii Posing Tool** और **Modular Avatar** जोड़ें। साझा **Unisaki Posing System** और **NDMF** निर्भरताएँ हैं।
 4. Hierarchy में लक्ष्य अवतार पर दायाँ क्लिक करके “Unisaki Studio > Kawaii Posing जोड़ें” चुनें।
 5. अवतार के अंदर जुड़े “可愛いポーズ” को चुनें और Inspector में इच्छित सुविधाएँ/पोज़ सेट करें।
 6. सामान्य रूप से अवतार अपलोड करें।

@@ -49,8 +49,8 @@ Anda dapat menggunakan penyesuaian anggota tubuh otomatis bawaan, tetapi tidak s
 ## Cara pemasangan
 
 1. Unduh file dari halaman produk di toko tempat Anda membelinya.
-2. Impor “可愛いポーズツール.unitypackage” yang disertakan ke Unity, lalu daftarkan lisensi dan sumber distribusi paket.
-3. Dengan VCC atau ALCOM, tambahkan Kawaii Posing Tool dan Modular Avatar ke proyek Unity yang digunakan. Unisaki Posing System dan NDMF juga dipasang sebagai dependensi.
+2. Ekstrak ZIP yang dibeli dan impor `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) ke Unity. Ikuti petunjuk untuk menyiapkan lisensi dan paket.
+3. Tunggu hingga Unity selesai mengimpor dan mengompilasi. Jika pemasangan paket tidak selesai otomatis, buka proyek ini di VCC atau ALCOM lalu tambahkan **Kawaii Posing Tool** dan **Modular Avatar**. **Unisaki Posing System** bersama dan **NDMF** adalah dependensi.
 4. Klik kanan avatar tujuan di Hierarchy dan pilih “Unisaki Studio > Tambah Kawaii Posing”.
 5. Pilih “可愛いポーズ” (Kawaii Posing) yang ditambahkan di dalam avatar, lalu atur fitur dan pose yang diinginkan di Inspector.
 6. Unggah avatar seperti biasa.

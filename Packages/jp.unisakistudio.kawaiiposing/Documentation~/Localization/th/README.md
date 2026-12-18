@@ -49,8 +49,8 @@ README นี้สำหรับ v3.2.1 ตรวจเวอร์ชัน�
 ## วิธีติดตั้ง
 
 1. ดาวน์โหลดไฟล์จากหน้าสินค้าในร้านที่ซื้อ
-2. นำเข้า «可愛いポーズツール.unitypackage» ที่ให้มาใน Unity เพื่อลงทะเบียนสิทธิ์ใช้งานและแหล่งแพ็กเกจ
-3. เพิ่ม Kawaii Posing Tool และ Modular Avatar ลงโปรเจกต์ Unity ที่ใช้ผ่าน VCC หรือ ALCOM ระบบร่วม Unisaki Posing System และ NDMF จะติดตั้งเป็นแพ็กเกจที่ต้องใช้ด้วย
+2. แตกไฟล์ ZIP ที่ซื้อแล้วนำเข้า `可愛いポーズツール.unitypackage` (BOOTH) / `KawaiiPosing_Installer.unitypackage` (Gumroad) ใน Unity ทำตามคำแนะนำเพื่อตั้งค่าสิทธิ์ใช้งานและแพ็กเกจ
+3. รอ Unity นำเข้าและคอมไพล์เสร็จ หากติดตั้งแพ็กเกจไม่เสร็จอัตโนมัติ ให้เปิดโปรเจกต์ใน VCC หรือ ALCOM แล้วเพิ่ม **Kawaii Posing Tool** และ **Modular Avatar** ระบบร่วม **Unisaki Posing System** และ **NDMF** เป็นแพ็กเกจที่ต้องใช้
 4. คลิกขวาอวาตาร์เป้าหมายใน Hierarchy แล้วเลือก «Unisaki Studio > เพิ่ม Kawaii Posing»
 5. เลือก «可愛いポーズ» ที่เพิ่มภายในอวาตาร์ แล้วกำหนดฟังก์ชันและท่าใน Inspector
 6. อัปโหลดอวาตาร์ตามปกติ
